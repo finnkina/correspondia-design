@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "0.1.0",
+  "identity": {
+    "id": "diagram.reference.operating-system-shift-research-map",
+    "title": "Operating System Shift Research Program Map",
+    "version": "0.1.0",
+    "lifecycleStatus": "approved",
+    "owner": "Correspondia Canon",
+    "steward": "Design Program",
+    "sourceLocation": "packages/diagram-template-library/reference/generated/operating-system-shift-research-map.diagram.json",
+    "created": "2026-07-19",
+    "updated": "2026-07-19"
+  },
+  "classification": {
+    "diagramType": "knowledge-graph",
+    "profile": "documentation",
+    "audience": [
+      "researchers",
+      "architects"
+    ],
+    "purpose": "Show research artifacts and source references.",
+    "medium": "markdown",
+    "canonicalScope": "Canonical reference diagram: canonical explanatory",
+    "versions": {
+      "diagramSemanticsRegistry": "0.1.0",
+      "diagramLanguage": "0.1.0",
+      "designSystem": "0.1.0"
+    }
+  },
+  "semantics": {
+    "nodes": [
+      {
+        "id": "paper",
+        "semanticId": "diagram.semantic.node.artifact",
+        "label": "Paper"
+      },
+      {
+        "id": "reference",
+        "semanticId": "diagram.semantic.node.reference",
+        "label": "Reference"
+      },
+      {
+        "id": "representation",
+        "semanticId": "diagram.semantic.node.representation",
+        "label": "Representation"
+      },
+      {
+        "id": "source",
+        "semanticId": "diagram.semantic.node.source",
+        "label": "Source"
+      }
+    ],
+    "relationships": [
+      {
+        "id": "r1",
+        "semanticId": "diagram.semantic.relationship.references",
+        "source": "paper",
+        "target": "reference",
+        "label": "references",
+        "accessibilityDescription": "paper references reference."
+      },
+      {
+        "id": "r2",
+        "semanticId": "diagram.semantic.relationship.derived-from",
+        "source": "representation",
+        "target": "source",
+        "label": "derived from",
+        "accessibilityDescription": "representation derived from source."
+      },
+      {
+        "id": "r3",
+        "semanticId": "diagram.semantic.relationship.represents",
+        "source": "representation",
+        "target": "paper",
+        "label": "represents",
+        "accessibilityDescription": "representation represents paper."
+      }
+    ],
+    "annotations": [],
+    "composition": []
+  },
+  "accessibility": {
+    "title": "Operating System Shift Research Program Map",
+    "shortDescription": "Show research artifacts and source references.",
+    "longDescription": "Operating System Shift Research Program Map is a canonical explanatory reference diagram using template diagram.template.research.program-map. It contains 4 semantic nodes and 3 semantic relationships.",
+    "readingOrder": [
+      "paper",
+      "reference",
+      "representation",
+      "source",
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "decorativeElements": []
+  },
+  "outputs": {
+    "sourceFormat": "manifest",
+    "sourceFile": "packages/diagram-template-library/reference/generated/operating-system-shift-research-map.diagram.json",
+    "generatedOutputs": [
+      "packages/diagram-template-library/reference/generated/operating-system-shift-research-map.sidecar.json",
+      "packages/diagram-template-library/reference/generated/operating-system-shift-research-map.accessibility.json",
+      "packages/diagram-template-library/reference/generated/operating-system-shift-research-map.preview.md"
+    ],
+    "semanticSidecar": "packages/diagram-template-library/reference/generated/operating-system-shift-research-map.sidecar.json",
+    "metadataEnrichment": false,
+    "svgElementMappings": [],
+    "printFallback": "Use label text and connector labels; do not rely on color.",
+    "grayscaleFallback": "Use connector style, labels, and reading order independent of color."
+  },
+  "provenance": {
+    "sourceReferences": [
+      "canon/design/diagram-semantics/templates/README.md"
+    ],
+    "generatedBy": "DESIGN-0004C",
+    "toolVersion": "0.1.0"
+  }
+}

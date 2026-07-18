@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "0.1.0",
+  "identity": {
+    "id": "diagram.reference.capability-architecture",
+    "title": "Capability Architecture",
+    "version": "0.1.0",
+    "lifecycleStatus": "approved",
+    "owner": "Correspondia Canon",
+    "steward": "Design Program",
+    "sourceLocation": "packages/diagram-template-library/reference/generated/capability-architecture.diagram.json",
+    "created": "2026-07-19",
+    "updated": "2026-07-19"
+  },
+  "classification": {
+    "diagramType": "capability-map",
+    "profile": "documentation",
+    "audience": [
+      "researchers",
+      "architects"
+    ],
+    "purpose": "Show capabilities, work, and accountability.",
+    "medium": "markdown",
+    "canonicalScope": "Canonical reference diagram: canonical explanatory",
+    "versions": {
+      "diagramSemanticsRegistry": "0.1.0",
+      "diagramLanguage": "0.1.0",
+      "designSystem": "0.1.0"
+    }
+  },
+  "semantics": {
+    "nodes": [
+      {
+        "id": "capability",
+        "semanticId": "diagram.semantic.node.capability",
+        "label": "Capability"
+      },
+      {
+        "id": "work",
+        "semanticId": "diagram.semantic.node.work-package",
+        "label": "Work"
+      },
+      {
+        "id": "role",
+        "semanticId": "diagram.semantic.node.role",
+        "label": "Role"
+      },
+      {
+        "id": "dependency",
+        "semanticId": "diagram.semantic.node.dependency",
+        "label": "Dependency"
+      }
+    ],
+    "relationships": [
+      {
+        "id": "r1",
+        "semanticId": "diagram.semantic.relationship.depends-on",
+        "source": "capability",
+        "target": "dependency",
+        "label": "depends on",
+        "accessibilityDescription": "capability depends on dependency."
+      },
+      {
+        "id": "r2",
+        "semanticId": "diagram.semantic.relationship.accountable-for",
+        "source": "role",
+        "target": "work",
+        "label": "accountable for",
+        "accessibilityDescription": "role accountable for work."
+      },
+      {
+        "id": "r3",
+        "semanticId": "diagram.semantic.relationship.depends-on",
+        "source": "work",
+        "target": "capability",
+        "label": "depends on",
+        "accessibilityDescription": "work depends on capability."
+      }
+    ],
+    "annotations": [],
+    "composition": []
+  },
+  "accessibility": {
+    "title": "Capability Architecture",
+    "shortDescription": "Show capabilities, work, and accountability.",
+    "longDescription": "Capability Architecture is a canonical explanatory reference diagram using template diagram.template.capability.capability-map. It contains 4 semantic nodes and 3 semantic relationships.",
+    "readingOrder": [
+      "capability",
+      "work",
+      "role",
+      "dependency",
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "decorativeElements": []
+  },
+  "outputs": {
+    "sourceFormat": "manifest",
+    "sourceFile": "packages/diagram-template-library/reference/generated/capability-architecture.diagram.json",
+    "generatedOutputs": [
+      "packages/diagram-template-library/reference/generated/capability-architecture.sidecar.json",
+      "packages/diagram-template-library/reference/generated/capability-architecture.accessibility.json",
+      "packages/diagram-template-library/reference/generated/capability-architecture.preview.md"
+    ],
+    "semanticSidecar": "packages/diagram-template-library/reference/generated/capability-architecture.sidecar.json",
+    "metadataEnrichment": false,
+    "svgElementMappings": [],
+    "printFallback": "Use label text and connector labels; do not rely on color.",
+    "grayscaleFallback": "Use connector style, labels, and reading order independent of color."
+  },
+  "provenance": {
+    "sourceReferences": [
+      "canon/design/diagram-semantics/templates/README.md"
+    ],
+    "generatedBy": "DESIGN-0004C",
+    "toolVersion": "0.1.0"
+  }
+}

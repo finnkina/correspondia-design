@@ -25,6 +25,7 @@ Correspondia design exists to help organizations understand themselves. The desi
 - [Documentation](packages/documentation/README.md) - developer and governance documentation.
 - [Examples](packages/examples/README.md) - validation reference implementations.
 - [Diagram Semantics Runtime](packages/diagram-semantics-runtime/README.md) - renderer-neutral manifest validation, semantic resolution, sidecar generation, accessibility generation, SVG metadata enrichment, CLI, and TypeScript API.
+- [Diagram Template Library](packages/diagram-template-library/README.md) - reusable governed diagram templates, canonical reference diagrams, output profiles, generated sidecars, and proof-of-consumption records.
 
 ## Exports
 
@@ -36,6 +37,7 @@ Correspondia design exists to help organizations understand themselves. The desi
 | Tailwind preset | `packages/tailwind/preset.cjs` |
 | Markdown reference | `packages/documentation/token-reference.md` |
 | Diagram semantics runtime | `packages/diagram-semantics-runtime/src/index.js` |
+| Diagram template library | `packages/diagram-template-library/generated/template-registry.json` |
 
 ## Validation
 

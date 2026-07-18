@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "0.1.0",
+  "identity": {
+    "id": "diagram.reference.organizational-correspondence-model",
+    "title": "Organizational Correspondence Conceptual Model",
+    "version": "0.1.0",
+    "lifecycleStatus": "approved",
+    "owner": "Correspondia Canon",
+    "steward": "Design Program",
+    "sourceLocation": "packages/diagram-template-library/reference/generated/organizational-correspondence-model.diagram.json",
+    "created": "2026-07-19",
+    "updated": "2026-07-19"
+  },
+  "classification": {
+    "diagramType": "conceptual-framework",
+    "profile": "documentation",
+    "audience": [
+      "researchers",
+      "architects"
+    ],
+    "purpose": "Explain correspondence among intent, representation, decision, and outcome.",
+    "medium": "markdown",
+    "canonicalScope": "Canonical reference diagram: canonical explanatory",
+    "versions": {
+      "diagramSemanticsRegistry": "0.1.0",
+      "diagramLanguage": "0.1.0",
+      "designSystem": "0.1.0"
+    }
+  },
+  "semantics": {
+    "nodes": [
+      {
+        "id": "intent",
+        "semanticId": "diagram.semantic.node.intent",
+        "label": "Intent"
+      },
+      {
+        "id": "representation",
+        "semanticId": "diagram.semantic.node.representation",
+        "label": "Representation"
+      },
+      {
+        "id": "decision",
+        "semanticId": "diagram.semantic.node.decision",
+        "label": "Decision"
+      },
+      {
+        "id": "outcome",
+        "semanticId": "diagram.semantic.node.outcome",
+        "label": "Outcome"
+      }
+    ],
+    "relationships": [
+      {
+        "id": "r1",
+        "semanticId": "diagram.semantic.relationship.corresponds-to",
+        "source": "representation",
+        "target": "intent",
+        "label": "corresponds to",
+        "accessibilityDescription": "representation corresponds to intent."
+      },
+      {
+        "id": "r2",
+        "semanticId": "diagram.semantic.relationship.corresponds-to",
+        "source": "outcome",
+        "target": "decision",
+        "label": "corresponds to",
+        "accessibilityDescription": "outcome corresponds to decision."
+      }
+    ],
+    "annotations": [],
+    "composition": []
+  },
+  "accessibility": {
+    "title": "Organizational Correspondence Conceptual Model",
+    "shortDescription": "Explain correspondence among intent, representation, decision, and outcome.",
+    "longDescription": "Organizational Correspondence Conceptual Model is a canonical explanatory reference diagram using template diagram.template.research.conceptual-model. It contains 4 semantic nodes and 2 semantic relationships.",
+    "readingOrder": [
+      "intent",
+      "representation",
+      "decision",
+      "outcome",
+      "r1",
+      "r2"
+    ],
+    "decorativeElements": []
+  },
+  "outputs": {
+    "sourceFormat": "manifest",
+    "sourceFile": "packages/diagram-template-library/reference/generated/organizational-correspondence-model.diagram.json",
+    "generatedOutputs": [
+      "packages/diagram-template-library/reference/generated/organizational-correspondence-model.sidecar.json",
+      "packages/diagram-template-library/reference/generated/organizational-correspondence-model.accessibility.json",
+      "packages/diagram-template-library/reference/generated/organizational-correspondence-model.preview.md"
+    ],
+    "semanticSidecar": "packages/diagram-template-library/reference/generated/organizational-correspondence-model.sidecar.json",
+    "metadataEnrichment": false,
+    "svgElementMappings": [],
+    "printFallback": "Use label text and connector labels; do not rely on color.",
+    "grayscaleFallback": "Use connector style, labels, and reading order independent of color."
+  },
+  "provenance": {
+    "sourceReferences": [
+      "canon/design/diagram-semantics/templates/README.md"
+    ],
+    "generatedBy": "DESIGN-0004C",
+    "toolVersion": "0.1.0"
+  }
+}

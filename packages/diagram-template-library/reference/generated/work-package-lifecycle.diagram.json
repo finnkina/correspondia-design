@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "0.1.0",
+  "identity": {
+    "id": "diagram.reference.work-package-lifecycle",
+    "title": "Organizational Work-Package Lifecycle",
+    "version": "0.1.0",
+    "lifecycleStatus": "approved",
+    "owner": "Correspondia Canon",
+    "steward": "Design Program",
+    "sourceLocation": "packages/diagram-template-library/reference/generated/work-package-lifecycle.diagram.json",
+    "created": "2026-07-19",
+    "updated": "2026-07-19"
+  },
+  "classification": {
+    "diagramType": "lifecycle",
+    "profile": "documentation",
+    "audience": [
+      "researchers",
+      "architects"
+    ],
+    "purpose": "Show work lifecycle states.",
+    "medium": "markdown",
+    "canonicalScope": "Canonical reference diagram: canonical explanatory",
+    "versions": {
+      "diagramSemanticsRegistry": "0.1.0",
+      "diagramLanguage": "0.1.0",
+      "designSystem": "0.1.0"
+    }
+  },
+  "semantics": {
+    "nodes": [
+      {
+        "id": "planned",
+        "semanticId": "diagram.semantic.node.state",
+        "label": "Planned"
+      },
+      {
+        "id": "active",
+        "semanticId": "diagram.semantic.node.state",
+        "label": "Active"
+      },
+      {
+        "id": "review",
+        "semanticId": "diagram.semantic.node.review",
+        "label": "Review"
+      },
+      {
+        "id": "closed",
+        "semanticId": "diagram.semantic.node.state",
+        "label": "Closed"
+      }
+    ],
+    "relationships": [
+      {
+        "id": "r1",
+        "semanticId": "diagram.semantic.relationship.transitions-to",
+        "source": "planned",
+        "target": "active",
+        "label": "transitions to",
+        "accessibilityDescription": "planned transitions to active."
+      },
+      {
+        "id": "r2",
+        "semanticId": "diagram.semantic.relationship.approves",
+        "source": "review",
+        "target": "closed",
+        "label": "approves",
+        "accessibilityDescription": "review approves closed."
+      }
+    ],
+    "annotations": [],
+    "composition": []
+  },
+  "accessibility": {
+    "title": "Organizational Work-Package Lifecycle",
+    "shortDescription": "Show work lifecycle states.",
+    "longDescription": "Organizational Work-Package Lifecycle is a canonical explanatory reference diagram using template diagram.template.lifecycle.linear-process. It contains 4 semantic nodes and 2 semantic relationships.",
+    "readingOrder": [
+      "planned",
+      "active",
+      "review",
+      "closed",
+      "r1",
+      "r2"
+    ],
+    "decorativeElements": []
+  },
+  "outputs": {
+    "sourceFormat": "manifest",
+    "sourceFile": "packages/diagram-template-library/reference/generated/work-package-lifecycle.diagram.json",
+    "generatedOutputs": [
+      "packages/diagram-template-library/reference/generated/work-package-lifecycle.sidecar.json",
+      "packages/diagram-template-library/reference/generated/work-package-lifecycle.accessibility.json",
+      "packages/diagram-template-library/reference/generated/work-package-lifecycle.preview.md"
+    ],
+    "semanticSidecar": "packages/diagram-template-library/reference/generated/work-package-lifecycle.sidecar.json",
+    "metadataEnrichment": false,
+    "svgElementMappings": [],
+    "printFallback": "Use label text and connector labels; do not rely on color.",
+    "grayscaleFallback": "Use connector style, labels, and reading order independent of color."
+  },
+  "provenance": {
+    "sourceReferences": [
+      "canon/design/diagram-semantics/templates/README.md"
+    ],
+    "generatedBy": "DESIGN-0004C",
+    "toolVersion": "0.1.0"
+  }
+}

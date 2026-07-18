@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "0.1.0",
+  "identity": {
+    "id": "diagram.reference.public-product-entry",
+    "title": "Public To Product Entry Journey",
+    "version": "0.1.0",
+    "lifecycleStatus": "approved",
+    "owner": "Correspondia Canon",
+    "steward": "Design Program",
+    "sourceLocation": "packages/diagram-template-library/reference/generated/public-product-entry.diagram.json",
+    "created": "2026-07-19",
+    "updated": "2026-07-19"
+  },
+  "classification": {
+    "diagramType": "interaction-flow",
+    "profile": "documentation",
+    "audience": [
+      "researchers",
+      "architects"
+    ],
+    "purpose": "Show public user journey into product understanding.",
+    "medium": "markdown",
+    "canonicalScope": "Canonical reference diagram: canonical explanatory",
+    "versions": {
+      "diagramSemanticsRegistry": "0.1.0",
+      "diagramLanguage": "0.1.0",
+      "designSystem": "0.1.0"
+    }
+  },
+  "semantics": {
+    "nodes": [
+      {
+        "id": "human",
+        "semanticId": "diagram.semantic.node.human-participant",
+        "label": "Visitor"
+      },
+      {
+        "id": "activity",
+        "semanticId": "diagram.semantic.node.activity",
+        "label": "Explore"
+      },
+      {
+        "id": "decision",
+        "semanticId": "diagram.semantic.node.decision",
+        "label": "Decision"
+      },
+      {
+        "id": "outcome",
+        "semanticId": "diagram.semantic.node.outcome",
+        "label": "Entry Outcome"
+      }
+    ],
+    "relationships": [
+      {
+        "id": "r1",
+        "semanticId": "diagram.semantic.relationship.responsible-for",
+        "source": "human",
+        "target": "activity",
+        "label": "responsible for",
+        "accessibilityDescription": "human responsible for activity."
+      },
+      {
+        "id": "r2",
+        "semanticId": "diagram.semantic.relationship.triggers",
+        "source": "decision",
+        "target": "activity",
+        "label": "triggers",
+        "accessibilityDescription": "decision triggers activity."
+      },
+      {
+        "id": "r3",
+        "semanticId": "diagram.semantic.relationship.produces",
+        "source": "activity",
+        "target": "outcome",
+        "label": "produces",
+        "accessibilityDescription": "activity produces outcome."
+      }
+    ],
+    "annotations": [],
+    "composition": []
+  },
+  "accessibility": {
+    "title": "Public To Product Entry Journey",
+    "shortDescription": "Show public user journey into product understanding.",
+    "longDescription": "Public To Product Entry Journey is a canonical explanatory reference diagram using template diagram.template.product.user-journey. It contains 4 semantic nodes and 3 semantic relationships.",
+    "readingOrder": [
+      "human",
+      "activity",
+      "decision",
+      "outcome",
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "decorativeElements": []
+  },
+  "outputs": {
+    "sourceFormat": "manifest",
+    "sourceFile": "packages/diagram-template-library/reference/generated/public-product-entry.diagram.json",
+    "generatedOutputs": [
+      "packages/diagram-template-library/reference/generated/public-product-entry.sidecar.json",
+      "packages/diagram-template-library/reference/generated/public-product-entry.accessibility.json",
+      "packages/diagram-template-library/reference/generated/public-product-entry.preview.md"
+    ],
+    "semanticSidecar": "packages/diagram-template-library/reference/generated/public-product-entry.sidecar.json",
+    "metadataEnrichment": false,
+    "svgElementMappings": [],
+    "printFallback": "Use label text and connector labels; do not rely on color.",
+    "grayscaleFallback": "Use connector style, labels, and reading order independent of color."
+  },
+  "provenance": {
+    "sourceReferences": [
+      "canon/design/diagram-semantics/templates/README.md"
+    ],
+    "generatedBy": "DESIGN-0004C",
+    "toolVersion": "0.1.0"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://correspondia.design/schemas/diagram-template.schema.json",
+  "title": "Correspondia Diagram Template",
+  "type": "object",
+  "required": ["id", "family", "name", "description", "purpose", "diagramType", "audience", "complexity", "density", "medium", "orientation", "requiredSlots", "permittedRelationships", "outputProfiles", "parameterization", "lifecycleStatus", "owner", "steward", "version"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^diagram\\.template\\.[a-z0-9-]+\\.[a-z0-9-]+$" },
+    "family": { "type": "string" },
+    "name": { "type": "string" },
+    "description": { "type": "string" },
+    "purpose": { "type": "string" },
+    "diagramType": { "type": "string" },
+    "audience": { "type": "array", "items": { "type": "string" } },
+    "complexity": { "enum": ["foundational", "standard", "advanced"] },
+    "density": { "enum": ["low", "standard", "high"] },
+    "medium": { "type": "array", "items": { "type": "string" } },
+    "orientation": { "type": "array", "items": { "type": "string" } },
+    "requiredSlots": { "type": "array" },
+    "optionalSlots": { "type": "array" },
+    "permittedRelationships": { "type": "array" },
+    "prohibitedRelationships": { "type": "array" },
+    "compositionPrimitives": { "type": "array" },
+    "outputProfiles": { "type": "array" },
+    "parameterization": { "type": "object" },
+    "lifecycleStatus": { "enum": ["proposed", "active", "deprecated", "retired"] },
+    "owner": { "type": "string" },
+    "steward": { "type": "string" },
+    "version": { "type": "string" }
+  },
+  "additionalProperties": true
+}

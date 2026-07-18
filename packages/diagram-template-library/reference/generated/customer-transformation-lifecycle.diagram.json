@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "0.1.0",
+  "identity": {
+    "id": "diagram.reference.customer-transformation-lifecycle",
+    "title": "Customer Transformation Lifecycle",
+    "version": "0.1.0",
+    "lifecycleStatus": "approved",
+    "owner": "Correspondia Canon",
+    "steward": "Design Program",
+    "sourceLocation": "packages/diagram-template-library/reference/generated/customer-transformation-lifecycle.diagram.json",
+    "created": "2026-07-19",
+    "updated": "2026-07-19"
+  },
+  "classification": {
+    "diagramType": "process-flow",
+    "profile": "documentation",
+    "audience": [
+      "researchers",
+      "architects"
+    ],
+    "purpose": "Show transformation events and outcomes.",
+    "medium": "markdown",
+    "canonicalScope": "Canonical reference diagram: canonical explanatory",
+    "versions": {
+      "diagramSemanticsRegistry": "0.1.0",
+      "diagramLanguage": "0.1.0",
+      "designSystem": "0.1.0"
+    }
+  },
+  "semantics": {
+    "nodes": [
+      {
+        "id": "event1",
+        "semanticId": "diagram.semantic.node.event",
+        "label": "Discover"
+      },
+      {
+        "id": "activity",
+        "semanticId": "diagram.semantic.node.activity",
+        "label": "Represent"
+      },
+      {
+        "id": "workflow",
+        "semanticId": "diagram.semantic.node.workflow",
+        "label": "Adapt"
+      },
+      {
+        "id": "outcome",
+        "semanticId": "diagram.semantic.node.outcome",
+        "label": "Transformation Outcome"
+      }
+    ],
+    "relationships": [
+      {
+        "id": "r1",
+        "semanticId": "diagram.semantic.relationship.triggers",
+        "source": "event1",
+        "target": "activity",
+        "label": "triggers",
+        "accessibilityDescription": "event1 triggers activity."
+      },
+      {
+        "id": "r2",
+        "semanticId": "diagram.semantic.relationship.triggers",
+        "source": "event1",
+        "target": "workflow",
+        "label": "triggers",
+        "accessibilityDescription": "event1 triggers workflow."
+      },
+      {
+        "id": "r3",
+        "semanticId": "diagram.semantic.relationship.produces",
+        "source": "workflow",
+        "target": "outcome",
+        "label": "produces",
+        "accessibilityDescription": "workflow produces outcome."
+      }
+    ],
+    "annotations": [],
+    "composition": []
+  },
+  "accessibility": {
+    "title": "Customer Transformation Lifecycle",
+    "shortDescription": "Show transformation events and outcomes.",
+    "longDescription": "Customer Transformation Lifecycle is a canonical explanatory reference diagram using template diagram.template.product.user-journey. It contains 4 semantic nodes and 3 semantic relationships.",
+    "readingOrder": [
+      "event1",
+      "activity",
+      "workflow",
+      "outcome",
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "decorativeElements": []
+  },
+  "outputs": {
+    "sourceFormat": "manifest",
+    "sourceFile": "packages/diagram-template-library/reference/generated/customer-transformation-lifecycle.diagram.json",
+    "generatedOutputs": [
+      "packages/diagram-template-library/reference/generated/customer-transformation-lifecycle.sidecar.json",
+      "packages/diagram-template-library/reference/generated/customer-transformation-lifecycle.accessibility.json",
+      "packages/diagram-template-library/reference/generated/customer-transformation-lifecycle.preview.md"
+    ],
+    "semanticSidecar": "packages/diagram-template-library/reference/generated/customer-transformation-lifecycle.sidecar.json",
+    "metadataEnrichment": false,
+    "svgElementMappings": [],
+    "printFallback": "Use label text and connector labels; do not rely on color.",
+    "grayscaleFallback": "Use connector style, labels, and reading order independent of color."
+  },
+  "provenance": {
+    "sourceReferences": [
+      "canon/design/diagram-semantics/templates/README.md"
+    ],
+    "generatedBy": "DESIGN-0004C",
+    "toolVersion": "0.1.0"
+  }
+}

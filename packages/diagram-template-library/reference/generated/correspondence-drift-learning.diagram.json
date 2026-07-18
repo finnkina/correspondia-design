@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "0.1.0",
+  "identity": {
+    "id": "diagram.reference.correspondence-drift-learning",
+    "title": "Correspondence Drift Review Learning And Adaptation",
+    "version": "0.1.0",
+    "lifecycleStatus": "approved",
+    "owner": "Correspondia Canon",
+    "steward": "Design Program",
+    "sourceLocation": "packages/diagram-template-library/reference/generated/correspondence-drift-learning.diagram.json",
+    "created": "2026-07-19",
+    "updated": "2026-07-19"
+  },
+  "classification": {
+    "diagramType": "assessment-model",
+    "profile": "documentation",
+    "audience": [
+      "researchers",
+      "architects"
+    ],
+    "purpose": "Show drift and adaptation.",
+    "medium": "markdown",
+    "canonicalScope": "Canonical reference diagram: canonical explanatory",
+    "versions": {
+      "diagramSemanticsRegistry": "0.1.0",
+      "diagramLanguage": "0.1.0",
+      "designSystem": "0.1.0"
+    }
+  },
+  "semantics": {
+    "nodes": [
+      {
+        "id": "representation",
+        "semanticId": "diagram.semantic.node.representation",
+        "label": "Representation"
+      },
+      {
+        "id": "intent",
+        "semanticId": "diagram.semantic.node.intent",
+        "label": "Intent"
+      },
+      {
+        "id": "recommendation",
+        "semanticId": "diagram.semantic.node.recommendation",
+        "label": "Recommendation"
+      },
+      {
+        "id": "learning",
+        "semanticId": "diagram.semantic.node.learning",
+        "label": "Learning"
+      },
+      {
+        "id": "outcome",
+        "semanticId": "diagram.semantic.node.outcome",
+        "label": "Outcome"
+      }
+    ],
+    "relationships": [
+      {
+        "id": "r1",
+        "semanticId": "diagram.semantic.relationship.drifts-from",
+        "source": "representation",
+        "target": "intent",
+        "label": "drifts from",
+        "accessibilityDescription": "representation drifts from intent."
+      },
+      {
+        "id": "r2",
+        "semanticId": "diagram.semantic.relationship.adapts",
+        "source": "recommendation",
+        "target": "representation",
+        "label": "adapts",
+        "accessibilityDescription": "recommendation adapts representation."
+      },
+      {
+        "id": "r3",
+        "semanticId": "diagram.semantic.relationship.learns-from",
+        "source": "learning",
+        "target": "outcome",
+        "label": "learns from",
+        "accessibilityDescription": "learning learns from outcome."
+      }
+    ],
+    "annotations": [],
+    "composition": []
+  },
+  "accessibility": {
+    "title": "Correspondence Drift Review Learning And Adaptation",
+    "shortDescription": "Show drift and adaptation.",
+    "longDescription": "Correspondence Drift Review Learning And Adaptation is a canonical explanatory reference diagram using template diagram.template.loop.drift-adaptation. It contains 5 semantic nodes and 3 semantic relationships.",
+    "readingOrder": [
+      "representation",
+      "intent",
+      "recommendation",
+      "learning",
+      "outcome",
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "decorativeElements": []
+  },
+  "outputs": {
+    "sourceFormat": "manifest",
+    "sourceFile": "packages/diagram-template-library/reference/generated/correspondence-drift-learning.diagram.json",
+    "generatedOutputs": [
+      "packages/diagram-template-library/reference/generated/correspondence-drift-learning.sidecar.json",
+      "packages/diagram-template-library/reference/generated/correspondence-drift-learning.accessibility.json",
+      "packages/diagram-template-library/reference/generated/correspondence-drift-learning.preview.md"
+    ],
+    "semanticSidecar": "packages/diagram-template-library/reference/generated/correspondence-drift-learning.sidecar.json",
+    "metadataEnrichment": false,
+    "svgElementMappings": [],
+    "printFallback": "Use label text and connector labels; do not rely on color.",
+    "grayscaleFallback": "Use connector style, labels, and reading order independent of color."
+  },
+  "provenance": {
+    "sourceReferences": [
+      "canon/design/diagram-semantics/templates/README.md"
+    ],
+    "generatedBy": "DESIGN-0004C",
+    "toolVersion": "0.1.0"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "0.1.0",
+  "identity": {
+    "id": "diagram.reference.human-ai-governance",
+    "title": "Human And AI Participation Within Governance Boundaries",
+    "version": "0.1.0",
+    "lifecycleStatus": "approved",
+    "owner": "Correspondia Canon",
+    "steward": "Design Program",
+    "sourceLocation": "packages/diagram-template-library/reference/generated/human-ai-governance.diagram.json",
+    "created": "2026-07-19",
+    "updated": "2026-07-19"
+  },
+  "classification": {
+    "diagramType": "organizational-structure",
+    "profile": "documentation",
+    "audience": [
+      "researchers",
+      "architects"
+    ],
+    "purpose": "Show governed human and AI participation.",
+    "medium": "markdown",
+    "canonicalScope": "Canonical reference diagram: canonical explanatory",
+    "versions": {
+      "diagramSemanticsRegistry": "0.1.0",
+      "diagramLanguage": "0.1.0",
+      "designSystem": "0.1.0"
+    }
+  },
+  "semantics": {
+    "nodes": [
+      {
+        "id": "organization",
+        "semanticId": "diagram.semantic.node.organization",
+        "label": "Organization"
+      },
+      {
+        "id": "human",
+        "semanticId": "diagram.semantic.node.human-participant",
+        "label": "Human"
+      },
+      {
+        "id": "ai",
+        "semanticId": "diagram.semantic.node.ai-participant",
+        "label": "AI"
+      },
+      {
+        "id": "authority",
+        "semanticId": "diagram.semantic.node.authority",
+        "label": "Authority"
+      }
+    ],
+    "relationships": [
+      {
+        "id": "r1",
+        "semanticId": "diagram.semantic.relationship.member-of",
+        "source": "human",
+        "target": "organization",
+        "label": "member of",
+        "accessibilityDescription": "human member of organization."
+      },
+      {
+        "id": "r2",
+        "semanticId": "diagram.semantic.relationship.member-of",
+        "source": "ai",
+        "target": "organization",
+        "label": "member of",
+        "accessibilityDescription": "ai member of organization."
+      },
+      {
+        "id": "r3",
+        "semanticId": "diagram.semantic.relationship.authorized-by",
+        "source": "authority",
+        "target": "ai",
+        "label": "authorized by",
+        "accessibilityDescription": "authority authorized by ai."
+      }
+    ],
+    "annotations": [],
+    "composition": []
+  },
+  "accessibility": {
+    "title": "Human And AI Participation Within Governance Boundaries",
+    "shortDescription": "Show governed human and AI participation.",
+    "longDescription": "Human And AI Participation Within Governance Boundaries is a canonical explanatory reference diagram using template diagram.template.organization.governance-boundary. It contains 4 semantic nodes and 3 semantic relationships.",
+    "readingOrder": [
+      "organization",
+      "human",
+      "ai",
+      "authority",
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "decorativeElements": []
+  },
+  "outputs": {
+    "sourceFormat": "manifest",
+    "sourceFile": "packages/diagram-template-library/reference/generated/human-ai-governance.diagram.json",
+    "generatedOutputs": [
+      "packages/diagram-template-library/reference/generated/human-ai-governance.sidecar.json",
+      "packages/diagram-template-library/reference/generated/human-ai-governance.accessibility.json",
+      "packages/diagram-template-library/reference/generated/human-ai-governance.preview.md"
+    ],
+    "semanticSidecar": "packages/diagram-template-library/reference/generated/human-ai-governance.sidecar.json",
+    "metadataEnrichment": false,
+    "svgElementMappings": [],
+    "printFallback": "Use label text and connector labels; do not rely on color.",
+    "grayscaleFallback": "Use connector style, labels, and reading order independent of color."
+  },
+  "provenance": {
+    "sourceReferences": [
+      "canon/design/diagram-semantics/templates/README.md"
+    ],
+    "generatedBy": "DESIGN-0004C",
+    "toolVersion": "0.1.0"
+  }
+}

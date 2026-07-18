@@ -1,0 +1,106 @@
+{
+  "owner": "Correspondia Design Program",
+  "steward": "Correspondia Canon",
+  "lifecycleStatus": "active",
+  "version": "0.1.0",
+  "conformanceProfile": "documentation",
+  "sourceReferences": [
+    "canon/design/diagram-language/README.md",
+    "canon/design/diagram-semantics/README.md",
+    "canon/design/diagram-semantics/runtime/README.md"
+  ],
+  "appropriateUse": "Use when the communication need recurs across more than one Correspondia artifact.",
+  "inappropriateUse": "Do not use for one-off decoration or when required semantics are absent.",
+  "optionalSlots": [],
+  "prohibitedRelationships": [
+    "unregistered relationships",
+    "generic unlabeled arrows"
+  ],
+  "compositionPrimitives": [
+    "diagram.semantic.composition.group",
+    "diagram.semantic.composition.sequence"
+  ],
+  "readingOrder": [
+    "intent",
+    "representation",
+    "decision",
+    "outcome",
+    "learning"
+  ],
+  "titleRequirements": "Title must name the concept or communication purpose without marketing language.",
+  "captionRequirements": "Caption must state what the diagram explains, not merely repeat the title.",
+  "legendRequirements": "Legend required when more than two relationship families appear.",
+  "annotationRules": "Annotations may clarify source, evidence, uncertainty, or limitations without introducing new semantics.",
+  "accessibilityPrompts": [
+    "What is the diagram trying to help the reader understand?",
+    "Which element should be read first?",
+    "Which relationships are necessary for interpretation?",
+    "Which elements are decorative, if any?"
+  ],
+  "outputProfiles": [
+    "raw-hex-#ffffff"
+  ],
+  "parameterization": {
+    "safeSubstitutions": [
+      "title",
+      "instance labels",
+      "audience",
+      "output profile",
+      "evidence references"
+    ],
+    "constrainedExtensions": [
+      "repeat optional slot within declared maximum",
+      "switch approved orientation"
+    ],
+    "prohibitedModifications": [
+      "raw styling",
+      "unregistered semantic IDs",
+      "unlabeled relationship arrows"
+    ],
+    "requiresNewTemplate": [
+      "new recurring structural pattern"
+    ],
+    "requiresSemanticRegistryChange": [
+      "new canonical concept or relationship"
+    ]
+  },
+  "adaptationLimits": "Adapt content and labels, but preserve required semantic slots and permitted relationships.",
+  "examples": [],
+  "antiPatterns": [
+    "Using the template as a decorative infographic."
+  ],
+  "id": "diagram.template.invalid.raw-style",
+  "family": "cognitive-and-correspondence-loops",
+  "name": "Cognitive Correspondence Loop",
+  "description": "Connects intent, representation, decision, evidence, outcome, and learning.",
+  "purpose": "Explain the organizational cognitive loop.",
+  "diagramType": "conceptual-framework",
+  "audience": [
+    "public",
+    "executive",
+    "research"
+  ],
+  "complexity": "foundational",
+  "density": "standard",
+  "medium": [
+    "website",
+    "presentation",
+    "academic-paper"
+  ],
+  "orientation": [
+    "horizontal",
+    "circular"
+  ],
+  "requiredSlots": [
+    {
+      "id": "bad",
+      "semanticId": "diagram.semantic.node.not-real",
+      "min": 1,
+      "max": 1
+    }
+  ],
+  "permittedRelationships": [
+    "diagram.semantic.relationship.corresponds-to",
+    "diagram.semantic.relationship.learns-from"
+  ]
+}

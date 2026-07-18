@@ -4,7 +4,9 @@ on:
   pull_request:
     paths:
       - "packages/diagram-semantics-runtime/**"
+      - "packages/diagram-template-library/**"
       - "scripts/validate-diagram-runtime.mjs"
+      - "scripts/validate-diagram-template-library.mjs"
       - "tests/**"
       - "package.json"
   push:
@@ -12,7 +14,9 @@ on:
       - main
     paths:
       - "packages/diagram-semantics-runtime/**"
+      - "packages/diagram-template-library/**"
       - "scripts/validate-diagram-runtime.mjs"
+      - "scripts/validate-diagram-template-library.mjs"
       - "tests/**"
       - "package.json"
 

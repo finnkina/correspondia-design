@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "0.1.0",
+  "identity": {
+    "id": "diagram.reference.intent-to-work",
+    "title": "Intent To Work Derivation",
+    "version": "0.1.0",
+    "lifecycleStatus": "approved",
+    "owner": "Correspondia Canon",
+    "steward": "Design Program",
+    "sourceLocation": "packages/diagram-template-library/reference/generated/intent-to-work.diagram.json",
+    "created": "2026-07-19",
+    "updated": "2026-07-19"
+  },
+  "classification": {
+    "diagramType": "process-flow",
+    "profile": "documentation",
+    "audience": [
+      "researchers",
+      "architects"
+    ],
+    "purpose": "Show how intent leads to work and evidence.",
+    "medium": "markdown",
+    "canonicalScope": "Canonical reference diagram: canonical explanatory",
+    "versions": {
+      "diagramSemanticsRegistry": "0.1.0",
+      "diagramLanguage": "0.1.0",
+      "designSystem": "0.1.0"
+    }
+  },
+  "semantics": {
+    "nodes": [
+      {
+        "id": "intent",
+        "semanticId": "diagram.semantic.node.intent",
+        "label": "Intent"
+      },
+      {
+        "id": "work",
+        "semanticId": "diagram.semantic.node.work-package",
+        "label": "Work"
+      },
+      {
+        "id": "evidence",
+        "semanticId": "diagram.semantic.node.evidence",
+        "label": "Evidence"
+      },
+      {
+        "id": "outcome",
+        "semanticId": "diagram.semantic.node.outcome",
+        "label": "Outcome"
+      }
+    ],
+    "relationships": [
+      {
+        "id": "r1",
+        "semanticId": "diagram.semantic.relationship.depends-on",
+        "source": "work",
+        "target": "intent",
+        "label": "depends on",
+        "accessibilityDescription": "work depends on intent."
+      },
+      {
+        "id": "r2",
+        "semanticId": "diagram.semantic.relationship.produces",
+        "source": "work",
+        "target": "evidence",
+        "label": "produces",
+        "accessibilityDescription": "work produces evidence."
+      },
+      {
+        "id": "r3",
+        "semanticId": "diagram.semantic.relationship.produces",
+        "source": "work",
+        "target": "outcome",
+        "label": "produces",
+        "accessibilityDescription": "work produces outcome."
+      }
+    ],
+    "annotations": [],
+    "composition": []
+  },
+  "accessibility": {
+    "title": "Intent To Work Derivation",
+    "shortDescription": "Show how intent leads to work and evidence.",
+    "longDescription": "Intent To Work Derivation is a canonical explanatory reference diagram using template diagram.template.capability.work-derivation. It contains 4 semantic nodes and 3 semantic relationships.",
+    "readingOrder": [
+      "intent",
+      "work",
+      "evidence",
+      "outcome",
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "decorativeElements": []
+  },
+  "outputs": {
+    "sourceFormat": "manifest",
+    "sourceFile": "packages/diagram-template-library/reference/generated/intent-to-work.diagram.json",
+    "generatedOutputs": [
+      "packages/diagram-template-library/reference/generated/intent-to-work.sidecar.json",
+      "packages/diagram-template-library/reference/generated/intent-to-work.accessibility.json",
+      "packages/diagram-template-library/reference/generated/intent-to-work.preview.md"
+    ],
+    "semanticSidecar": "packages/diagram-template-library/reference/generated/intent-to-work.sidecar.json",
+    "metadataEnrichment": false,
+    "svgElementMappings": [],
+    "printFallback": "Use label text and connector labels; do not rely on color.",
+    "grayscaleFallback": "Use connector style, labels, and reading order independent of color."
+  },
+  "provenance": {
+    "sourceReferences": [
+      "canon/design/diagram-semantics/templates/README.md"
+    ],
+    "generatedBy": "DESIGN-0004C",
+    "toolVersion": "0.1.0"
+  }
+}

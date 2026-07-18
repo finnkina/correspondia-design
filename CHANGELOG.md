@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add DESIGN-0004C Canonical Diagram Template and Reference Library.
+- Add reusable template registry, template schema, 26 templates, 18 reference diagrams, 8 output profiles, generated sidecars, accessibility outputs, previews, proof-of-consumption records, and migration backlog.
 - Add DESIGN-0004B Diagram Semantics Tooling and Conformance Runtime.
 - Add canonical diagram manifest schema, runtime API, CLI, validation, deterministic sidecars, accessibility generation, bounded SVG enrichment, fixtures, reference integrations, and CI workflow.
 

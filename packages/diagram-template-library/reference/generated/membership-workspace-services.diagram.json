@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "0.1.0",
+  "identity": {
+    "id": "diagram.reference.membership-workspace-services",
+    "title": "Organization Membership Workspace And Service Ownership",
+    "version": "0.1.0",
+    "lifecycleStatus": "approved",
+    "owner": "Correspondia Canon",
+    "steward": "Design Program",
+    "sourceLocation": "packages/diagram-template-library/reference/generated/membership-workspace-services.diagram.json",
+    "created": "2026-07-19",
+    "updated": "2026-07-19"
+  },
+  "classification": {
+    "diagramType": "repository-topology",
+    "profile": "documentation",
+    "audience": [
+      "researchers",
+      "architects"
+    ],
+    "purpose": "Show organization ownership of workspace, repository, and projection.",
+    "medium": "markdown",
+    "canonicalScope": "Canonical reference diagram: canonical explanatory",
+    "versions": {
+      "diagramSemanticsRegistry": "0.1.0",
+      "diagramLanguage": "0.1.0",
+      "designSystem": "0.1.0"
+    }
+  },
+  "semantics": {
+    "nodes": [
+      {
+        "id": "organization",
+        "semanticId": "diagram.semantic.node.organization",
+        "label": "Organization"
+      },
+      {
+        "id": "workspace",
+        "semanticId": "diagram.semantic.node.workspace",
+        "label": "Workspace"
+      },
+      {
+        "id": "repository",
+        "semanticId": "diagram.semantic.node.repository",
+        "label": "Repository"
+      },
+      {
+        "id": "projection",
+        "semanticId": "diagram.semantic.node.projection",
+        "label": "Projection"
+      }
+    ],
+    "relationships": [
+      {
+        "id": "r1",
+        "semanticId": "diagram.semantic.relationship.contains",
+        "source": "organization",
+        "target": "workspace",
+        "label": "contains",
+        "accessibilityDescription": "organization contains workspace."
+      },
+      {
+        "id": "r2",
+        "semanticId": "diagram.semantic.relationship.owns",
+        "source": "organization",
+        "target": "repository",
+        "label": "owns",
+        "accessibilityDescription": "organization owns repository."
+      },
+      {
+        "id": "r3",
+        "semanticId": "diagram.semantic.relationship.projects",
+        "source": "repository",
+        "target": "projection",
+        "label": "projects",
+        "accessibilityDescription": "repository projects projection."
+      }
+    ],
+    "annotations": [],
+    "composition": []
+  },
+  "accessibility": {
+    "title": "Organization Membership Workspace And Service Ownership",
+    "shortDescription": "Show organization ownership of workspace, repository, and projection.",
+    "longDescription": "Organization Membership Workspace And Service Ownership is a canonical explanatory reference diagram using template diagram.template.organization.membership-services. It contains 4 semantic nodes and 3 semantic relationships.",
+    "readingOrder": [
+      "organization",
+      "workspace",
+      "repository",
+      "projection",
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "decorativeElements": []
+  },
+  "outputs": {
+    "sourceFormat": "manifest",
+    "sourceFile": "packages/diagram-template-library/reference/generated/membership-workspace-services.diagram.json",
+    "generatedOutputs": [
+      "packages/diagram-template-library/reference/generated/membership-workspace-services.sidecar.json",
+      "packages/diagram-template-library/reference/generated/membership-workspace-services.accessibility.json",
+      "packages/diagram-template-library/reference/generated/membership-workspace-services.preview.md"
+    ],
+    "semanticSidecar": "packages/diagram-template-library/reference/generated/membership-workspace-services.sidecar.json",
+    "metadataEnrichment": false,
+    "svgElementMappings": [],
+    "printFallback": "Use label text and connector labels; do not rely on color.",
+    "grayscaleFallback": "Use connector style, labels, and reading order independent of color."
+  },
+  "provenance": {
+    "sourceReferences": [
+      "canon/design/diagram-semantics/templates/README.md"
+    ],
+    "generatedBy": "DESIGN-0004C",
+    "toolVersion": "0.1.0"
+  }
+}

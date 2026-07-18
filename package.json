@@ -5,17 +5,20 @@
   "type": "module",
   "description": "Correspondia Design System foundation implementing Calm Intelligence.",
   "scripts": {
-    "test": "node scripts/validate-design-system.mjs && node scripts/validate-diagram-runtime.mjs && node --test tests/*.test.mjs",
-    "validate": "node scripts/validate-design-system.mjs && node scripts/validate-diagram-runtime.mjs && node --test tests/*.test.mjs",
+    "test": "node scripts/validate-design-system.mjs && node scripts/validate-diagram-runtime.mjs && node scripts/validate-diagram-template-library.mjs && node --test tests/*.test.mjs",
+    "validate": "node scripts/validate-design-system.mjs && node scripts/validate-diagram-runtime.mjs && node scripts/validate-diagram-template-library.mjs && node --test tests/*.test.mjs",
     "diagram:generate": "node scripts/validate-diagram-runtime.mjs --write",
-    "diagram:validate": "node scripts/validate-diagram-runtime.mjs"
+    "diagram:validate": "node scripts/validate-diagram-runtime.mjs",
+    "template:generate": "node scripts/validate-diagram-template-library.mjs --write",
+    "template:validate": "node scripts/validate-diagram-template-library.mjs"
   },
   "exports": {
     "./tokens": "./packages/tokens/tokens.json",
     "./css": "./packages/css/correspondia.css",
     "./tailwind": "./packages/tailwind/preset.cjs",
     "./typescript": "./packages/typescript/src/index.ts",
-    "./diagram-semantics-runtime": "./packages/diagram-semantics-runtime/src/index.js"
+    "./diagram-semantics-runtime": "./packages/diagram-semantics-runtime/src/index.js",
+    "./diagram-template-library": "./packages/diagram-template-library/generated/template-registry.json"
   },
   "bin": {
     "correspondia-diagram": "./packages/diagram-semantics-runtime/bin/correspondia-diagram.mjs"

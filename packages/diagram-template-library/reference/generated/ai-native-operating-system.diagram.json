@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "0.1.0",
+  "identity": {
+    "id": "diagram.reference.ai-native-operating-system",
+    "title": "AI-Native Organizational Operating-System Architecture",
+    "version": "0.1.0",
+    "lifecycleStatus": "approved",
+    "owner": "Correspondia Canon",
+    "steward": "Design Program",
+    "sourceLocation": "packages/diagram-template-library/reference/generated/ai-native-operating-system.diagram.json",
+    "created": "2026-07-19",
+    "updated": "2026-07-19"
+  },
+  "classification": {
+    "diagramType": "system-architecture",
+    "profile": "documentation",
+    "audience": [
+      "researchers",
+      "architects"
+    ],
+    "purpose": "Show governance, capabilities, repository, kernel, and projection.",
+    "medium": "markdown",
+    "canonicalScope": "Canonical reference diagram: canonical explanatory",
+    "versions": {
+      "diagramSemanticsRegistry": "0.1.0",
+      "diagramLanguage": "0.1.0",
+      "designSystem": "0.1.0"
+    }
+  },
+  "semantics": {
+    "nodes": [
+      {
+        "id": "policy",
+        "semanticId": "diagram.semantic.node.policy",
+        "label": "Policy"
+      },
+      {
+        "id": "capability",
+        "semanticId": "diagram.semantic.node.capability",
+        "label": "Capability"
+      },
+      {
+        "id": "repository",
+        "semanticId": "diagram.semantic.node.repository",
+        "label": "Repository"
+      },
+      {
+        "id": "kernel",
+        "semanticId": "diagram.semantic.node.organizational-knowledge-kernel",
+        "label": "Kernel"
+      },
+      {
+        "id": "projection",
+        "semanticId": "diagram.semantic.node.projection",
+        "label": "Projection"
+      }
+    ],
+    "relationships": [
+      {
+        "id": "r1",
+        "semanticId": "diagram.semantic.relationship.governs",
+        "source": "policy",
+        "target": "capability",
+        "label": "governs",
+        "accessibilityDescription": "policy governs capability."
+      },
+      {
+        "id": "r2",
+        "semanticId": "diagram.semantic.relationship.synchronizes-with",
+        "source": "repository",
+        "target": "kernel",
+        "label": "synchronizes with",
+        "accessibilityDescription": "repository synchronizes with kernel."
+      },
+      {
+        "id": "r3",
+        "semanticId": "diagram.semantic.relationship.projects",
+        "source": "kernel",
+        "target": "projection",
+        "label": "projects",
+        "accessibilityDescription": "kernel projects projection."
+      }
+    ],
+    "annotations": [],
+    "composition": []
+  },
+  "accessibility": {
+    "title": "AI-Native Organizational Operating-System Architecture",
+    "shortDescription": "Show governance, capabilities, repository, kernel, and projection.",
+    "longDescription": "AI-Native Organizational Operating-System Architecture is a canonical explanatory reference diagram using template diagram.template.architecture.layered-system. It contains 5 semantic nodes and 3 semantic relationships.",
+    "readingOrder": [
+      "policy",
+      "capability",
+      "repository",
+      "kernel",
+      "projection",
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "decorativeElements": []
+  },
+  "outputs": {
+    "sourceFormat": "manifest",
+    "sourceFile": "packages/diagram-template-library/reference/generated/ai-native-operating-system.diagram.json",
+    "generatedOutputs": [
+      "packages/diagram-template-library/reference/generated/ai-native-operating-system.sidecar.json",
+      "packages/diagram-template-library/reference/generated/ai-native-operating-system.accessibility.json",
+      "packages/diagram-template-library/reference/generated/ai-native-operating-system.preview.md"
+    ],
+    "semanticSidecar": "packages/diagram-template-library/reference/generated/ai-native-operating-system.sidecar.json",
+    "metadataEnrichment": false,
+    "svgElementMappings": [],
+    "printFallback": "Use label text and connector labels; do not rely on color.",
+    "grayscaleFallback": "Use connector style, labels, and reading order independent of color."
+  },
+  "provenance": {
+    "sourceReferences": [
+      "canon/design/diagram-semantics/templates/README.md"
+    ],
+    "generatedBy": "DESIGN-0004C",
+    "toolVersion": "0.1.0"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "0.1.0",
+  "identity": {
+    "id": "diagram.reference.cognitive-loop",
+    "title": "Correspondia Organizational Cognitive Loop",
+    "version": "0.1.0",
+    "lifecycleStatus": "approved",
+    "owner": "Correspondia Canon",
+    "steward": "Design Program",
+    "sourceLocation": "packages/diagram-template-library/reference/generated/cognitive-loop.diagram.json",
+    "created": "2026-07-19",
+    "updated": "2026-07-19"
+  },
+  "classification": {
+    "diagramType": "conceptual-framework",
+    "profile": "documentation",
+    "audience": [
+      "researchers",
+      "architects"
+    ],
+    "purpose": "Explain the loop from intent to learning.",
+    "medium": "markdown",
+    "canonicalScope": "Canonical reference diagram: canonical explanatory",
+    "versions": {
+      "diagramSemanticsRegistry": "0.1.0",
+      "diagramLanguage": "0.1.0",
+      "designSystem": "0.1.0"
+    }
+  },
+  "semantics": {
+    "nodes": [
+      {
+        "id": "intent",
+        "semanticId": "diagram.semantic.node.intent",
+        "label": "Intent"
+      },
+      {
+        "id": "representation",
+        "semanticId": "diagram.semantic.node.representation",
+        "label": "Representation"
+      },
+      {
+        "id": "decision",
+        "semanticId": "diagram.semantic.node.decision",
+        "label": "Decision"
+      },
+      {
+        "id": "outcome",
+        "semanticId": "diagram.semantic.node.outcome",
+        "label": "Outcome"
+      },
+      {
+        "id": "learning",
+        "semanticId": "diagram.semantic.node.learning",
+        "label": "Learning"
+      }
+    ],
+    "relationships": [
+      {
+        "id": "r1",
+        "semanticId": "diagram.semantic.relationship.corresponds-to",
+        "source": "representation",
+        "target": "intent",
+        "label": "corresponds to",
+        "accessibilityDescription": "representation corresponds to intent."
+      },
+      {
+        "id": "r2",
+        "semanticId": "diagram.semantic.relationship.learns-from",
+        "source": "learning",
+        "target": "outcome",
+        "label": "learns from",
+        "accessibilityDescription": "learning learns from outcome."
+      }
+    ],
+    "annotations": [],
+    "composition": []
+  },
+  "accessibility": {
+    "title": "Correspondia Organizational Cognitive Loop",
+    "shortDescription": "Explain the loop from intent to learning.",
+    "longDescription": "Correspondia Organizational Cognitive Loop is a canonical explanatory reference diagram using template diagram.template.loop.cognitive-correspondence. It contains 5 semantic nodes and 2 semantic relationships.",
+    "readingOrder": [
+      "intent",
+      "representation",
+      "decision",
+      "outcome",
+      "learning",
+      "r1",
+      "r2"
+    ],
+    "decorativeElements": []
+  },
+  "outputs": {
+    "sourceFormat": "manifest",
+    "sourceFile": "packages/diagram-template-library/reference/generated/cognitive-loop.diagram.json",
+    "generatedOutputs": [
+      "packages/diagram-template-library/reference/generated/cognitive-loop.sidecar.json",
+      "packages/diagram-template-library/reference/generated/cognitive-loop.accessibility.json",
+      "packages/diagram-template-library/reference/generated/cognitive-loop.preview.md"
+    ],
+    "semanticSidecar": "packages/diagram-template-library/reference/generated/cognitive-loop.sidecar.json",
+    "metadataEnrichment": false,
+    "svgElementMappings": [],
+    "printFallback": "Use label text and connector labels; do not rely on color.",
+    "grayscaleFallback": "Use connector style, labels, and reading order independent of color."
+  },
+  "provenance": {
+    "sourceReferences": [
+      "canon/design/diagram-semantics/templates/README.md"
+    ],
+    "generatedBy": "DESIGN-0004C",
+    "toolVersion": "0.1.0"
+  }
+}

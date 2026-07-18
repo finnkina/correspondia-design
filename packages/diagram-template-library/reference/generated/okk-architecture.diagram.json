@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "0.1.0",
+  "identity": {
+    "id": "diagram.reference.okk-architecture",
+    "title": "Organizational Knowledge Kernel Architecture",
+    "version": "0.1.0",
+    "lifecycleStatus": "approved",
+    "owner": "Correspondia Canon",
+    "steward": "Design Program",
+    "sourceLocation": "packages/diagram-template-library/reference/generated/okk-architecture.diagram.json",
+    "created": "2026-07-19",
+    "updated": "2026-07-19"
+  },
+  "classification": {
+    "diagramType": "system-architecture",
+    "profile": "documentation",
+    "audience": [
+      "researchers",
+      "architects"
+    ],
+    "purpose": "Explain kernel context and projections.",
+    "medium": "markdown",
+    "canonicalScope": "Canonical reference diagram: canonical explanatory",
+    "versions": {
+      "diagramSemanticsRegistry": "0.1.0",
+      "diagramLanguage": "0.1.0",
+      "designSystem": "0.1.0"
+    }
+  },
+  "semantics": {
+    "nodes": [
+      {
+        "id": "repository",
+        "semanticId": "diagram.semantic.node.repository",
+        "label": "Repository"
+      },
+      {
+        "id": "kernel",
+        "semanticId": "diagram.semantic.node.organizational-knowledge-kernel",
+        "label": "Kernel"
+      },
+      {
+        "id": "projection",
+        "semanticId": "diagram.semantic.node.projection",
+        "label": "Projection"
+      },
+      {
+        "id": "policy",
+        "semanticId": "diagram.semantic.node.policy",
+        "label": "Policy"
+      }
+    ],
+    "relationships": [
+      {
+        "id": "r1",
+        "semanticId": "diagram.semantic.relationship.synchronizes-with",
+        "source": "repository",
+        "target": "kernel",
+        "label": "synchronizes with",
+        "accessibilityDescription": "repository synchronizes with kernel."
+      },
+      {
+        "id": "r2",
+        "semanticId": "diagram.semantic.relationship.projects",
+        "source": "kernel",
+        "target": "projection",
+        "label": "projects",
+        "accessibilityDescription": "kernel projects projection."
+      },
+      {
+        "id": "r3",
+        "semanticId": "diagram.semantic.relationship.governs",
+        "source": "policy",
+        "target": "kernel",
+        "label": "governs",
+        "accessibilityDescription": "policy governs kernel."
+      }
+    ],
+    "annotations": [],
+    "composition": []
+  },
+  "accessibility": {
+    "title": "Organizational Knowledge Kernel Architecture",
+    "shortDescription": "Explain kernel context and projections.",
+    "longDescription": "Organizational Knowledge Kernel Architecture is a canonical explanatory reference diagram using template diagram.template.okk.kernel-context. It contains 4 semantic nodes and 3 semantic relationships.",
+    "readingOrder": [
+      "repository",
+      "kernel",
+      "projection",
+      "policy",
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "decorativeElements": []
+  },
+  "outputs": {
+    "sourceFormat": "manifest",
+    "sourceFile": "packages/diagram-template-library/reference/generated/okk-architecture.diagram.json",
+    "generatedOutputs": [
+      "packages/diagram-template-library/reference/generated/okk-architecture.sidecar.json",
+      "packages/diagram-template-library/reference/generated/okk-architecture.accessibility.json",
+      "packages/diagram-template-library/reference/generated/okk-architecture.preview.md"
+    ],
+    "semanticSidecar": "packages/diagram-template-library/reference/generated/okk-architecture.sidecar.json",
+    "metadataEnrichment": false,
+    "svgElementMappings": [],
+    "printFallback": "Use label text and connector labels; do not rely on color.",
+    "grayscaleFallback": "Use connector style, labels, and reading order independent of color."
+  },
+  "provenance": {
+    "sourceReferences": [
+      "canon/design/diagram-semantics/templates/README.md"
+    ],
+    "generatedBy": "DESIGN-0004C",
+    "toolVersion": "0.1.0"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "0.1.0",
+  "identity": {
+    "id": "diagram.reference.kernel-revision-activation",
+    "title": "Kernel Revision And Activation Lifecycle",
+    "version": "0.1.0",
+    "lifecycleStatus": "approved",
+    "owner": "Correspondia Canon",
+    "steward": "Design Program",
+    "sourceLocation": "packages/diagram-template-library/reference/generated/kernel-revision-activation.diagram.json",
+    "created": "2026-07-19",
+    "updated": "2026-07-19"
+  },
+  "classification": {
+    "diagramType": "lifecycle",
+    "profile": "documentation",
+    "audience": [
+      "researchers",
+      "architects"
+    ],
+    "purpose": "Show revision activation lifecycle.",
+    "medium": "markdown",
+    "canonicalScope": "Canonical reference diagram: canonical explanatory",
+    "versions": {
+      "diagramSemanticsRegistry": "0.1.0",
+      "diagramLanguage": "0.1.0",
+      "designSystem": "0.1.0"
+    }
+  },
+  "semantics": {
+    "nodes": [
+      {
+        "id": "draft",
+        "semanticId": "diagram.semantic.node.state",
+        "label": "Candidate Revision"
+      },
+      {
+        "id": "approval",
+        "semanticId": "diagram.semantic.node.approval",
+        "label": "Approval"
+      },
+      {
+        "id": "active",
+        "semanticId": "diagram.semantic.node.state",
+        "label": "Activated Revision"
+      },
+      {
+        "id": "rollback",
+        "semanticId": "diagram.semantic.node.transition",
+        "label": "Rollback"
+      }
+    ],
+    "relationships": [
+      {
+        "id": "r1",
+        "semanticId": "diagram.semantic.relationship.approves",
+        "source": "approval",
+        "target": "active",
+        "label": "approves",
+        "accessibilityDescription": "approval approves active."
+      },
+      {
+        "id": "r2",
+        "semanticId": "diagram.semantic.relationship.transitions-to",
+        "source": "draft",
+        "target": "active",
+        "label": "transitions to",
+        "accessibilityDescription": "draft transitions to active."
+      },
+      {
+        "id": "r3",
+        "semanticId": "diagram.semantic.relationship.transitions-to",
+        "source": "rollback",
+        "target": "draft",
+        "label": "transitions to",
+        "accessibilityDescription": "rollback transitions to draft."
+      }
+    ],
+    "annotations": [],
+    "composition": []
+  },
+  "accessibility": {
+    "title": "Kernel Revision And Activation Lifecycle",
+    "shortDescription": "Show revision activation lifecycle.",
+    "longDescription": "Kernel Revision And Activation Lifecycle is a canonical explanatory reference diagram using template diagram.template.okk.revision-lifecycle. It contains 4 semantic nodes and 3 semantic relationships.",
+    "readingOrder": [
+      "draft",
+      "approval",
+      "active",
+      "rollback",
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "decorativeElements": []
+  },
+  "outputs": {
+    "sourceFormat": "manifest",
+    "sourceFile": "packages/diagram-template-library/reference/generated/kernel-revision-activation.diagram.json",
+    "generatedOutputs": [
+      "packages/diagram-template-library/reference/generated/kernel-revision-activation.sidecar.json",
+      "packages/diagram-template-library/reference/generated/kernel-revision-activation.accessibility.json",
+      "packages/diagram-template-library/reference/generated/kernel-revision-activation.preview.md"
+    ],
+    "semanticSidecar": "packages/diagram-template-library/reference/generated/kernel-revision-activation.sidecar.json",
+    "metadataEnrichment": false,
+    "svgElementMappings": [],
+    "printFallback": "Use label text and connector labels; do not rely on color.",
+    "grayscaleFallback": "Use connector style, labels, and reading order independent of color."
+  },
+  "provenance": {
+    "sourceReferences": [
+      "canon/design/diagram-semantics/templates/README.md"
+    ],
+    "generatedBy": "DESIGN-0004C",
+    "toolVersion": "0.1.0"
+  }
+}

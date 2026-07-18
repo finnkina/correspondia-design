@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "0.1.0",
+  "identity": {
+    "id": "diagram.reference.repository-kernel-projection",
+    "title": "Repository To Kernel To Projection Flow",
+    "version": "0.1.0",
+    "lifecycleStatus": "approved",
+    "owner": "Correspondia Canon",
+    "steward": "Design Program",
+    "sourceLocation": "packages/diagram-template-library/reference/generated/repository-kernel-projection.diagram.json",
+    "created": "2026-07-19",
+    "updated": "2026-07-19"
+  },
+  "classification": {
+    "diagramType": "repository-topology",
+    "profile": "documentation",
+    "audience": [
+      "researchers",
+      "architects"
+    ],
+    "purpose": "Show repository to kernel to projection relationship.",
+    "medium": "markdown",
+    "canonicalScope": "Canonical reference diagram: canonical explanatory",
+    "versions": {
+      "diagramSemanticsRegistry": "0.1.0",
+      "diagramLanguage": "0.1.0",
+      "designSystem": "0.1.0"
+    }
+  },
+  "semantics": {
+    "nodes": [
+      {
+        "id": "repository",
+        "semanticId": "diagram.semantic.node.repository",
+        "label": "Repository"
+      },
+      {
+        "id": "kernel",
+        "semanticId": "diagram.semantic.node.organizational-knowledge-kernel",
+        "label": "Kernel"
+      },
+      {
+        "id": "projection",
+        "semanticId": "diagram.semantic.node.projection",
+        "label": "Projection"
+      },
+      {
+        "id": "source",
+        "semanticId": "diagram.semantic.node.source",
+        "label": "Source"
+      }
+    ],
+    "relationships": [
+      {
+        "id": "r1",
+        "semanticId": "diagram.semantic.relationship.synchronizes-with",
+        "source": "repository",
+        "target": "kernel",
+        "label": "synchronizes with",
+        "accessibilityDescription": "repository synchronizes with kernel."
+      },
+      {
+        "id": "r2",
+        "semanticId": "diagram.semantic.relationship.projects",
+        "source": "kernel",
+        "target": "projection",
+        "label": "projects",
+        "accessibilityDescription": "kernel projects projection."
+      },
+      {
+        "id": "r3",
+        "semanticId": "diagram.semantic.relationship.derived-from",
+        "source": "projection",
+        "target": "source",
+        "label": "derived from",
+        "accessibilityDescription": "projection derived from source."
+      }
+    ],
+    "annotations": [],
+    "composition": []
+  },
+  "accessibility": {
+    "title": "Repository To Kernel To Projection Flow",
+    "shortDescription": "Show repository to kernel to projection relationship.",
+    "longDescription": "Repository To Kernel To Projection Flow is a canonical explanatory reference diagram using template diagram.template.architecture.projection-flow. It contains 4 semantic nodes and 3 semantic relationships.",
+    "readingOrder": [
+      "repository",
+      "kernel",
+      "projection",
+      "source",
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "decorativeElements": []
+  },
+  "outputs": {
+    "sourceFormat": "manifest",
+    "sourceFile": "packages/diagram-template-library/reference/generated/repository-kernel-projection.diagram.json",
+    "generatedOutputs": [
+      "packages/diagram-template-library/reference/generated/repository-kernel-projection.sidecar.json",
+      "packages/diagram-template-library/reference/generated/repository-kernel-projection.accessibility.json",
+      "packages/diagram-template-library/reference/generated/repository-kernel-projection.preview.md"
+    ],
+    "semanticSidecar": "packages/diagram-template-library/reference/generated/repository-kernel-projection.sidecar.json",
+    "metadataEnrichment": false,
+    "svgElementMappings": [],
+    "printFallback": "Use label text and connector labels; do not rely on color.",
+    "grayscaleFallback": "Use connector style, labels, and reading order independent of color."
+  },
+  "provenance": {
+    "sourceReferences": [
+      "canon/design/diagram-semantics/templates/README.md"
+    ],
+    "generatedBy": "DESIGN-0004C",
+    "toolVersion": "0.1.0"
+  }
+}

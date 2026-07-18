@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "0.1.0",
+  "identity": {
+    "id": "diagram.reference.evidence-assessment-recommendation",
+    "title": "Evidence To Assessment To Recommendation Chain",
+    "version": "0.1.0",
+    "lifecycleStatus": "approved",
+    "owner": "Correspondia Canon",
+    "steward": "Design Program",
+    "sourceLocation": "packages/diagram-template-library/reference/generated/evidence-assessment-recommendation.diagram.json",
+    "created": "2026-07-19",
+    "updated": "2026-07-19"
+  },
+  "classification": {
+    "diagramType": "assessment-model",
+    "profile": "documentation",
+    "audience": [
+      "researchers",
+      "architects"
+    ],
+    "purpose": "Show evidence, finding, recommendation, and adaptation.",
+    "medium": "markdown",
+    "canonicalScope": "Canonical reference diagram: canonical explanatory",
+    "versions": {
+      "diagramSemanticsRegistry": "0.1.0",
+      "diagramLanguage": "0.1.0",
+      "designSystem": "0.1.0"
+    }
+  },
+  "semantics": {
+    "nodes": [
+      {
+        "id": "assessment",
+        "semanticId": "diagram.semantic.node.assessment",
+        "label": "Assessment"
+      },
+      {
+        "id": "finding",
+        "semanticId": "diagram.semantic.node.finding",
+        "label": "Finding"
+      },
+      {
+        "id": "recommendation",
+        "semanticId": "diagram.semantic.node.recommendation",
+        "label": "Recommendation"
+      },
+      {
+        "id": "capability",
+        "semanticId": "diagram.semantic.node.capability",
+        "label": "Capability"
+      }
+    ],
+    "relationships": [
+      {
+        "id": "r1",
+        "semanticId": "diagram.semantic.relationship.produces",
+        "source": "assessment",
+        "target": "finding",
+        "label": "produces",
+        "accessibilityDescription": "assessment produces finding."
+      },
+      {
+        "id": "r2",
+        "semanticId": "diagram.semantic.relationship.adapts",
+        "source": "recommendation",
+        "target": "capability",
+        "label": "adapts",
+        "accessibilityDescription": "recommendation adapts capability."
+      },
+      {
+        "id": "r3",
+        "semanticId": "diagram.semantic.relationship.validates",
+        "source": "assessment",
+        "target": "finding",
+        "label": "validates",
+        "accessibilityDescription": "assessment validates finding."
+      }
+    ],
+    "annotations": [],
+    "composition": []
+  },
+  "accessibility": {
+    "title": "Evidence To Assessment To Recommendation Chain",
+    "shortDescription": "Show evidence, finding, recommendation, and adaptation.",
+    "longDescription": "Evidence To Assessment To Recommendation Chain is a canonical explanatory reference diagram using template diagram.template.evidence.assessment-recommendation. It contains 4 semantic nodes and 3 semantic relationships.",
+    "readingOrder": [
+      "assessment",
+      "finding",
+      "recommendation",
+      "capability",
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "decorativeElements": []
+  },
+  "outputs": {
+    "sourceFormat": "manifest",
+    "sourceFile": "packages/diagram-template-library/reference/generated/evidence-assessment-recommendation.diagram.json",
+    "generatedOutputs": [
+      "packages/diagram-template-library/reference/generated/evidence-assessment-recommendation.sidecar.json",
+      "packages/diagram-template-library/reference/generated/evidence-assessment-recommendation.accessibility.json",
+      "packages/diagram-template-library/reference/generated/evidence-assessment-recommendation.preview.md"
+    ],
+    "semanticSidecar": "packages/diagram-template-library/reference/generated/evidence-assessment-recommendation.sidecar.json",
+    "metadataEnrichment": false,
+    "svgElementMappings": [],
+    "printFallback": "Use label text and connector labels; do not rely on color.",
+    "grayscaleFallback": "Use connector style, labels, and reading order independent of color."
+  },
+  "provenance": {
+    "sourceReferences": [
+      "canon/design/diagram-semantics/templates/README.md"
+    ],
+    "generatedBy": "DESIGN-0004C",
+    "toolVersion": "0.1.0"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "0.1.0",
+  "identity": {
+    "id": "diagram.reference.cognitive-integrity",
+    "title": "Cognitive Integrity Relationship",
+    "version": "0.1.0",
+    "lifecycleStatus": "approved",
+    "owner": "Correspondia Canon",
+    "steward": "Design Program",
+    "sourceLocation": "packages/diagram-template-library/reference/generated/cognitive-integrity.diagram.json",
+    "created": "2026-07-19",
+    "updated": "2026-07-19"
+  },
+  "classification": {
+    "diagramType": "research-figure",
+    "profile": "documentation",
+    "audience": [
+      "researchers",
+      "architects"
+    ],
+    "purpose": "Show evidence and claims supporting cognitive integrity.",
+    "medium": "markdown",
+    "canonicalScope": "Canonical reference diagram: canonical explanatory",
+    "versions": {
+      "diagramSemanticsRegistry": "0.1.0",
+      "diagramLanguage": "0.1.0",
+      "designSystem": "0.1.0"
+    }
+  },
+  "semantics": {
+    "nodes": [
+      {
+        "id": "evidence",
+        "semanticId": "diagram.semantic.node.evidence",
+        "label": "Evidence"
+      },
+      {
+        "id": "claim",
+        "semanticId": "diagram.semantic.node.claim",
+        "label": "Cognitive Integrity Claim"
+      },
+      {
+        "id": "representation",
+        "semanticId": "diagram.semantic.node.representation",
+        "label": "Representation"
+      }
+    ],
+    "relationships": [
+      {
+        "id": "r1",
+        "semanticId": "diagram.semantic.relationship.evidences",
+        "source": "evidence",
+        "target": "claim",
+        "label": "evidences",
+        "accessibilityDescription": "evidence evidences claim."
+      },
+      {
+        "id": "r2",
+        "semanticId": "diagram.semantic.relationship.derived-from",
+        "source": "representation",
+        "target": "evidence",
+        "label": "derived from",
+        "accessibilityDescription": "representation derived from evidence."
+      }
+    ],
+    "annotations": [],
+    "composition": []
+  },
+  "accessibility": {
+    "title": "Cognitive Integrity Relationship",
+    "shortDescription": "Show evidence and claims supporting cognitive integrity.",
+    "longDescription": "Cognitive Integrity Relationship is a canonical explanatory reference diagram using template diagram.template.evidence.claim-chain. It contains 3 semantic nodes and 2 semantic relationships.",
+    "readingOrder": [
+      "evidence",
+      "claim",
+      "representation",
+      "r1",
+      "r2"
+    ],
+    "decorativeElements": []
+  },
+  "outputs": {
+    "sourceFormat": "manifest",
+    "sourceFile": "packages/diagram-template-library/reference/generated/cognitive-integrity.diagram.json",
+    "generatedOutputs": [
+      "packages/diagram-template-library/reference/generated/cognitive-integrity.sidecar.json",
+      "packages/diagram-template-library/reference/generated/cognitive-integrity.accessibility.json",
+      "packages/diagram-template-library/reference/generated/cognitive-integrity.preview.md"
+    ],
+    "semanticSidecar": "packages/diagram-template-library/reference/generated/cognitive-integrity.sidecar.json",
+    "metadataEnrichment": false,
+    "svgElementMappings": [],
+    "printFallback": "Use label text and connector labels; do not rely on color.",
+    "grayscaleFallback": "Use connector style, labels, and reading order independent of color."
+  },
+  "provenance": {
+    "sourceReferences": [
+      "canon/design/diagram-semantics/templates/README.md"
+    ],
+    "generatedBy": "DESIGN-0004C",
+    "toolVersion": "0.1.0"
+  }
+}
