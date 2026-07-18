@@ -1,0 +1,25 @@
+{
+  "version": "0.1.0",
+  "families": {
+    "primary": "Inter, Source Sans 3, Aptos, system-ui, sans-serif",
+    "secondary": "Source Serif 4, Charter, Georgia, serif",
+    "mono": "IBM Plex Mono, SFMono-Regular, Consolas, monospace"
+  },
+  "styles": {
+    "display": { "size": "clamp(3rem, 6vw, 5.75rem)", "lineHeight": "1.02", "weight": 650 },
+    "heading": { "size": "2.25rem", "lineHeight": "1.15", "weight": 650 },
+    "title": { "size": "1.5rem", "lineHeight": "1.25", "weight": 620 },
+    "subtitle": { "size": "1.125rem", "lineHeight": "1.5", "weight": 500 },
+    "body": { "size": "1rem", "lineHeight": "1.65", "weight": 400 },
+    "caption": { "size": "0.875rem", "lineHeight": "1.45", "weight": 450 },
+    "code": { "size": "0.875rem", "lineHeight": "1.5", "weight": 450 },
+    "executiveReport": { "size": "1rem", "lineHeight": "1.55", "weight": 430 },
+    "publication": { "size": "1.0625rem", "lineHeight": "1.7", "weight": 400 }
+  },
+  "multilingual": {
+    "requireLatinExtended": true,
+    "fallbackRequired": true,
+    "avoidDisplayOnlyFonts": true
+  }
+}
+

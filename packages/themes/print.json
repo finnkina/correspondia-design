@@ -1,0 +1,30 @@
+{
+  "name": "Correspondia Print",
+  "mode": "print",
+  "version": "0.1.0",
+  "color": {
+    "background": "#FFFFFF",
+    "surface": "#FFFFFF",
+    "surfaceSubtle": "#F3F3F0",
+    "surfaceElevated": "#FFFFFF",
+    "textPrimary": "#111111",
+    "textSecondary": "#444444",
+    "textMuted": "#666666",
+    "border": "#B8B8B8",
+    "divider": "#D7D7D7",
+    "primaryAction": "#111111",
+    "secondaryAction": "#333333",
+    "focus": "#111111",
+    "success": "#222222",
+    "warning": "#222222",
+    "error": "#111111",
+    "information": "#222222",
+    "correspondence": "#222222",
+    "evidence": "#111111",
+    "learning": "#333333",
+    "memory": "#333333",
+    "governance": "#111111",
+    "drift": "#111111"
+  }
+}
+

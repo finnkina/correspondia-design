@@ -1,0 +1,30 @@
+{
+  "name": "Correspondia Dark",
+  "mode": "dark",
+  "version": "0.1.0",
+  "color": {
+    "background": "#171715",
+    "surface": "#22221F",
+    "surfaceSubtle": "#2B2A26",
+    "surfaceElevated": "#302F2A",
+    "textPrimary": "#F5F1E8",
+    "textSecondary": "#D7D0C4",
+    "textMuted": "#B8B0A3",
+    "border": "#514D45",
+    "divider": "#3C3933",
+    "primaryAction": "#8CC7D5",
+    "secondaryAction": "#91C8BE",
+    "focus": "#F0C36A",
+    "success": "#9AC49F",
+    "warning": "#F0C36A",
+    "error": "#D88A7F",
+    "information": "#9DBDCF",
+    "correspondence": "#91C8BE",
+    "evidence": "#F0C36A",
+    "learning": "#9AC49F",
+    "memory": "#D3B98A",
+    "governance": "#9DBDCF",
+    "drift": "#D88A7F"
+  }
+}
+

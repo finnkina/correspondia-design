@@ -1,0 +1,30 @@
+{
+  "name": "Correspondia Light",
+  "mode": "light",
+  "version": "0.1.0",
+  "color": {
+    "background": "#F7F4ED",
+    "surface": "#FFFFFF",
+    "surfaceSubtle": "#EEE9DF",
+    "surfaceElevated": "#FFFCF7",
+    "textPrimary": "#232320",
+    "textSecondary": "#4B4E49",
+    "textMuted": "#6C7069",
+    "border": "#D8D1C4",
+    "divider": "#E5DED2",
+    "primaryAction": "#1F5E73",
+    "secondaryAction": "#2F6F6B",
+    "focus": "#B7791F",
+    "success": "#4F7A57",
+    "warning": "#B7791F",
+    "error": "#9A4A3F",
+    "information": "#274B5A",
+    "correspondence": "#2F6F6B",
+    "evidence": "#B7791F",
+    "learning": "#4F7A57",
+    "memory": "#6A5A3C",
+    "governance": "#274B5A",
+    "drift": "#9A4A3F"
+  }
+}
+
