@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 160">
+  <rect id="node-intent" x="20" y="50" width="130" height="48"/>
+  <rect id="node-representation" x="180" y="50" width="150" height="48"/>
+  <rect id="node-decision" x="360" y="50" width="120" height="48"/>
+  <rect id="node-outcome" x="510" y="50" width="120" height="48"/>
+  <rect id="node-learning" x="660" y="50" width="120" height="48"/>
+</svg>

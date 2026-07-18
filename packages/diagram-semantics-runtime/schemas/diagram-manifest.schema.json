@@ -1,0 +1,180 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://correspondia.design/schemas/diagram-manifest.schema.json",
+  "title": "Correspondia Diagram Manifest",
+  "type": "object",
+  "required": ["schemaVersion", "identity", "classification", "semantics", "accessibility", "outputs", "provenance"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "const": "0.1.0" },
+    "identity": {
+      "type": "object",
+      "required": ["id", "title", "version", "lifecycleStatus", "owner", "steward", "sourceLocation", "created", "updated"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^diagram\\.[a-z0-9-]+(\\.[a-z0-9-]+)*$" },
+        "title": { "type": "string", "minLength": 3 },
+        "version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+        "lifecycleStatus": { "enum": ["draft", "review", "approved", "published", "deprecated", "retired"] },
+        "owner": { "type": "string", "minLength": 2 },
+        "steward": { "type": "string", "minLength": 2 },
+        "sourceLocation": { "type": "string", "minLength": 1 },
+        "created": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "updated": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+      }
+    },
+    "classification": {
+      "type": "object",
+      "required": ["diagramType", "profile", "audience", "purpose", "medium", "canonicalScope", "versions"],
+      "additionalProperties": false,
+      "properties": {
+        "diagramType": { "type": "string" },
+        "profile": { "enum": ["research-publication", "executive-presentation", "product-interface", "technical-architecture", "documentation", "assessment-report", "exploratory-internal-draft"] },
+        "audience": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "purpose": { "type": "string", "minLength": 8 },
+        "medium": { "enum": ["markdown", "svg", "pdf", "presentation", "website", "product-ui", "print"] },
+        "canonicalScope": { "type": "string", "minLength": 3 },
+        "versions": {
+          "type": "object",
+          "required": ["diagramSemanticsRegistry", "diagramLanguage", "designSystem"],
+          "additionalProperties": false,
+          "properties": {
+            "diagramSemanticsRegistry": { "type": "string" },
+            "diagramLanguage": { "type": "string" },
+            "designSystem": { "type": "string" }
+          }
+        }
+      }
+    },
+    "semantics": {
+      "type": "object",
+      "required": ["nodes", "relationships"],
+      "additionalProperties": false,
+      "properties": {
+        "nodes": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/node" },
+          "minItems": 1
+        },
+        "relationships": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/relationship" }
+        },
+        "annotations": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/annotation" },
+          "default": []
+        },
+        "composition": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/composition" },
+          "default": []
+        }
+      }
+    },
+    "accessibility": {
+      "type": "object",
+      "required": ["title", "shortDescription", "longDescription", "readingOrder"],
+      "additionalProperties": false,
+      "properties": {
+        "title": { "type": "string", "minLength": 3 },
+        "shortDescription": { "type": "string", "minLength": 12 },
+        "longDescription": { "type": "string", "minLength": 24 },
+        "readingOrder": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "decorativeElements": { "type": "array", "items": { "type": "string" }, "default": [] }
+      }
+    },
+    "outputs": {
+      "type": "object",
+      "required": ["sourceFormat", "sourceFile", "generatedOutputs", "semanticSidecar"],
+      "additionalProperties": false,
+      "properties": {
+        "sourceFormat": { "enum": ["manifest", "svg", "markdown", "mermaid-subset"] },
+        "sourceFile": { "type": "string", "minLength": 1 },
+        "renderer": { "type": "string" },
+        "generatedOutputs": { "type": "array", "items": { "type": "string" } },
+        "semanticSidecar": { "type": "string", "minLength": 1 },
+        "metadataEnrichment": { "type": "boolean", "default": false },
+        "svgElementMappings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["instanceId", "svgElementId"],
+            "additionalProperties": false,
+            "properties": {
+              "instanceId": { "type": "string" },
+              "svgElementId": { "type": "string" }
+            }
+          },
+          "default": []
+        },
+        "printFallback": { "type": "string", "minLength": 8 },
+        "grayscaleFallback": { "type": "string", "minLength": 8 }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "required": ["sourceReferences"],
+      "additionalProperties": false,
+      "properties": {
+        "sourceReferences": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "generatedBy": { "type": "string" },
+        "generatedAt": { "type": "string" },
+        "toolVersion": { "type": "string" },
+        "contentHash": { "type": "string" }
+      }
+    }
+  },
+  "$defs": {
+    "node": {
+      "type": "object",
+      "required": ["id", "semanticId", "label"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "semanticId": { "type": "string", "pattern": "^diagram\\.semantic\\.node\\.[a-z0-9-]+$" },
+        "label": { "type": "string", "minLength": 1 },
+        "canonicalObjectReference": { "type": "string" },
+        "evidenceReferences": { "type": "array", "items": { "type": "string" }, "default": [] },
+        "accessibilityLabel": { "type": "string" },
+        "decorative": { "type": "boolean", "default": false }
+      }
+    },
+    "relationship": {
+      "type": "object",
+      "required": ["id", "semanticId", "source", "target", "label"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "semanticId": { "type": "string", "pattern": "^diagram\\.semantic\\.relationship\\.[a-z0-9-]+$" },
+        "source": { "type": "string" },
+        "target": { "type": "string" },
+        "label": { "type": "string", "minLength": 1 },
+        "accessibilityDescription": { "type": "string" },
+        "inverseOf": { "type": "string" }
+      }
+    },
+    "annotation": {
+      "type": "object",
+      "required": ["id", "semanticId", "label"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "semanticId": { "type": "string", "pattern": "^diagram\\.semantic\\.annotation\\.[a-z0-9-]+$" },
+        "label": { "type": "string" },
+        "target": { "type": "string" }
+      }
+    },
+    "composition": {
+      "type": "object",
+      "required": ["id", "semanticId", "label"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "semanticId": { "type": "string", "pattern": "^diagram\\.semantic\\.composition\\.[a-z0-9-]+$" },
+        "label": { "type": "string" },
+        "contains": { "type": "array", "items": { "type": "string" }, "default": [] }
+      }
+    }
+  }
+}

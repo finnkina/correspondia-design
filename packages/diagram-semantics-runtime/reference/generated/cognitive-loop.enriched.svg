@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 160" role="img" aria-labelledby="diagram-reference-organizational-cognitive-loop-title diagram-reference-organizational-cognitive-loop-desc" data-correspondia-diagram-id="diagram.reference.organizational-cognitive-loop">
+<title id="diagram-reference-organizational-cognitive-loop-title">Organizational Cognitive Loop</title>
+<desc id="diagram-reference-organizational-cognitive-loop-desc">A loop connecting intent, representation, decision, outcome, and learning.</desc>
+<metadata data-correspondia-diagram-id="diagram.reference.organizational-cognitive-loop" data-correspondia-sidecar="packages/diagram-semantics-runtime/reference/generated/cognitive-loop.sidecar.json" data-correspondia-runtime-version="0.1.0" data-correspondia-registry-version="0.1.0">{&quot;conformance&quot;:{&quot;diagnosticCount&quot;:0,&quot;errors&quot;:0,&quot;status&quot;:&quot;conformant&quot;,&quot;warnings&quot;:0},&quot;hash&quot;:&quot;be49fbd155340b3221ddf1d390e36657b11aa1629eba4f30212f7040d10cc92f&quot;}</metadata>
+  <rect id="node-intent" x="20" y="50" width="130" height="48"/ data-correspondia-instance-id="intent" data-correspondia-semantic-id="diagram.semantic.node.intent">
+  <rect id="node-representation" x="180" y="50" width="150" height="48"/ data-correspondia-instance-id="representation" data-correspondia-semantic-id="diagram.semantic.node.representation">
+  <rect id="node-decision" x="360" y="50" width="120" height="48"/ data-correspondia-instance-id="decision" data-correspondia-semantic-id="diagram.semantic.node.decision">
+  <rect id="node-outcome" x="510" y="50" width="120" height="48"/ data-correspondia-instance-id="outcome" data-correspondia-semantic-id="diagram.semantic.node.outcome">
+  <rect id="node-learning" x="660" y="50" width="120" height="48"/ data-correspondia-instance-id="learning" data-correspondia-semantic-id="diagram.semantic.node.learning">
+</svg>
+

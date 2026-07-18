@@ -1,0 +1,33 @@
+name: Diagram Runtime Validation
+
+on:
+  pull_request:
+    paths:
+      - "packages/diagram-semantics-runtime/**"
+      - "scripts/validate-diagram-runtime.mjs"
+      - "tests/**"
+      - "package.json"
+  push:
+    branches:
+      - main
+    paths:
+      - "packages/diagram-semantics-runtime/**"
+      - "scripts/validate-diagram-runtime.mjs"
+      - "tests/**"
+      - "package.json"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: finnkina/correspondia-canon
+          path: canon-source
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm test
+        env:
+          CORRESPONDIA_DIAGRAM_REGISTRY: canon-source/canon/design/diagram-semantics/generated/diagram-semantics-registry.json

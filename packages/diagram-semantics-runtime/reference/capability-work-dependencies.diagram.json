@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "0.1.0",
+  "identity": { "id": "diagram.reference.capability-work-dependencies", "title": "Capability and Work Dependencies", "version": "0.1.0", "lifecycleStatus": "approved", "owner": "Correspondia Canon", "steward": "Design Program", "sourceLocation": "packages/diagram-semantics-runtime/reference/capability-work-dependencies.diagram.json", "created": "2026-07-18", "updated": "2026-07-18" },
+  "classification": { "diagramType": "capability-map", "profile": "documentation", "audience": ["program leads"], "purpose": "Show how work packages depend on capabilities and how roles are accountable for work.", "medium": "markdown", "canonicalScope": "Capability dependency reference integration", "versions": { "diagramSemanticsRegistry": "0.1.0", "diagramLanguage": "0.1.0", "designSystem": "0.1.0" } },
+  "semantics": {
+    "nodes": [
+      { "id": "capability", "semanticId": "diagram.semantic.node.capability", "label": "Capability" },
+      { "id": "work", "semanticId": "diagram.semantic.node.work-package", "label": "Work Package" },
+      { "id": "role", "semanticId": "diagram.semantic.node.role", "label": "Accountable Role" }
+    ],
+    "relationships": [
+      { "id": "work-depends-capability", "semanticId": "diagram.semantic.relationship.depends-on", "source": "work", "target": "capability", "label": "depends on", "accessibilityDescription": "The work package depends on the capability." },
+      { "id": "role-accountable-work", "semanticId": "diagram.semantic.relationship.accountable-for", "source": "role", "target": "work", "label": "accountable for", "accessibilityDescription": "The role is accountable for the work package." }
+    ],
+    "annotations": [],
+    "composition": []
+  },
+  "accessibility": { "title": "Capability and Work Dependencies", "shortDescription": "Work depends on capability and is accountable to a role.", "longDescription": "The diagram shows a work package depending on a capability, with a role accountable for the work package.", "readingOrder": ["role", "work", "role-accountable-work", "capability", "work-depends-capability"], "decorativeElements": [] },
+  "outputs": { "sourceFormat": "manifest", "sourceFile": "packages/diagram-semantics-runtime/reference/capability-work-dependencies.diagram.json", "generatedOutputs": ["packages/diagram-semantics-runtime/reference/generated/capability-work-dependencies.sidecar.json"], "semanticSidecar": "packages/diagram-semantics-runtime/reference/generated/capability-work-dependencies.sidecar.json", "metadataEnrichment": false, "svgElementMappings": [], "printFallback": "Use labeled dependency arrows.", "grayscaleFallback": "Use line style and labels for dependency and accountability." },
+  "provenance": { "sourceReferences": ["canon/design/diagram-semantics/reference-diagrams/capability-work-dependencies.json"], "generatedBy": "DESIGN-0004B" }
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "0.1.0",
+  "identity": { "id": "diagram.reference.evidence-assessment-chain", "title": "Evidence Assessment Chain", "version": "0.1.0", "lifecycleStatus": "approved", "owner": "Correspondia Canon", "steward": "Design Program", "sourceLocation": "packages/diagram-semantics-runtime/reference/evidence-assessment-chain.diagram.json", "created": "2026-07-18", "updated": "2026-07-18" },
+  "classification": { "diagramType": "evidence-chain", "profile": "assessment-report", "audience": ["researchers", "assessment reviewers"], "purpose": "Show evidence supporting a claim and validation of an assessment finding.", "medium": "pdf", "canonicalScope": "Evidence and assessment reference integration", "versions": { "diagramSemanticsRegistry": "0.1.0", "diagramLanguage": "0.1.0", "designSystem": "0.1.0" } },
+  "semantics": {
+    "nodes": [
+      { "id": "evidence", "semanticId": "diagram.semantic.node.evidence", "label": "Evidence" },
+      { "id": "claim", "semanticId": "diagram.semantic.node.claim", "label": "Claim" },
+      { "id": "validation", "semanticId": "diagram.semantic.node.validation", "label": "Validation" },
+      { "id": "finding", "semanticId": "diagram.semantic.node.finding", "label": "Finding" }
+    ],
+    "relationships": [
+      { "id": "evidence-claim", "semanticId": "diagram.semantic.relationship.evidences", "source": "evidence", "target": "claim", "label": "evidences", "accessibilityDescription": "Evidence supports the claim." },
+      { "id": "validation-finding", "semanticId": "diagram.semantic.relationship.validates", "source": "validation", "target": "finding", "label": "validates", "accessibilityDescription": "Validation confirms the finding." }
+    ],
+    "annotations": [],
+    "composition": []
+  },
+  "accessibility": { "title": "Evidence Assessment Chain", "shortDescription": "Evidence supports claims and validation supports findings.", "longDescription": "The diagram shows evidence connected to a claim and validation connected to a finding for an assessment chain.", "readingOrder": ["evidence", "claim", "evidence-claim", "validation", "finding", "validation-finding"], "decorativeElements": [] },
+  "outputs": { "sourceFormat": "manifest", "sourceFile": "packages/diagram-semantics-runtime/reference/evidence-assessment-chain.diagram.json", "generatedOutputs": ["packages/diagram-semantics-runtime/reference/generated/evidence-assessment-chain.sidecar.json"], "semanticSidecar": "packages/diagram-semantics-runtime/reference/generated/evidence-assessment-chain.sidecar.json", "metadataEnrichment": false, "svgElementMappings": [], "printFallback": "Use evidence and validation labels.", "grayscaleFallback": "Use labeled evidence connectors." },
+  "provenance": { "sourceReferences": ["canon/design/diagram-semantics/reference-diagrams/evidence-assessment-chain.json"], "generatedBy": "DESIGN-0004B" }
+}

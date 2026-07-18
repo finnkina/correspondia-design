@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "0.1.0",
+  "identity": {
+    "id": "diagram.reference.organizational-cognitive-loop",
+    "title": "Organizational Cognitive Loop",
+    "version": "0.1.0",
+    "lifecycleStatus": "approved",
+    "owner": "Correspondia Canon",
+    "steward": "Design Program",
+    "sourceLocation": "packages/diagram-semantics-runtime/fixtures/valid/cognitive-loop.diagram.json",
+    "created": "2026-07-18",
+    "updated": "2026-07-18"
+  },
+  "classification": {
+    "diagramType": "conceptual-framework",
+    "profile": "research-publication",
+    "audience": ["researchers", "executives"],
+    "purpose": "Explain the conceptual loop from organizational intent through representation, decision, work, evidence, outcome, and learning.",
+    "medium": "svg",
+    "canonicalScope": "Correspondia diagram semantics reference integration",
+    "versions": {
+      "diagramSemanticsRegistry": "0.1.0",
+      "diagramLanguage": "0.1.0",
+      "designSystem": "0.1.0"
+    }
+  },
+  "semantics": {
+    "nodes": [
+      { "id": "intent", "semanticId": "diagram.semantic.node.intent", "label": "Intent" },
+      { "id": "representation", "semanticId": "diagram.semantic.node.representation", "label": "Representation" },
+      { "id": "decision", "semanticId": "diagram.semantic.node.decision", "label": "Decision" },
+      { "id": "outcome", "semanticId": "diagram.semantic.node.outcome", "label": "Outcome" },
+      { "id": "learning", "semanticId": "diagram.semantic.node.learning", "label": "Learning" }
+    ],
+    "relationships": [
+      { "id": "intent-representation", "semanticId": "diagram.semantic.relationship.corresponds-to", "source": "representation", "target": "intent", "label": "corresponds to", "accessibilityDescription": "Representation is evaluated against organizational intent." },
+      { "id": "decision-outcome", "semanticId": "diagram.semantic.relationship.corresponds-to", "source": "outcome", "target": "decision", "label": "corresponds to", "accessibilityDescription": "Outcome is interpreted against the decision it follows." },
+      { "id": "learning-intent", "semanticId": "diagram.semantic.relationship.learns-from", "source": "learning", "target": "outcome", "label": "learns from", "accessibilityDescription": "Learning is derived from observed outcomes." }
+    ],
+    "annotations": [],
+    "composition": [
+      { "id": "loop", "semanticId": "diagram.semantic.composition.sequence", "label": "Cognitive loop", "contains": ["intent", "representation", "decision", "outcome", "learning"] }
+    ]
+  },
+  "accessibility": {
+    "title": "Organizational Cognitive Loop",
+    "shortDescription": "A loop connecting intent, representation, decision, outcome, and learning.",
+    "longDescription": "The diagram shows how organizational intent is represented, interpreted through decisions, compared with outcomes, and then used as a basis for learning.",
+    "readingOrder": ["intent", "representation", "intent-representation", "decision", "outcome", "decision-outcome", "learning", "learning-intent", "loop"],
+    "decorativeElements": []
+  },
+  "outputs": {
+    "sourceFormat": "svg",
+    "sourceFile": "packages/diagram-semantics-runtime/reference/cognitive-loop.svg",
+    "renderer": "supported-svg-subset",
+    "generatedOutputs": ["packages/diagram-semantics-runtime/reference/generated/cognitive-loop.sidecar.json"],
+    "semanticSidecar": "packages/diagram-semantics-runtime/reference/generated/cognitive-loop.sidecar.json",
+    "metadataEnrichment": true,
+    "svgElementMappings": [
+      { "instanceId": "intent", "svgElementId": "node-intent" },
+      { "instanceId": "representation", "svgElementId": "node-representation" },
+      { "instanceId": "decision", "svgElementId": "node-decision" },
+      { "instanceId": "outcome", "svgElementId": "node-outcome" },
+      { "instanceId": "learning", "svgElementId": "node-learning" }
+    ],
+    "printFallback": "Use labels and sequence numbering.",
+    "grayscaleFallback": "Use labels and connector styles independent of color."
+  },
+  "provenance": {
+    "sourceReferences": ["canon/design/diagram-semantics/reference-diagrams/organizational-cognitive-loop.json"],
+    "generatedBy": "DESIGN-0004B"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "0.1.0",
+  "identity": { "id": "diagram.reference.organization-membership-services", "title": "Organization Membership and Services", "version": "0.1.0", "lifecycleStatus": "approved", "owner": "Correspondia Canon", "steward": "Design Program", "sourceLocation": "packages/diagram-semantics-runtime/reference/organization-membership-services.diagram.json", "created": "2026-07-18", "updated": "2026-07-18" },
+  "classification": { "diagramType": "repository-topology", "profile": "documentation", "audience": ["architects", "maintainers"], "purpose": "Show membership, organization-owned services, repository references, and projection boundaries.", "medium": "markdown", "canonicalScope": "Organization services reference integration", "versions": { "diagramSemanticsRegistry": "0.1.0", "diagramLanguage": "0.1.0", "designSystem": "0.1.0" } },
+  "semantics": {
+    "nodes": [
+      { "id": "organization", "semanticId": "diagram.semantic.node.organization", "label": "Organization" },
+      { "id": "membership", "semanticId": "diagram.semantic.node.membership", "label": "Membership" },
+      { "id": "repository", "semanticId": "diagram.semantic.node.repository", "label": "Repository" },
+      { "id": "projection", "semanticId": "diagram.semantic.node.projection", "label": "Projection" },
+      { "id": "source", "semanticId": "diagram.semantic.node.source", "label": "Source" }
+    ],
+    "relationships": [
+      { "id": "organization-membership", "semanticId": "diagram.semantic.relationship.contains", "source": "organization", "target": "membership", "label": "contains", "accessibilityDescription": "Organization contains the membership representation." },
+      { "id": "org-repository", "semanticId": "diagram.semantic.relationship.owns", "source": "organization", "target": "repository", "label": "owns", "accessibilityDescription": "Organization owns the repository." },
+      { "id": "projection-source", "semanticId": "diagram.semantic.relationship.derived-from", "source": "projection", "target": "source", "label": "derived from", "accessibilityDescription": "Projection is derived from a source of authority." }
+    ],
+    "annotations": [],
+    "composition": []
+  },
+  "accessibility": { "title": "Organization Membership and Services", "shortDescription": "Organization membership, repositories, sources, and projections are related.", "longDescription": "The diagram shows membership represented inside an organization, organization ownership of a repository, and a projection derived from a source.", "readingOrder": ["organization", "membership", "organization-membership", "repository", "org-repository", "source", "projection", "projection-source"], "decorativeElements": [] },
+  "outputs": { "sourceFormat": "manifest", "sourceFile": "packages/diagram-semantics-runtime/reference/organization-membership-services.diagram.json", "generatedOutputs": ["packages/diagram-semantics-runtime/reference/generated/organization-membership-services.sidecar.json"], "semanticSidecar": "packages/diagram-semantics-runtime/reference/generated/organization-membership-services.sidecar.json", "metadataEnrichment": false, "svgElementMappings": [], "printFallback": "Use repository and projection labels.", "grayscaleFallback": "Use connector labels for ownership and derivation." },
+  "provenance": { "sourceReferences": ["canon/design/diagram-semantics/reference-diagrams/organization-membership-services.json"], "generatedBy": "DESIGN-0004B" }
+}

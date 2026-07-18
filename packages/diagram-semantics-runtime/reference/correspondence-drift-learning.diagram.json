@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "0.1.0",
+  "identity": { "id": "diagram.reference.correspondence-drift-learning", "title": "Correspondence Drift and Learning", "version": "0.1.0", "lifecycleStatus": "approved", "owner": "Correspondia Canon", "steward": "Design Program", "sourceLocation": "packages/diagram-semantics-runtime/reference/correspondence-drift-learning.diagram.json", "created": "2026-07-18", "updated": "2026-07-18" },
+  "classification": { "diagramType": "assessment-model", "profile": "assessment-report", "audience": ["assessment reviewers"], "purpose": "Show drift detection leading to recommendation, review, and learning.", "medium": "pdf", "canonicalScope": "Correspondence drift reference integration", "versions": { "diagramSemanticsRegistry": "0.1.0", "diagramLanguage": "0.1.0", "designSystem": "0.1.0" } },
+  "semantics": {
+    "nodes": [
+      { "id": "representation", "semanticId": "diagram.semantic.node.representation", "label": "Observed Representation" },
+      { "id": "intent", "semanticId": "diagram.semantic.node.intent", "label": "Intent" },
+      { "id": "drift", "semanticId": "diagram.semantic.node.drift", "label": "Drift" },
+      { "id": "recommendation", "semanticId": "diagram.semantic.node.recommendation", "label": "Recommendation" },
+      { "id": "outcome", "semanticId": "diagram.semantic.node.outcome", "label": "Outcome" },
+      { "id": "learning", "semanticId": "diagram.semantic.node.learning", "label": "Learning" }
+    ],
+    "relationships": [
+      { "id": "representation-drifts", "semanticId": "diagram.semantic.relationship.drifts-from", "source": "representation", "target": "intent", "label": "drifts from", "accessibilityDescription": "Observed representation drifts from intended state." },
+      { "id": "recommendation-adapts", "semanticId": "diagram.semantic.relationship.adapts", "source": "recommendation", "target": "representation", "label": "adapts", "accessibilityDescription": "Recommendation adapts the observed representation." },
+      { "id": "learning-from-outcome", "semanticId": "diagram.semantic.relationship.learns-from", "source": "learning", "target": "outcome", "label": "learns from", "accessibilityDescription": "Learning is derived from the outcome." }
+    ],
+    "annotations": [],
+    "composition": []
+  },
+  "accessibility": { "title": "Correspondence Drift and Learning", "shortDescription": "Drift from intent produces recommendation and learning.", "longDescription": "The diagram shows an observed representation drifting from intent, a recommendation adapting the representation, and organizational learning from the outcome.", "readingOrder": ["representation", "intent", "representation-drifts", "drift", "recommendation", "recommendation-adapts", "outcome", "learning", "learning-from-outcome"], "decorativeElements": [] },
+  "outputs": { "sourceFormat": "manifest", "sourceFile": "packages/diagram-semantics-runtime/reference/correspondence-drift-learning.diagram.json", "generatedOutputs": ["packages/diagram-semantics-runtime/reference/generated/correspondence-drift-learning.sidecar.json"], "semanticSidecar": "packages/diagram-semantics-runtime/reference/generated/correspondence-drift-learning.sidecar.json", "metadataEnrichment": false, "svgElementMappings": [], "printFallback": "Use drift and learning labels.", "grayscaleFallback": "Use dashed drift connector and labels." },
+  "provenance": { "sourceReferences": ["canon/design/diagram-semantics/reference-diagrams/correspondence-drift-learning.json"], "generatedBy": "DESIGN-0004B" }
+}

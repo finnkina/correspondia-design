@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "0.1.0",
+  "identity": { "id": "diagram.reference.okk-architecture", "title": "Organizational Knowledge Kernel Architecture", "version": "0.1.0", "lifecycleStatus": "approved", "owner": "Correspondia Canon", "steward": "Design Program", "sourceLocation": "packages/diagram-semantics-runtime/reference/okk-architecture.diagram.json", "created": "2026-07-18", "updated": "2026-07-18" },
+  "classification": { "diagramType": "system-architecture", "profile": "technical-architecture", "audience": ["architects"], "purpose": "Show how repositories, kernel state, and projections relate without defining a renderer.", "medium": "svg", "canonicalScope": "OKK reference integration", "versions": { "diagramSemanticsRegistry": "0.1.0", "diagramLanguage": "0.1.0", "designSystem": "0.1.0" } },
+  "semantics": {
+    "nodes": [
+      { "id": "repository", "semanticId": "diagram.semantic.node.repository", "label": "Organization Repository" },
+      { "id": "kernel", "semanticId": "diagram.semantic.node.organizational-knowledge-kernel", "label": "Organizational Knowledge Kernel" },
+      { "id": "projection", "semanticId": "diagram.semantic.node.projection", "label": "Runtime Projection" },
+      { "id": "policy", "semanticId": "diagram.semantic.node.policy", "label": "Governance Policy" }
+    ],
+    "relationships": [
+      { "id": "repo-kernel", "semanticId": "diagram.semantic.relationship.synchronizes-with", "source": "repository", "target": "kernel", "label": "synchronizes with", "accessibilityDescription": "Repository state synchronizes with the Organizational Knowledge Kernel." },
+      { "id": "kernel-projection", "semanticId": "diagram.semantic.relationship.projects", "source": "kernel", "target": "projection", "label": "projects", "accessibilityDescription": "Kernel state projects a runtime representation." },
+      { "id": "policy-kernel", "semanticId": "diagram.semantic.relationship.governs", "source": "policy", "target": "kernel", "label": "governs", "accessibilityDescription": "Governance policy governs kernel activation and use." }
+    ],
+    "annotations": [],
+    "composition": []
+  },
+  "accessibility": { "title": "Organizational Knowledge Kernel Architecture", "shortDescription": "Repository state synchronizes with kernel state and projection outputs.", "longDescription": "The diagram shows repository, kernel, projection, and governance policy relationships in the OKK architecture.", "readingOrder": ["repository", "kernel", "repo-kernel", "projection", "kernel-projection", "policy", "policy-kernel"], "decorativeElements": [] },
+  "outputs": { "sourceFormat": "manifest", "sourceFile": "packages/diagram-semantics-runtime/reference/okk-architecture.diagram.json", "generatedOutputs": ["packages/diagram-semantics-runtime/reference/generated/okk-architecture.sidecar.json"], "semanticSidecar": "packages/diagram-semantics-runtime/reference/generated/okk-architecture.sidecar.json", "metadataEnrichment": false, "svgElementMappings": [], "printFallback": "Use labeled layers and connectors.", "grayscaleFallback": "Use labels and connector families." },
+  "provenance": { "sourceReferences": ["canon/design/diagram-semantics/reference-diagrams/okk-architecture.json"], "generatedBy": "DESIGN-0004B" }
+}

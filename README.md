@@ -24,6 +24,7 @@ Correspondia design exists to help organizations understand themselves. The desi
 - [Icons](packages/icons/README.md) - icon sizing and semantic icon rules.
 - [Documentation](packages/documentation/README.md) - developer and governance documentation.
 - [Examples](packages/examples/README.md) - validation reference implementations.
+- [Diagram Semantics Runtime](packages/diagram-semantics-runtime/README.md) - renderer-neutral manifest validation, semantic resolution, sidecar generation, accessibility generation, SVG metadata enrichment, CLI, and TypeScript API.
 
 ## Exports
 
@@ -34,6 +35,7 @@ Correspondia design exists to help organizations understand themselves. The desi
 | TypeScript exports | `packages/typescript/src/index.ts` |
 | Tailwind preset | `packages/tailwind/preset.cjs` |
 | Markdown reference | `packages/documentation/token-reference.md` |
+| Diagram semantics runtime | `packages/diagram-semantics-runtime/src/index.js` |
 
 ## Validation
 
@@ -48,4 +50,3 @@ The validator checks semantic naming, duplicate token paths, required token cove
 ## Boundary
 
 This repository implements the design-system foundation. The examples are validation artifacts only. They do not replace later product, website, presentation, or publication implementation issues.
-

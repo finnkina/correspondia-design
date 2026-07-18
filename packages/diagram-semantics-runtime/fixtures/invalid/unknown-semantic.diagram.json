@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "0.1.0",
+  "identity": {
+    "id": "diagram.invalid.unknown-semantic",
+    "title": "Invalid Unknown Semantic",
+    "version": "0.1.0",
+    "lifecycleStatus": "draft",
+    "owner": "Correspondia Canon",
+    "steward": "Design Program",
+    "sourceLocation": "packages/diagram-semantics-runtime/fixtures/invalid/unknown-semantic.diagram.json",
+    "created": "2026-07-18",
+    "updated": "2026-07-18"
+  },
+  "classification": {
+    "diagramType": "conceptual-framework",
+    "profile": "exploratory-internal-draft",
+    "audience": ["maintainers"],
+    "purpose": "Demonstrate deterministic failure for an unknown semantic identifier.",
+    "medium": "markdown",
+    "canonicalScope": "Negative fixture",
+    "versions": {
+      "diagramSemanticsRegistry": "0.1.0",
+      "diagramLanguage": "0.1.0",
+      "designSystem": "0.1.0"
+    }
+  },
+  "semantics": {
+    "nodes": [
+      { "id": "unknown", "semanticId": "diagram.semantic.node.not-real", "label": "Unknown" }
+    ],
+    "relationships": [],
+    "annotations": [],
+    "composition": []
+  },
+  "accessibility": {
+    "title": "Invalid Unknown Semantic",
+    "shortDescription": "Negative fixture for an unknown semantic identifier.",
+    "longDescription": "This diagram intentionally references a semantic identifier that does not exist.",
+    "readingOrder": ["unknown"],
+    "decorativeElements": []
+  },
+  "outputs": {
+    "sourceFormat": "manifest",
+    "sourceFile": "packages/diagram-semantics-runtime/fixtures/invalid/unknown-semantic.diagram.json",
+    "generatedOutputs": [],
+    "semanticSidecar": "packages/diagram-semantics-runtime/reference/generated/invalid-unknown-semantic.sidecar.json",
+    "metadataEnrichment": false,
+    "svgElementMappings": [],
+    "printFallback": "Not applicable for invalid fixture.",
+    "grayscaleFallback": "Not applicable for invalid fixture."
+  },
+  "provenance": {
+    "sourceReferences": ["canon/design/diagram-semantics/fixtures/invalid-registry-fixture.json"],
+    "generatedBy": "DESIGN-0004B"
+  }
+}

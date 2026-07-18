@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "0.1.0",
+  "identity": { "id": "diagram.reference.human-ai-governance", "title": "Human and AI Governance Boundary", "version": "0.1.0", "lifecycleStatus": "approved", "owner": "Correspondia Canon", "steward": "Design Program", "sourceLocation": "packages/diagram-semantics-runtime/reference/human-ai-governance.diagram.json", "created": "2026-07-18", "updated": "2026-07-18" },
+  "classification": { "diagramType": "organizational-structure", "profile": "executive-presentation", "audience": ["executives", "governance specialists"], "purpose": "Show human and AI organizational participants within an explicit governance boundary.", "medium": "presentation", "canonicalScope": "Human-AI governance reference integration", "versions": { "diagramSemanticsRegistry": "0.1.0", "diagramLanguage": "0.1.0", "designSystem": "0.1.0" } },
+  "semantics": {
+    "nodes": [
+      { "id": "organization", "semanticId": "diagram.semantic.node.organization", "label": "Organization" },
+      { "id": "human", "semanticId": "diagram.semantic.node.human-participant", "label": "Human Participant" },
+      { "id": "ai", "semanticId": "diagram.semantic.node.ai-participant", "label": "AI Participant" },
+      { "id": "role", "semanticId": "diagram.semantic.node.role", "label": "Governed Role" },
+      { "id": "authority", "semanticId": "diagram.semantic.node.authority", "label": "Authority" }
+    ],
+    "relationships": [
+      { "id": "human-member", "semanticId": "diagram.semantic.relationship.member-of", "source": "human", "target": "organization", "label": "member of", "accessibilityDescription": "Human participant is a member of the organization." },
+      { "id": "ai-member", "semanticId": "diagram.semantic.relationship.member-of", "source": "ai", "target": "organization", "label": "member of", "accessibilityDescription": "AI participant is represented as a governed organizational participant." },
+      { "id": "authority-role", "semanticId": "diagram.semantic.relationship.owns", "source": "authority", "target": "role", "label": "owns", "accessibilityDescription": "Authority owns or governs the represented role." }
+    ],
+    "annotations": [],
+    "composition": [{ "id": "boundary", "semanticId": "diagram.semantic.composition.boundary", "label": "Governance boundary", "contains": ["human", "ai", "role", "authority"] }]
+  },
+  "accessibility": { "title": "Human and AI Governance Boundary", "shortDescription": "Human and AI participants are shown inside a governed organizational boundary.", "longDescription": "The diagram shows human and AI participants as members of an organization, with authority governing a role inside a boundary.", "readingOrder": ["organization", "human", "human-member", "ai", "ai-member", "authority", "role", "authority-role", "boundary"], "decorativeElements": [] },
+  "outputs": { "sourceFormat": "manifest", "sourceFile": "packages/diagram-semantics-runtime/reference/human-ai-governance.diagram.json", "generatedOutputs": ["packages/diagram-semantics-runtime/reference/generated/human-ai-governance.sidecar.json"], "semanticSidecar": "packages/diagram-semantics-runtime/reference/generated/human-ai-governance.sidecar.json", "metadataEnrichment": false, "svgElementMappings": [], "printFallback": "Use labels for participant type and authority.", "grayscaleFallback": "Use participant labels and boundary line style." },
+  "provenance": { "sourceReferences": ["canon/design/diagram-semantics/reference-diagrams/human-ai-governance.json"], "generatedBy": "DESIGN-0004B" }
+}

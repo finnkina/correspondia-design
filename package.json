@@ -5,14 +5,19 @@
   "type": "module",
   "description": "Correspondia Design System foundation implementing Calm Intelligence.",
   "scripts": {
-    "test": "node scripts/validate-design-system.mjs",
-    "validate": "node scripts/validate-design-system.mjs"
+    "test": "node scripts/validate-design-system.mjs && node scripts/validate-diagram-runtime.mjs && node --test tests/*.test.mjs",
+    "validate": "node scripts/validate-design-system.mjs && node scripts/validate-diagram-runtime.mjs && node --test tests/*.test.mjs",
+    "diagram:generate": "node scripts/validate-diagram-runtime.mjs --write",
+    "diagram:validate": "node scripts/validate-diagram-runtime.mjs"
   },
   "exports": {
     "./tokens": "./packages/tokens/tokens.json",
     "./css": "./packages/css/correspondia.css",
     "./tailwind": "./packages/tailwind/preset.cjs",
-    "./typescript": "./packages/typescript/src/index.ts"
+    "./typescript": "./packages/typescript/src/index.ts",
+    "./diagram-semantics-runtime": "./packages/diagram-semantics-runtime/src/index.js"
+  },
+  "bin": {
+    "correspondia-diagram": "./packages/diagram-semantics-runtime/bin/correspondia-diagram.mjs"
   }
 }
-

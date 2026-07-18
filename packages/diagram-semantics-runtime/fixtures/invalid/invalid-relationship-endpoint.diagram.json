@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "0.1.0",
+  "identity": {
+    "id": "diagram.invalid.relationship-endpoint",
+    "title": "Invalid Relationship Endpoint",
+    "version": "0.1.0",
+    "lifecycleStatus": "draft",
+    "owner": "Correspondia Canon",
+    "steward": "Design Program",
+    "sourceLocation": "packages/diagram-semantics-runtime/fixtures/invalid/invalid-relationship-endpoint.diagram.json",
+    "created": "2026-07-18",
+    "updated": "2026-07-18"
+  },
+  "classification": {
+    "diagramType": "evidence-chain",
+    "profile": "documentation",
+    "audience": ["maintainers"],
+    "purpose": "Demonstrate deterministic failure for relationship endpoint constraints.",
+    "medium": "markdown",
+    "canonicalScope": "Negative fixture",
+    "versions": {
+      "diagramSemanticsRegistry": "0.1.0",
+      "diagramLanguage": "0.1.0",
+      "designSystem": "0.1.0"
+    }
+  },
+  "semantics": {
+    "nodes": [
+      { "id": "intent", "semanticId": "diagram.semantic.node.intent", "label": "Intent" },
+      { "id": "ai", "semanticId": "diagram.semantic.node.ai-participant", "label": "AI Participant" }
+    ],
+    "relationships": [
+      { "id": "bad-validation", "semanticId": "diagram.semantic.relationship.validates", "source": "intent", "target": "ai", "label": "validates" }
+    ],
+    "annotations": [],
+    "composition": []
+  },
+  "accessibility": {
+    "title": "Invalid Relationship Endpoint",
+    "shortDescription": "Negative fixture for invalid relationship endpoints.",
+    "longDescription": "This manifest intentionally uses the validates relationship with endpoint types that are not permitted by the registry.",
+    "readingOrder": ["intent", "ai", "bad-validation"],
+    "decorativeElements": []
+  },
+  "outputs": {
+    "sourceFormat": "manifest",
+    "sourceFile": "packages/diagram-semantics-runtime/fixtures/invalid/invalid-relationship-endpoint.diagram.json",
+    "generatedOutputs": [],
+    "semanticSidecar": "packages/diagram-semantics-runtime/reference/generated/invalid-relationship-endpoint.sidecar.json",
+    "metadataEnrichment": false,
+    "svgElementMappings": [],
+    "printFallback": "Not applicable for invalid fixture.",
+    "grayscaleFallback": "Not applicable for invalid fixture."
+  },
+  "provenance": {
+    "sourceReferences": ["canon/design/diagram-semantics/source/relationship-entries.json"],
+    "generatedBy": "DESIGN-0004B"
+  }
+}
