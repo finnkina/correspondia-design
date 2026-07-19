@@ -30,6 +30,7 @@ Correspondia design exists to help organizations understand themselves. The desi
 - [Visual Assets](packages/visual-assets/README.md) - canonical visual metaphors, icons, participant symbols, semantic statuses, illustration families, SVG assets, registries, catalogs, validation, and proof-of-consumption records.
 - [Formal Artifacts](packages/formal-artifacts/README.md) - canonical report, document, publication, presentation, generated-report, output-profile, template, and reference-artifact system.
 - [Cross-Repository Adoption](packages/adoption/README.md) - DESIGN-0006 repository audit, adoption matrix, drift standard, migration guide, dashboard, and per-repository conformance reports.
+- [Design Compliance](packages/compliance/README.md) - DESIGN-0006A continuous drift monitoring, rule registry, repository profiles, baseline, exceptions, dashboard, evidence, and CI enforcement contract.
 
 ## Exports
 
@@ -50,6 +51,8 @@ Correspondia design exists to help organizations understand themselves. The desi
 | Formal artifacts | `packages/formal-artifacts/src/index.js` |
 | Formal artifact registry | `packages/formal-artifacts/generated/formal-artifact-registry.json` |
 | Design adoption registry | `packages/adoption/src/index.js` |
+| Design compliance runtime | `packages/compliance/src/index.js` |
+| Design compliance rule registry | `packages/compliance/generated/design-compliance-rules.json` |
 
 ## Validation
 
@@ -59,7 +62,7 @@ Run:
 npm test
 ```
 
-The validator checks semantic naming, duplicate token paths, required token coverage, contrast for key foreground/background pairs, dark-theme presence, print support, diagram runtime conformance, diagram template conformance, component registry integrity, component accessibility contracts, visual-asset registry integrity, SVG safety, formal-artifact manifests, template/page/slide/output registries, cross-repository adoption manifests, adoption dashboard freshness, reference previews, exports, examples, and package consistency.
+The validator checks semantic naming, duplicate token paths, required token coverage, contrast for key foreground/background pairs, dark-theme presence, print support, diagram runtime conformance, diagram template conformance, component registry integrity, component accessibility contracts, visual-asset registry integrity, SVG safety, formal-artifact manifests, template/page/slide/output registries, cross-repository adoption manifests, adoption dashboard freshness, continuous compliance rules, repository profiles, baseline, exceptions, evidence, reference previews, exports, examples, and package consistency.
 
 ## Boundary
 

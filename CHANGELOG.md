@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add DESIGN-0006A Design Drift Monitoring and Continuous Compliance.
+- Add continuous compliance architecture, rule registry, repository profiles, exception registry, baseline, scanner, CLI, dashboard, evidence, remediation workflow, CI contract, scheduled-scan workflow pattern, validation, tests, and completion report.
 - Add DESIGN-0006 Cross-Repository Design Adoption.
 - Add active repository inventory, adoption manifests, adoption architecture, matrix, drift standard, consumption standard, migration guide, conformance dashboard, repository reports, consumer verification, runtime consumer package adoption, and design conformance checks.
 - Add DESIGN-0005 Report, Document, and Presentation Design System.

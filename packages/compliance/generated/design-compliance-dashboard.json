@@ -1,0 +1,97 @@
+{
+  "version": "0.1.0",
+  "timestamp": "2026-07-19",
+  "summary": [
+    {
+      "repository": "correspondia-design",
+      "profile": "canonical-design",
+      "status": "fail",
+      "findings": 44,
+      "blocking": 44,
+      "exceptions": 0,
+      "baselineDebt": 0,
+      "critical": 0,
+      "major": 44,
+      "warning": 0,
+      "informational": 0
+    },
+    {
+      "repository": "correspondia-product",
+      "profile": "product",
+      "status": "fail",
+      "findings": 514,
+      "blocking": 76,
+      "exceptions": 438,
+      "baselineDebt": 0,
+      "critical": 0,
+      "major": 328,
+      "warning": 186,
+      "informational": 0
+    },
+    {
+      "repository": "correspondia-www",
+      "profile": "public-website",
+      "status": "fail",
+      "findings": 11,
+      "blocking": 11,
+      "exceptions": 0,
+      "baselineDebt": 0,
+      "critical": 0,
+      "major": 11,
+      "warning": 0,
+      "informational": 0
+    },
+    {
+      "repository": "correspondia-canon",
+      "profile": "canon-publication",
+      "status": "pass",
+      "findings": 0,
+      "blocking": 0,
+      "exceptions": 0,
+      "baselineDebt": 0,
+      "critical": 0,
+      "major": 0,
+      "warning": 0,
+      "informational": 0
+    },
+    {
+      "repository": "correspondia-organization",
+      "profile": "organization",
+      "status": "pass",
+      "findings": 0,
+      "blocking": 0,
+      "exceptions": 0,
+      "baselineDebt": 0,
+      "critical": 0,
+      "major": 0,
+      "warning": 0,
+      "informational": 0
+    },
+    {
+      "repository": "correspondia-docs",
+      "profile": "documentation",
+      "status": "fail",
+      "findings": 1,
+      "blocking": 1,
+      "exceptions": 0,
+      "baselineDebt": 0,
+      "critical": 0,
+      "major": 1,
+      "warning": 0,
+      "informational": 0
+    },
+    {
+      "repository": "correspondia-blog",
+      "profile": "blog",
+      "status": "fail",
+      "findings": 1,
+      "blocking": 1,
+      "exceptions": 0,
+      "baselineDebt": 0,
+      "critical": 0,
+      "major": 1,
+      "warning": 0,
+      "informational": 0
+    }
+  ]
+}

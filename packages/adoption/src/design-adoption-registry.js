@@ -1,5 +1,7 @@
 export const designAdoptionVersion = "0.1.0";
 export const canonicalDesignPackageVersion = "design-formal-artifacts-v0.1.0";
+const repositoryBase = process.env.CORRESPONDIA_REPOSITORY_BASE ?? "/private/tmp/design-0006-repos";
+const designRepositoryPath = process.env.CORRESPONDIA_DESIGN_REPOSITORY_PATH ?? "/Users/jussinyfelt/Documents/Correspondia Canon/Correspondia-design";
 
 export const activeRepositories = [
   {
@@ -7,7 +9,7 @@ export const activeRepositories = [
     name: "correspondia-design",
     role: "Shared packages",
     url: "https://github.com/finnkina/correspondia-design",
-    localPath: "/Users/jussinyfelt/Documents/Correspondia Canon/Correspondia-design",
+    localPath: designRepositoryPath,
     responsibilities: [
       "owns canonical design-system packages",
       "owns design validation and release artifacts",
@@ -34,7 +36,7 @@ export const activeRepositories = [
     name: "correspondia-product",
     role: "Product",
     url: "https://github.com/finnkina/correspondia-product",
-    localPath: "/private/tmp/design-0006-repos/correspondia-product",
+    localPath: `${repositoryBase}/correspondia-product`,
     responsibilities: [
       "consume canonical tokens and base CSS",
       "consume canonical component contracts where product UI matures",
@@ -69,7 +71,7 @@ export const activeRepositories = [
     name: "correspondia-www",
     role: "Public website",
     url: "https://github.com/finnkina/correspondia-www",
-    localPath: "/private/tmp/design-0006-repos/correspondia-www",
+    localPath: `${repositoryBase}/correspondia-www`,
     responsibilities: [
       "consume canonical design CSS and Tailwind preset",
       "remove local color and shadow definitions from Tailwind",
@@ -103,7 +105,7 @@ export const activeRepositories = [
     name: "correspondia-canon",
     role: "Canon",
     url: "https://github.com/finnkina/correspondia-canon",
-    localPath: "/private/tmp/design-0006-repos/correspondia-canon",
+    localPath: `${repositoryBase}/correspondia-canon`,
     responsibilities: [
       "govern canonical design decisions",
       "apply DESIGN-0005 templates to research papers, architecture documents, and completion reports",
@@ -137,7 +139,7 @@ export const activeRepositories = [
     name: "correspondia-organization",
     role: "Canonical organizational repository",
     url: "https://github.com/finnkina/correspondia-organization",
-    localPath: "/private/tmp/design-0006-repos/correspondia-organization",
+    localPath: `${repositoryBase}/correspondia-organization`,
     responsibilities: [
       "preserve organization representations",
       "consume formal-artifact templates for reports, decisions, evidence, and onboarding packages",
@@ -171,7 +173,7 @@ export const activeRepositories = [
     name: "correspondia-docs",
     role: "Documentation",
     url: "https://github.com/finnkina/correspondia-docs",
-    localPath: "/private/tmp/design-0006-repos/correspondia-docs",
+    localPath: `${repositoryBase}/correspondia-docs`,
     responsibilities: [
       "future documentation site consumer",
       "consume canonical documentation templates when implementation begins",
@@ -204,7 +206,7 @@ export const activeRepositories = [
     name: "correspondia-blog",
     role: "Blog",
     url: "https://github.com/finnkina/correspondia-blog",
-    localPath: "/private/tmp/design-0006-repos/correspondia-blog",
+    localPath: `${repositoryBase}/correspondia-blog`,
     responsibilities: [
       "future blog site consumer",
       "consume canonical article templates and diagram guidance when implementation begins",
@@ -300,4 +302,3 @@ export const consumerJourneys = [
   { repository: "correspondia-blog", journey: "Articles, metadata, figures", status: "approved-exception", evidence: "Placeholder repository only; no site implementation exists." },
   { repository: "correspondia-canon", journey: "Research papers, architecture documents, completion reports", status: "reviewed-through-repository", evidence: "Canonical Markdown artifacts audited; migration deferred to formal-artifact adoption backlog." },
 ];
-

@@ -1,0 +1,58 @@
+name: Design Compliance
+
+on:
+  pull_request:
+    paths:
+      - "packages/**"
+      - "scripts/**"
+      - "tests/**"
+      - "design-adoption.json"
+      - "design-compliance.json"
+      - "package.json"
+  push:
+    branches:
+      - main
+  schedule:
+    - cron: "17 6 * * 1"
+
+jobs:
+  compliance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: finnkina/correspondia-product
+          path: design-0006-repos/correspondia-product
+      - uses: actions/checkout@v4
+        with:
+          repository: finnkina/correspondia-www
+          path: design-0006-repos/correspondia-www
+      - uses: actions/checkout@v4
+        with:
+          repository: finnkina/correspondia-canon
+          path: design-0006-repos/correspondia-canon
+      - uses: actions/checkout@v4
+        with:
+          repository: finnkina/correspondia-organization
+          path: design-0006-repos/correspondia-organization
+      - uses: actions/checkout@v4
+        with:
+          repository: finnkina/correspondia-docs
+          path: design-0006-repos/correspondia-docs
+      - uses: actions/checkout@v4
+        with:
+          repository: finnkina/correspondia-blog
+          path: design-0006-repos/correspondia-blog
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm run compliance:validate
+        env:
+          CORRESPONDIA_DESIGN_REPOSITORY_PATH: ${{ github.workspace }}
+          CORRESPONDIA_REPOSITORY_BASE: ${{ github.workspace }}/design-0006-repos
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: design-compliance-evidence
+          path: packages/compliance/generated/

@@ -1,0 +1,158 @@
+{
+  "version": "0.1.0",
+  "exceptions": [
+    {
+      "id": "design.exception.product.legacy-css",
+      "ruleIds": [
+        "design.rule.token.raw-color",
+        "design.rule.token.unsupported-spacing",
+        "design.rule.token.custom-shadow-radius"
+      ],
+      "repository": "correspondia-product",
+      "pathScope": [
+        "src/app/styles.css"
+      ],
+      "rationale": "Pre-existing MVP CSS remains under migration after DESIGN-0006.",
+      "owner": "Product Design Steward",
+      "approver": "Design Program Steward",
+      "issueReference": "DESIGN-0006",
+      "created": "2026-07-19",
+      "expires": "2026-10-31",
+      "remediationPlan": "Replace remaining MVP shell, card, status, and form CSS with semantic tokens and DESIGN-0002 component contracts.",
+      "risk": "medium",
+      "compensatingControls": [
+        "canonical CSS imported",
+        "product design conformance script active",
+        "new drift blocked by compliance baseline"
+      ],
+      "lifecycle": "active",
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "design.exception.www.marketing-components",
+      "ruleIds": [
+        "design.rule.component.duplicate-canonical",
+        "design.rule.token.custom-shadow-radius",
+        "design.rule.asset.missing-provenance"
+      ],
+      "repository": "correspondia-www",
+      "pathScope": [
+        "src/**"
+      ],
+      "rationale": "Public website local marketing compositions remain approved while canonical component adoption is sequenced.",
+      "owner": "Web Design Steward",
+      "approver": "Design Program Steward",
+      "issueReference": "DESIGN-0006",
+      "created": "2026-07-19",
+      "expires": "2026-10-31",
+      "remediationPlan": "Replace marketing cards, CTAs, article surfaces, and ad hoc visual assets after visual regression review.",
+      "risk": "medium",
+      "compensatingControls": [
+        "canonical CSS imported",
+        "Tailwind preset adopted",
+        "new drift blocked by compliance baseline"
+      ],
+      "lifecycle": "active",
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "design.exception.canon.document-repository",
+      "ruleIds": [
+        "design.rule.version.required-package",
+        "design.rule.visual.baseline-required"
+      ],
+      "repository": "correspondia-canon",
+      "pathScope": [
+        "**/*.md"
+      ],
+      "rationale": "Canon is a governance and publication repository, not a runtime UI consumer.",
+      "owner": "Canon Publication Steward",
+      "approver": "Design Program Steward",
+      "issueReference": "DESIGN-0006",
+      "created": "2026-07-19",
+      "expires": "2027-01-31",
+      "remediationPlan": "Apply DESIGN-0005 templates to generated publication/report artifacts during formal-artifact migration.",
+      "risk": "low",
+      "compensatingControls": [
+        "Canon tests",
+        "formal-artifact governance",
+        "diagram semantics governance"
+      ],
+      "lifecycle": "active",
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "design.exception.organization.document-repository",
+      "ruleIds": [
+        "design.rule.version.required-package",
+        "design.rule.visual.baseline-required"
+      ],
+      "repository": "correspondia-organization",
+      "pathScope": [
+        "**/*.md"
+      ],
+      "rationale": "Organization repository owns canonical organization records and consumes design through formal-artifact guidance.",
+      "owner": "Organization Repository Steward",
+      "approver": "Design Program Steward",
+      "issueReference": "DESIGN-0006",
+      "created": "2026-07-19",
+      "expires": "2027-01-31",
+      "remediationPlan": "Use formal-artifact templates for generated organizational reports and evidence packages.",
+      "risk": "low",
+      "compensatingControls": [
+        "planning hierarchy validation",
+        "formal-artifact migration backlog"
+      ],
+      "lifecycle": "active",
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "design.exception.docs.placeholder",
+      "ruleIds": [
+        "design.rule.version.required-package",
+        "design.rule.visual.baseline-required"
+      ],
+      "repository": "correspondia-docs",
+      "pathScope": [
+        "README.md"
+      ],
+      "rationale": "Documentation repository is currently placeholder-only.",
+      "owner": "Documentation Steward",
+      "approver": "Design Program Steward",
+      "issueReference": "DESIGN-0006",
+      "created": "2026-07-19",
+      "expires": "2026-10-31",
+      "remediationPlan": "Adopt canonical packages when documentation implementation begins.",
+      "risk": "low",
+      "compensatingControls": [
+        "placeholder scope limited to README"
+      ],
+      "lifecycle": "active",
+      "reviewStatus": "approved"
+    },
+    {
+      "id": "design.exception.blog.placeholder",
+      "ruleIds": [
+        "design.rule.version.required-package",
+        "design.rule.visual.baseline-required"
+      ],
+      "repository": "correspondia-blog",
+      "pathScope": [
+        "README.md"
+      ],
+      "rationale": "Blog repository is currently placeholder-only.",
+      "owner": "Blog Steward",
+      "approver": "Design Program Steward",
+      "issueReference": "DESIGN-0006",
+      "created": "2026-07-19",
+      "expires": "2026-10-31",
+      "remediationPlan": "Adopt canonical packages when blog implementation begins.",
+      "risk": "low",
+      "compensatingControls": [
+        "placeholder scope limited to README"
+      ],
+      "lifecycle": "active",
+      "reviewStatus": "approved"
+    }
+  ]
+}

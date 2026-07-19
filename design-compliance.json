@@ -1,0 +1,16 @@
+{
+  "schema": "https://correspondia.design/schemas/design-compliance-manifest.schema.json",
+  "repository": "correspondia-design",
+  "profile": "canonical-design",
+  "complianceVersion": "0.1.0",
+  "ruleRegistryVersion": "design-compliance-rules-v0.1.0",
+  "enforcement": {
+    "pullRequest": "block-new-major-and-critical",
+    "scheduledScan": "weekly and on main pushes",
+    "baselineComparison": "enabled",
+    "exceptionExpiry": "enabled"
+  },
+  "evidencePath": "design-compliance-evidence.json",
+  "owner": "Shared packages",
+  "status": "active"
+}
