@@ -28,6 +28,7 @@ Correspondia design exists to help organizations understand themselves. The desi
 - [Diagram Template Library](packages/diagram-template-library/README.md) - reusable governed diagram templates, canonical reference diagrams, output profiles, generated sidecars, and proof-of-consumption records.
 - [Component Library](packages/components/README.md) - reusable token-bound component contracts, registry, catalog, CSS, validation, and proof-of-consumption records.
 - [Visual Assets](packages/visual-assets/README.md) - canonical visual metaphors, icons, participant symbols, semantic statuses, illustration families, SVG assets, registries, catalogs, validation, and proof-of-consumption records.
+- [Formal Artifacts](packages/formal-artifacts/README.md) - canonical report, document, publication, presentation, generated-report, output-profile, template, and reference-artifact system.
 
 ## Exports
 
@@ -45,6 +46,8 @@ Correspondia design exists to help organizations understand themselves. The desi
 | Component CSS | `packages/components/styles/components.css` |
 | Visual assets | `packages/visual-assets/src/index.js` |
 | Visual asset registry | `packages/visual-assets/generated/visual-asset-registry.json` |
+| Formal artifacts | `packages/formal-artifacts/src/index.js` |
+| Formal artifact registry | `packages/formal-artifacts/generated/formal-artifact-registry.json` |
 
 ## Validation
 
@@ -54,7 +57,7 @@ Run:
 npm test
 ```
 
-The validator checks semantic naming, duplicate token paths, required token coverage, contrast for key foreground/background pairs, dark-theme presence, print support, diagram runtime conformance, diagram template conformance, component registry integrity, component accessibility contracts, visual-asset registry integrity, SVG safety, exports, examples, and package consistency.
+The validator checks semantic naming, duplicate token paths, required token coverage, contrast for key foreground/background pairs, dark-theme presence, print support, diagram runtime conformance, diagram template conformance, component registry integrity, component accessibility contracts, visual-asset registry integrity, SVG safety, formal-artifact manifests, template/page/slide/output registries, reference previews, exports, examples, and package consistency.
 
 ## Boundary
 

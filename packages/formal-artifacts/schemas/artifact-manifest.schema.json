@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://design.correspondia.example/schemas/formal-artifact-manifest.schema.json",
+  "title": "Correspondia Formal Artifact Manifest",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "id",
+    "artifactType",
+    "title",
+    "owner",
+    "steward",
+    "audience",
+    "confidentiality",
+    "lifecycle",
+    "version",
+    "language",
+    "sections",
+    "outputProfiles",
+    "accessibility",
+    "provenance"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(reference\\.artifact|artifact)\\.[a-z0-9.-]+$"
+    },
+    "artifactType": {
+      "enum": [
+        "artifact.report",
+        "artifact.document",
+        "artifact.publication",
+        "artifact.presentation",
+        "artifact.generated"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "owner": {
+      "type": "string",
+      "minLength": 1
+    },
+    "steward": {
+      "type": "string",
+      "minLength": 1
+    },
+    "audience": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "confidentiality": {
+      "enum": [
+        "public",
+        "internal",
+        "confidential",
+        "restricted"
+      ]
+    },
+    "lifecycle": {
+      "enum": [
+        "proposed",
+        "experimental",
+        "approved",
+        "active",
+        "deprecated",
+        "retired"
+      ]
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+(-[a-z0-9.-]+)?$"
+    },
+    "language": {
+      "type": "string",
+      "minLength": 2
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object"
+      }
+    },
+    "outputProfiles": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "enum": [
+          "output.web.responsive-document",
+          "output.pdf.screen",
+          "output.pdf.print",
+          "output.presentation.widescreen",
+          "output.document.standard",
+          "output.archive.accessible-text"
+        ]
+      }
+    },
+    "accessibility": {
+      "type": "object",
+      "required": [
+        "reviewStatus",
+        "requirements"
+      ],
+      "properties": {
+        "reviewStatus": {
+          "type": "string"
+        },
+        "requirements": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "canonicalSources"
+      ],
+      "properties": {
+        "canonicalSources": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "not": {
+    "anyOf": [
+      {
+        "required": [
+          "rawColor"
+        ]
+      },
+      {
+        "required": [
+          "hexColor"
+        ]
+      },
+      {
+        "required": [
+          "fontFamilyOverride"
+        ]
+      },
+      {
+        "required": [
+          "absolutePixelLayout"
+        ]
+      },
+      {
+        "required": [
+          "rendererPrivateState"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "reference.artifact.design.design-system-report",
+  "artifactType": "artifact.report",
+  "title": "Design-System Report",
+  "owner": "Correspondia Design Program",
+  "steward": "Formal Artifact Steward",
+  "audience": [
+    "Design"
+  ],
+  "confidentiality": "internal",
+  "lifecycle": "active",
+  "version": "0.1.0",
+  "language": "en",
+  "sections": [
+    {
+      "id": "section.context",
+      "title": "Context",
+      "required": true
+    },
+    {
+      "id": "section.evidence",
+      "title": "Evidence and Sources",
+      "required": true
+    },
+    {
+      "id": "section.accessibility",
+      "title": "Accessibility",
+      "required": true
+    }
+  ],
+  "templateId": "template.report.design",
+  "outputProfiles": [
+    "output.web.responsive-document",
+    "output.pdf.screen"
+  ],
+  "accessibility": {
+    "reviewStatus": "reference-preview-reviewed",
+    "requirements": [
+      "semantic headings",
+      "alt text requirement",
+      "source notes",
+      "color-independent status"
+    ]
+  },
+  "provenance": {
+    "canonicalSources": [
+      "Correspondia Canon",
+      "Correspondia Design System"
+    ],
+    "designIssue": "DESIGN-0005"
+  },
+  "generatedOutputs": [
+    "Markdown preview",
+    "HTML preview",
+    "PDF preview"
+  ]
+}

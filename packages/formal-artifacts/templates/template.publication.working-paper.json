@@ -1,0 +1,70 @@
+{
+  "id": "template.publication.working-paper",
+  "artifactType": "artifact.publication",
+  "title": "Working Paper or Literature Review",
+  "owner": "Correspondia Design Program",
+  "steward": "Design System Steward",
+  "audience": [
+    "research"
+  ],
+  "confidentiality": "internal",
+  "lifecycle": "active",
+  "version": "0.1.0",
+  "language": "en",
+  "sections": [
+    {
+      "id": "section.1",
+      "title": "title",
+      "required": true
+    },
+    {
+      "id": "section.2",
+      "title": "context",
+      "required": true
+    },
+    {
+      "id": "section.3",
+      "title": "evidence or rationale",
+      "required": true
+    },
+    {
+      "id": "section.4",
+      "title": "implications",
+      "required": true
+    },
+    {
+      "id": "section.5",
+      "title": "sources",
+      "required": true
+    }
+  ],
+  "pageOrSlideTypes": [
+    "layout.page.cover",
+    "layout.page.standard-narrative",
+    "layout.page.evidence",
+    "layout.page.references"
+  ],
+  "outputProfiles": [
+    "output.document.standard",
+    "output.pdf.screen"
+  ],
+  "accessibility": {
+    "reviewStatus": "template-level-reviewed",
+    "requirements": [
+      "heading or title structure",
+      "alt text for figures",
+      "color-independent meaning",
+      "source notes"
+    ]
+  },
+  "provenance": {
+    "canonicalSources": [
+      "DESIGN-0001B",
+      "DESIGN-0001",
+      "DESIGN-0002",
+      "DESIGN-0003",
+      "DESIGN-0004",
+      "DESIGN-0005"
+    ]
+  }
+}

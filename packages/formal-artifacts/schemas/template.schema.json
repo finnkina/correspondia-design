@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://design.correspondia.example/schemas/formal-artifact-template.schema.json",
+  "title": "Correspondia Formal Artifact Template",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "id",
+    "artifactType",
+    "purpose",
+    "requiredSections",
+    "pageOrSlideTypes",
+    "outputProfiles",
+    "accessibilityRequirements",
+    "owner",
+    "steward",
+    "lifecycle",
+    "version"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^template\\.[a-z0-9.-]+$"
+    },
+    "artifactType": {
+      "enum": [
+        "artifact.report",
+        "artifact.document",
+        "artifact.publication",
+        "artifact.presentation",
+        "artifact.generated"
+      ]
+    },
+    "lifecycle": {
+      "enum": [
+        "proposed",
+        "experimental",
+        "approved",
+        "active",
+        "deprecated",
+        "retired"
+      ]
+    },
+    "outputProfiles": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "enum": [
+          "output.web.responsive-document",
+          "output.pdf.screen",
+          "output.pdf.print",
+          "output.presentation.widescreen",
+          "output.document.standard",
+          "output.archive.accessible-text"
+        ]
+      }
+    }
+  }
+}

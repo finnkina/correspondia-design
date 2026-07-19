@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add DESIGN-0005 Report, Document, and Presentation Design System.
+- Add formal-artifact semantic model, schemas, machine-readable template/page/slide/output registries, renderer contracts, governed report/document/publication/presentation/generated templates, reference artifacts, deterministic previews, validation, migration guidance, governance, and release notes.
 - Add DESIGN-0003 Illustration, Icon, and Canonical Visual Metaphor System.
 - Add governed visual metaphor decisions, canonical icon and participant/status symbols, initial illustration families, SVG assets, registries, catalogs, validation, proof-of-consumption contracts, and release notes.
 - Add DESIGN-0002 Component Library.

@@ -1,0 +1,57 @@
+{
+  "id": "reference.artifact.executive.strategy-memorandum",
+  "artifactType": "artifact.document",
+  "title": "Strategy Memorandum",
+  "owner": "Correspondia Design Program",
+  "steward": "Formal Artifact Steward",
+  "audience": [
+    "Executive"
+  ],
+  "confidentiality": "internal",
+  "lifecycle": "active",
+  "version": "0.1.0",
+  "language": "en",
+  "sections": [
+    {
+      "id": "section.context",
+      "title": "Context",
+      "required": true
+    },
+    {
+      "id": "section.evidence",
+      "title": "Evidence and Sources",
+      "required": true
+    },
+    {
+      "id": "section.accessibility",
+      "title": "Accessibility",
+      "required": true
+    }
+  ],
+  "templateId": "template.document.strategy-memorandum",
+  "outputProfiles": [
+    "output.document.standard",
+    "output.pdf.screen"
+  ],
+  "accessibility": {
+    "reviewStatus": "reference-preview-reviewed",
+    "requirements": [
+      "semantic headings",
+      "alt text requirement",
+      "source notes",
+      "color-independent status"
+    ]
+  },
+  "provenance": {
+    "canonicalSources": [
+      "Correspondia Canon",
+      "Correspondia Design System"
+    ],
+    "designIssue": "DESIGN-0005"
+  },
+  "generatedOutputs": [
+    "Markdown preview",
+    "HTML preview",
+    "PDF preview"
+  ]
+}
