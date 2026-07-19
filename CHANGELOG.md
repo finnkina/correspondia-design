@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add DESIGN-0002 Component Library.
+- Add framework-neutral component registry/API, token-bound CSS, 72 stable components, 5 experimental components, component docs, generated catalog, migration backlog, proof-of-consumption records, validation, tests, and release notes.
 - Add DESIGN-0004C Canonical Diagram Template and Reference Library.
 - Add reusable template registry, template schema, 26 templates, 18 reference diagrams, 8 output profiles, generated sidecars, accessibility outputs, previews, proof-of-consumption records, and migration backlog.
 - Add DESIGN-0004B Diagram Semantics Tooling and Conformance Runtime.

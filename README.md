@@ -26,6 +26,7 @@ Correspondia design exists to help organizations understand themselves. The desi
 - [Examples](packages/examples/README.md) - validation reference implementations.
 - [Diagram Semantics Runtime](packages/diagram-semantics-runtime/README.md) - renderer-neutral manifest validation, semantic resolution, sidecar generation, accessibility generation, SVG metadata enrichment, CLI, and TypeScript API.
 - [Diagram Template Library](packages/diagram-template-library/README.md) - reusable governed diagram templates, canonical reference diagrams, output profiles, generated sidecars, and proof-of-consumption records.
+- [Component Library](packages/components/README.md) - reusable token-bound component contracts, registry, catalog, CSS, validation, and proof-of-consumption records.
 
 ## Exports
 
@@ -38,6 +39,9 @@ Correspondia design exists to help organizations understand themselves. The desi
 | Markdown reference | `packages/documentation/token-reference.md` |
 | Diagram semantics runtime | `packages/diagram-semantics-runtime/src/index.js` |
 | Diagram template library | `packages/diagram-template-library/generated/template-registry.json` |
+| Component library | `packages/components/src/index.js` |
+| Component registry | `packages/components/generated/component-registry.json` |
+| Component CSS | `packages/components/styles/components.css` |
 
 ## Validation
 
@@ -47,7 +51,7 @@ Run:
 npm test
 ```
 
-The validator checks semantic naming, duplicate token paths, required token coverage, contrast for key foreground/background pairs, dark-theme presence, print support, exports, examples, and package consistency.
+The validator checks semantic naming, duplicate token paths, required token coverage, contrast for key foreground/background pairs, dark-theme presence, print support, diagram runtime conformance, diagram template conformance, component registry integrity, component accessibility contracts, exports, examples, and package consistency.
 
 ## Boundary
 

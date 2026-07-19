@@ -1,0 +1,8 @@
+# Component Migration Backlog
+
+| Repository | Classification | Findings | Recommended next migration |
+| --- | --- | --- | --- |
+| finnkina/correspondia-product | migration-candidate | Application-owned authentication, organization, AI-provider, GitHub integration, assessment, and workspace surfaces. No shared design package consumption detected in audit clone. Critical component needs include settings forms, connection status, organization context, alerts, tables, and navigation. | Use canonical form, navigation, status, and connection components in organization/settings/provider examples before broad migration. |
+| finnkina/correspondia-www | migration-candidate | Existing local components include SiteHeader, SiteFooter, ArticleCard, ArticleHeader, ArticleBody, RelatedArticles, CategoryPill, FeaturedArticle, NewsletterCTA, and Marketing. Tailwind is active; public components are repository-specific compositions over shared future primitives. | Use canonical top navigation, button, card, prose, metadata, and footer-adjacent primitives in public examples. |
+| finnkina/correspondia-docs | foundation | README-only repository at audit time; no frontend component implementation detected. | Provide documentation navigation, prose, callout, code, and diagram container consumption contract. |
+| finnkina/correspondia-blog | foundation | README-only repository at audit time; no frontend component implementation detected. | Provide article header, metadata, related-content card, prose, and diagram figure consumption contract. |
