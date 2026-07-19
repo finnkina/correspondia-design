@@ -6,9 +6,11 @@ on:
       - "packages/diagram-semantics-runtime/**"
       - "packages/diagram-template-library/**"
       - "packages/components/**"
+      - "packages/visual-assets/**"
       - "scripts/validate-diagram-runtime.mjs"
       - "scripts/validate-diagram-template-library.mjs"
       - "scripts/validate-component-library.mjs"
+      - "scripts/validate-visual-assets.mjs"
       - "tests/**"
       - "package.json"
   push:
@@ -18,9 +20,11 @@ on:
       - "packages/diagram-semantics-runtime/**"
       - "packages/diagram-template-library/**"
       - "packages/components/**"
+      - "packages/visual-assets/**"
       - "scripts/validate-diagram-runtime.mjs"
       - "scripts/validate-diagram-template-library.mjs"
       - "scripts/validate-component-library.mjs"
+      - "scripts/validate-visual-assets.mjs"
       - "tests/**"
       - "package.json"
 

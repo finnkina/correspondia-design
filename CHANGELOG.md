@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add DESIGN-0003 Illustration, Icon, and Canonical Visual Metaphor System.
+- Add governed visual metaphor decisions, canonical icon and participant/status symbols, initial illustration families, SVG assets, registries, catalogs, validation, proof-of-consumption contracts, and release notes.
 - Add DESIGN-0002 Component Library.
 - Add framework-neutral component registry/API, token-bound CSS, 72 stable components, 5 experimental components, component docs, generated catalog, migration backlog, proof-of-consumption records, validation, tests, and release notes.
 - Add DESIGN-0004C Canonical Diagram Template and Reference Library.
