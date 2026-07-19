@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Correspondia Design Certification Evidence",
+  "type": "object",
+  "required": [
+    "certificationId",
+    "target",
+    "targetType",
+    "targetVersion",
+    "requestedLevel",
+    "status",
+    "reviewer",
+    "approver",
+    "toolVersions",
+    "scanResults",
+    "exceptions",
+    "openFindings",
+    "limitations",
+    "expiry",
+    "decisionRationale"
+  ],
+  "properties": {
+    "certificationId": {
+      "type": "string",
+      "pattern": "^cert\\."
+    },
+    "target": {
+      "type": "string"
+    },
+    "targetType": {
+      "enum": [
+        "package",
+        "repository",
+        "experience",
+        "artifact",
+        "ecosystem"
+      ]
+    },
+    "targetVersion": {
+      "type": "string"
+    },
+    "requestedLevel": {
+      "type": "string"
+    },
+    "awardedLevel": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "reviewer": {
+      "type": "string"
+    },
+    "approver": {
+      "type": "string"
+    },
+    "toolVersions": {
+      "type": "object"
+    },
+    "scanResults": {
+      "type": "array"
+    },
+    "exceptions": {
+      "type": "array"
+    },
+    "openFindings": {
+      "type": "array"
+    },
+    "limitations": {
+      "type": "array"
+    },
+    "expiry": {
+      "type": "string"
+    },
+    "decisionRationale": {
+      "type": "string"
+    }
+  }
+}

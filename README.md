@@ -31,6 +31,7 @@ Correspondia design exists to help organizations understand themselves. The desi
 - [Formal Artifacts](packages/formal-artifacts/README.md) - canonical report, document, publication, presentation, generated-report, output-profile, template, and reference-artifact system.
 - [Cross-Repository Adoption](packages/adoption/README.md) - DESIGN-0006 repository audit, adoption matrix, drift standard, migration guide, dashboard, and per-repository conformance reports.
 - [Design Compliance](packages/compliance/README.md) - DESIGN-0006A continuous drift monitoring, rule registry, repository profiles, baseline, exceptions, dashboard, evidence, and CI enforcement contract.
+- [Design Governance](packages/governance/README.md) - DESIGN-0007 governance, release, certification, renewal, decision rights, ownership, maturity, compatibility, and certification registry.
 
 ## Exports
 
@@ -53,6 +54,8 @@ Correspondia design exists to help organizations understand themselves. The desi
 | Design adoption registry | `packages/adoption/src/index.js` |
 | Design compliance runtime | `packages/compliance/src/index.js` |
 | Design compliance rule registry | `packages/compliance/generated/design-compliance-rules.json` |
+| Design governance runtime | `packages/governance/src/index.js` |
+| Design certification registry | `packages/governance/generated/design-certification-registry.json` |
 
 ## Validation
 
@@ -62,7 +65,7 @@ Run:
 npm test
 ```
 
-The validator checks semantic naming, duplicate token paths, required token coverage, contrast for key foreground/background pairs, dark-theme presence, print support, diagram runtime conformance, diagram template conformance, component registry integrity, component accessibility contracts, visual-asset registry integrity, SVG safety, formal-artifact manifests, template/page/slide/output registries, cross-repository adoption manifests, adoption dashboard freshness, continuous compliance rules, repository profiles, baseline, exceptions, evidence, reference previews, exports, examples, and package consistency.
+The validator checks semantic naming, duplicate token paths, required token coverage, contrast for key foreground/background pairs, dark-theme presence, print support, diagram runtime conformance, diagram template conformance, component registry integrity, component accessibility contracts, visual-asset registry integrity, SVG safety, formal-artifact manifests, template/page/slide/output registries, cross-repository adoption manifests, adoption dashboard freshness, continuous compliance rules, repository profiles, baseline, exceptions, evidence, governance roles, certification records, design-debt records, reference previews, exports, examples, and package consistency.
 
 ## Boundary
 

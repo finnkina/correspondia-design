@@ -1,0 +1,188 @@
+{
+  "version": "0.1.0",
+  "certificationTargets": [
+    {
+      "id": "target.package.foundations",
+      "type": "package",
+      "name": "DESIGN-0001 foundations",
+      "version": "0.1.0",
+      "owner": "role.design-system-owner",
+      "profile": "package",
+      "evidence": [
+        "tokens",
+        "themes",
+        "css",
+        "typescript",
+        "tailwind",
+        "validation"
+      ]
+    },
+    {
+      "id": "target.package.components",
+      "type": "package",
+      "name": "DESIGN-0002 component library",
+      "version": "0.1.0",
+      "owner": "role.component-steward",
+      "profile": "package",
+      "evidence": [
+        "component registry",
+        "component tests",
+        "accessibility contracts"
+      ]
+    },
+    {
+      "id": "target.package.visual-assets",
+      "type": "package",
+      "name": "DESIGN-0003 visual assets",
+      "version": "0.1.0",
+      "owner": "role.visual-asset-steward",
+      "profile": "package",
+      "evidence": [
+        "metaphor registry",
+        "icon registry",
+        "asset validation"
+      ]
+    },
+    {
+      "id": "target.package.diagram-registry",
+      "type": "package",
+      "name": "DESIGN-0004A diagram semantics registry",
+      "version": "0.1.0",
+      "owner": "role.diagram-steward",
+      "profile": "package",
+      "evidence": [
+        "registry validation",
+        "semantic identifiers"
+      ]
+    },
+    {
+      "id": "target.package.diagram-runtime",
+      "type": "package",
+      "name": "DESIGN-0004B conformance runtime",
+      "version": "0.1.0",
+      "owner": "role.diagram-steward",
+      "profile": "package",
+      "evidence": [
+        "runtime tests",
+        "CLI diagnostics",
+        "sidecars"
+      ]
+    },
+    {
+      "id": "target.package.diagram-templates",
+      "type": "package",
+      "name": "DESIGN-0004C template library",
+      "version": "0.1.0",
+      "owner": "role.diagram-steward",
+      "profile": "package",
+      "evidence": [
+        "template registry",
+        "reference diagrams",
+        "proof of consumption"
+      ]
+    },
+    {
+      "id": "target.package.formal-artifacts",
+      "type": "package",
+      "name": "DESIGN-0005 formal-artifact system",
+      "version": "0.1.0",
+      "owner": "role.formal-artifact-steward",
+      "profile": "package",
+      "evidence": [
+        "schemas",
+        "templates",
+        "reference artifacts",
+        "previews"
+      ]
+    },
+    {
+      "id": "target.package.compliance",
+      "type": "package",
+      "name": "DESIGN-0006A compliance tooling",
+      "version": "0.1.0",
+      "owner": "role.design-system-steward",
+      "profile": "package",
+      "evidence": [
+        "rule registry",
+        "baseline",
+        "scanner tests",
+        "release"
+      ]
+    },
+    {
+      "id": "target.repository.design",
+      "type": "repository",
+      "name": "Correspondia-design",
+      "version": "6857c8c",
+      "owner": "role.design-system-owner",
+      "profile": "repository",
+      "evidence": [
+        "full validation",
+        "release evidence",
+        "governance package"
+      ]
+    },
+    {
+      "id": "target.repository.product",
+      "type": "repository",
+      "name": "correspondia-product",
+      "version": "e4ea094",
+      "owner": "role.repository-design-owner",
+      "profile": "repository",
+      "evidence": [
+        "DESIGN-0006 adoption",
+        "DESIGN-0006A compliance",
+        "product exceptions"
+      ]
+    },
+    {
+      "id": "target.repository.www",
+      "type": "repository",
+      "name": "Correspondia-www",
+      "version": "676ecfb",
+      "owner": "role.repository-design-owner",
+      "profile": "repository",
+      "evidence": [
+        "DESIGN-0006 adoption",
+        "DESIGN-0006A compliance",
+        "website debt"
+      ]
+    },
+    {
+      "id": "target.repository.docs",
+      "type": "repository",
+      "name": "Correspondia-docs",
+      "version": "76ecebb",
+      "owner": "role.repository-design-owner",
+      "profile": "repository",
+      "evidence": [
+        "placeholder exception",
+        "compliance workflow"
+      ]
+    },
+    {
+      "id": "target.repository.blog",
+      "type": "repository",
+      "name": "Correspondia-blog",
+      "version": "318f5cb",
+      "owner": "role.repository-design-owner",
+      "profile": "repository",
+      "evidence": [
+        "placeholder exception",
+        "compliance workflow"
+      ]
+    },
+    {
+      "id": "target.repository.canon",
+      "type": "repository",
+      "name": "correspondia-canon",
+      "version": "33591b2",
+      "owner": "role.repository-design-owner",
+      "profile": "repository",
+      "evidence": [
+        "Canon governance",
+        "certification tests"
+      ]
+    }
+  ]
+}

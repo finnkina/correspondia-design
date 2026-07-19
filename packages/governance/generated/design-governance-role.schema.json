@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Correspondia Design Governance Role",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "purpose",
+    "responsibilities",
+    "decisionRights",
+    "assignedTo",
+    "backup",
+    "reviewDate",
+    "lifecycle",
+    "escalationRoute"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^role\\."
+    },
+    "name": {
+      "type": "string"
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "responsibilities": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "decisionRights": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "assignedTo": {
+      "type": "string"
+    },
+    "backup": {
+      "type": "string"
+    },
+    "reviewDate": {
+      "type": "string"
+    },
+    "lifecycle": {
+      "enum": [
+        "active",
+        "superseded",
+        "retired"
+      ]
+    },
+    "escalationRoute": {
+      "type": "string"
+    }
+  }
+}

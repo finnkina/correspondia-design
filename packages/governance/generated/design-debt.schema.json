@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Correspondia Design Debt Record",
+  "type": "object",
+  "required": [
+    "id",
+    "repository",
+    "category",
+    "severity",
+    "owner",
+    "rationale",
+    "introduced",
+    "targetState",
+    "remediationIssue",
+    "reviewDate",
+    "certificationImpact",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^debt\\."
+    },
+    "repository": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "severity": {
+      "enum": [
+        "warning",
+        "major",
+        "critical"
+      ]
+    },
+    "owner": {
+      "type": "string"
+    },
+    "rationale": {
+      "type": "string"
+    },
+    "introduced": {
+      "type": "string"
+    },
+    "targetState": {
+      "type": "string"
+    },
+    "remediationIssue": {
+      "type": "string"
+    },
+    "reviewDate": {
+      "type": "string"
+    },
+    "certificationImpact": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    }
+  }
+}

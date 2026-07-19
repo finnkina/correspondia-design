@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add DESIGN-0007 Design System Governance and Certification.
+- Add governance role registry, decision-rights matrix, change-class registry, proposal templates, Design Decision Record standard, release governance, compatibility matrix, maturity model, certification target model, certification levels, certification criteria, certification evidence standard, certification registry, design debt registry, dashboard, operating cadence, validation, tests, and completion report.
 - Add DESIGN-0006A Design Drift Monitoring and Continuous Compliance.
 - Add continuous compliance architecture, rule registry, repository profiles, exception registry, baseline, scanner, CLI, dashboard, evidence, remediation workflow, CI contract, scheduled-scan workflow pattern, validation, tests, and completion report.
 - Add DESIGN-0006 Cross-Repository Design Adoption.

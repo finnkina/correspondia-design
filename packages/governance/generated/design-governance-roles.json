@@ -1,0 +1,286 @@
+{
+  "version": "0.1.0",
+  "roles": [
+    {
+      "id": "role.design-system-owner",
+      "name": "Design System Owner",
+      "purpose": "Accountable for semantic integrity, long-term direction, and certification authority.",
+      "responsibilities": [
+        "approve governance architecture",
+        "approve major and breaking changes",
+        "own certification decisions"
+      ],
+      "decisionRights": [
+        "semantic change",
+        "breaking change",
+        "certification decision",
+        "exception escalation"
+      ],
+      "competencies": [
+        "design systems",
+        "Correspondia Canon",
+        "accessibility governance",
+        "release governance"
+      ],
+      "assignedTo": "Founder / Correspondia Design Program",
+      "backup": "Design System Steward",
+      "startDate": "2026-07-19",
+      "reviewDate": "2026-10-31",
+      "lifecycle": "active",
+      "escalationRoute": "Executive review"
+    },
+    {
+      "id": "role.design-system-steward",
+      "name": "Design System Steward",
+      "purpose": "Maintains registries, documentation, release readiness, and day-to-day consistency.",
+      "responsibilities": [
+        "maintain packages",
+        "validate generated outputs",
+        "prepare release evidence"
+      ],
+      "decisionRights": [
+        "editorial change",
+        "non-breaking visual refinement",
+        "release readiness recommendation"
+      ],
+      "competencies": [
+        "package maintenance",
+        "registry governance",
+        "CI evidence"
+      ],
+      "assignedTo": "Correspondia Design Program",
+      "backup": "Design System Owner",
+      "startDate": "2026-07-19",
+      "reviewDate": "2026-10-31",
+      "lifecycle": "active",
+      "escalationRoute": "Design System Owner"
+    },
+    {
+      "id": "role.brand-steward",
+      "name": "Brand Steward",
+      "purpose": "Protects canonical visual identity and public brand expression.",
+      "responsibilities": [
+        "review identity changes",
+        "review metaphor meaning",
+        "review public visual expression"
+      ],
+      "decisionRights": [
+        "brand recommendation",
+        "visual metaphor review"
+      ],
+      "competencies": [
+        "brand identity",
+        "visual language",
+        "semantic clarity"
+      ],
+      "assignedTo": "Correspondia Design Program",
+      "backup": "Design System Owner",
+      "startDate": "2026-07-19",
+      "reviewDate": "2026-10-31",
+      "lifecycle": "active",
+      "escalationRoute": "Design System Owner"
+    },
+    {
+      "id": "role.component-steward",
+      "name": "Component Steward",
+      "purpose": "Owns component API, maturity, accessibility, and release quality.",
+      "responsibilities": [
+        "review component proposals",
+        "maintain component registry",
+        "verify accessibility contracts"
+      ],
+      "decisionRights": [
+        "component proposal recommendation",
+        "component maturity transition"
+      ],
+      "competencies": [
+        "component architecture",
+        "interaction design",
+        "accessibility"
+      ],
+      "assignedTo": "Correspondia Design Program",
+      "backup": "Design System Steward",
+      "startDate": "2026-07-19",
+      "reviewDate": "2026-10-31",
+      "lifecycle": "active",
+      "escalationRoute": "Design System Owner"
+    },
+    {
+      "id": "role.visual-asset-steward",
+      "name": "Visual Asset Steward",
+      "purpose": "Owns icons, illustrations, metaphors, provenance, and licensing evidence.",
+      "responsibilities": [
+        "review assets",
+        "maintain visual asset registry",
+        "verify provenance"
+      ],
+      "decisionRights": [
+        "asset addition recommendation",
+        "metaphor lifecycle recommendation"
+      ],
+      "competencies": [
+        "visual assets",
+        "licensing",
+        "accessibility metadata"
+      ],
+      "assignedTo": "Correspondia Design Program",
+      "backup": "Brand Steward",
+      "startDate": "2026-07-19",
+      "reviewDate": "2026-10-31",
+      "lifecycle": "active",
+      "escalationRoute": "Design System Owner"
+    },
+    {
+      "id": "role.diagram-steward",
+      "name": "Diagram Steward",
+      "purpose": "Owns diagram grammar, semantics, templates, and conformance runtime evidence.",
+      "responsibilities": [
+        "review diagram semantics",
+        "maintain template library",
+        "review conformance diagnostics"
+      ],
+      "decisionRights": [
+        "diagram semantic recommendation",
+        "diagram template maturity transition"
+      ],
+      "competencies": [
+        "diagram semantics",
+        "knowledge representation",
+        "accessibility"
+      ],
+      "assignedTo": "Correspondia Design Program",
+      "backup": "Architecture Reviewer",
+      "startDate": "2026-07-19",
+      "reviewDate": "2026-10-31",
+      "lifecycle": "active",
+      "escalationRoute": "Design System Owner"
+    },
+    {
+      "id": "role.formal-artifact-steward",
+      "name": "Formal Artifact Steward",
+      "purpose": "Owns reports, documents, publications, presentations, templates, and output profiles.",
+      "responsibilities": [
+        "review formal artifact templates",
+        "verify output profiles",
+        "maintain renderer boundaries"
+      ],
+      "decisionRights": [
+        "template recommendation",
+        "output profile recommendation"
+      ],
+      "competencies": [
+        "document systems",
+        "publication design",
+        "presentation design"
+      ],
+      "assignedTo": "Correspondia Design Program",
+      "backup": "Design System Steward",
+      "startDate": "2026-07-19",
+      "reviewDate": "2026-10-31",
+      "lifecycle": "active",
+      "escalationRoute": "Design System Owner"
+    },
+    {
+      "id": "role.accessibility-steward",
+      "name": "Accessibility Steward",
+      "purpose": "Owns accessibility standards, review evidence, and remediation expectations.",
+      "responsibilities": [
+        "review accessibility changes",
+        "set review cadence",
+        "escalate serious regressions"
+      ],
+      "decisionRights": [
+        "accessibility approval",
+        "emergency accessibility escalation"
+      ],
+      "competencies": [
+        "WCAG",
+        "keyboard interaction",
+        "screen-reader review",
+        "document accessibility"
+      ],
+      "assignedTo": "Correspondia Design Program",
+      "backup": "Design System Owner",
+      "startDate": "2026-07-19",
+      "reviewDate": "2026-10-31",
+      "lifecycle": "active",
+      "escalationRoute": "Executive review"
+    },
+    {
+      "id": "role.repository-design-owner",
+      "name": "Repository Design Owner",
+      "purpose": "Accountable for adoption and conformance inside a consumer repository.",
+      "responsibilities": [
+        "maintain design-compliance workflow",
+        "triage drift findings",
+        "own repository remediation"
+      ],
+      "decisionRights": [
+        "repository-specific composition",
+        "remediation sequencing",
+        "exception request"
+      ],
+      "competencies": [
+        "repository architecture",
+        "design package consumption",
+        "CI evidence"
+      ],
+      "assignedTo": "Repository maintainer",
+      "backup": "Design System Steward",
+      "startDate": "2026-07-19",
+      "reviewDate": "2026-10-31",
+      "lifecycle": "active",
+      "escalationRoute": "Design System Steward"
+    },
+    {
+      "id": "role.certification-reviewer",
+      "name": "Certification Reviewer",
+      "purpose": "Evaluates evidence and issues certification recommendations.",
+      "responsibilities": [
+        "review evidence package",
+        "apply criteria",
+        "record decision rationale"
+      ],
+      "decisionRights": [
+        "certification recommendation",
+        "renewal recommendation",
+        "suspension recommendation"
+      ],
+      "competencies": [
+        "evidence review",
+        "governance",
+        "accessibility and compliance interpretation"
+      ],
+      "assignedTo": "Correspondia Design Program",
+      "backup": "Design System Owner",
+      "startDate": "2026-07-19",
+      "reviewDate": "2026-10-31",
+      "lifecycle": "active",
+      "escalationRoute": "Design System Owner"
+    },
+    {
+      "id": "role.architecture-reviewer",
+      "name": "Architecture Reviewer",
+      "purpose": "Reviews changes affecting semantic boundaries, compatibility, or cross-program architecture.",
+      "responsibilities": [
+        "review semantic architecture",
+        "review compatibility impact",
+        "review registry boundaries"
+      ],
+      "decisionRights": [
+        "architecture approval required for semantic or breaking changes"
+      ],
+      "competencies": [
+        "Correspondia Canon",
+        "architecture governance",
+        "semantic modeling"
+      ],
+      "assignedTo": "Correspondia Architecture Program",
+      "backup": "Design System Owner",
+      "startDate": "2026-07-19",
+      "reviewDate": "2026-10-31",
+      "lifecycle": "active",
+      "escalationRoute": "Executive review"
+    }
+  ]
+}

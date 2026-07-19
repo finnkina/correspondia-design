@@ -1,0 +1,142 @@
+{
+  "version": "0.1.0",
+  "reviews": [
+    {
+      "id": "experience.product.login-entry",
+      "target": "Product login and authenticated entry",
+      "repository": "correspondia-product",
+      "status": "supporting-evidence",
+      "decision": "reviewed-not-independently-certified",
+      "evidence": [
+        "DESIGN-0006 consumer verification",
+        "product build",
+        "compliance workflow"
+      ],
+      "limitation": "No browser-level accessibility journey evidence yet."
+    },
+    {
+      "id": "experience.product.organization-creation",
+      "target": "Organization selection and creation",
+      "repository": "correspondia-product",
+      "status": "supporting-evidence",
+      "decision": "reviewed-not-independently-certified",
+      "evidence": [
+        "code audit",
+        "compliance baseline"
+      ],
+      "limitation": "Component migration incomplete."
+    },
+    {
+      "id": "experience.product.settings",
+      "target": "Settings",
+      "repository": "correspondia-product",
+      "status": "supporting-evidence",
+      "decision": "reviewed-not-independently-certified",
+      "evidence": [
+        "code audit",
+        "build"
+      ],
+      "limitation": "Legacy CSS remains."
+    },
+    {
+      "id": "experience.product.repository-connection",
+      "target": "Repository connection",
+      "repository": "correspondia-product",
+      "status": "supporting-evidence",
+      "decision": "reviewed-not-independently-certified",
+      "evidence": [
+        "code audit"
+      ],
+      "limitation": "Needs interaction-level accessibility review."
+    },
+    {
+      "id": "experience.product.ai-provider",
+      "target": "AI-provider configuration",
+      "repository": "correspondia-product",
+      "status": "supporting-evidence",
+      "decision": "reviewed-not-independently-certified",
+      "evidence": [
+        "code audit"
+      ],
+      "limitation": "Needs interaction-level accessibility review."
+    },
+    {
+      "id": "experience.www.homepage",
+      "target": "Public homepage and product entry",
+      "repository": "correspondia-www",
+      "status": "supporting-evidence",
+      "decision": "reviewed-not-independently-certified",
+      "evidence": [
+        "website build",
+        "canonical Tailwind preset"
+      ],
+      "limitation": "Marketing component debt remains."
+    },
+    {
+      "id": "experience.www.navigation",
+      "target": "Website navigation",
+      "repository": "correspondia-www",
+      "status": "supporting-evidence",
+      "decision": "reviewed-not-independently-certified",
+      "evidence": [
+        "website build"
+      ],
+      "limitation": "Needs browser accessibility evidence."
+    },
+    {
+      "id": "experience.docs.navigation",
+      "target": "Documentation navigation",
+      "repository": "correspondia-docs",
+      "status": "deferred",
+      "decision": "certification-deferred",
+      "evidence": [
+        "placeholder exception"
+      ],
+      "limitation": "No implemented docs site."
+    },
+    {
+      "id": "experience.blog.article",
+      "target": "Blog article reading",
+      "repository": "correspondia-blog",
+      "status": "deferred",
+      "decision": "certification-deferred",
+      "evidence": [
+        "placeholder exception"
+      ],
+      "limitation": "No implemented blog site."
+    },
+    {
+      "id": "experience.artifact.executive-report",
+      "target": "Executive report output",
+      "repository": "correspondia-design",
+      "status": "supporting-evidence",
+      "decision": "reviewed-not-independently-certified",
+      "evidence": [
+        "DESIGN-0005 reference artifacts"
+      ],
+      "limitation": "Binary accessibility requires manual review."
+    },
+    {
+      "id": "experience.artifact.executive-presentation",
+      "target": "Executive presentation output",
+      "repository": "correspondia-design",
+      "status": "supporting-evidence",
+      "decision": "reviewed-not-independently-certified",
+      "evidence": [
+        "DESIGN-0005 reference artifacts"
+      ],
+      "limitation": "PPT export path not separately certified."
+    },
+    {
+      "id": "experience.artifact.research-paper",
+      "target": "Research paper output",
+      "repository": "correspondia-design",
+      "status": "supporting-evidence",
+      "decision": "reviewed-not-independently-certified",
+      "evidence": [
+        "publication templates"
+      ],
+      "limitation": "Paper-specific citation quality remains outside design certification."
+    }
+  ]
+}

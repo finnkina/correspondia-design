@@ -1,0 +1,134 @@
+{
+  "version": "0.1.0",
+  "changeClasses": [
+    {
+      "id": "change.editorial",
+      "name": "Editorial change",
+      "releaseType": "patch",
+      "requiredReviewers": [
+        "role.design-system-steward"
+      ],
+      "evidence": [
+        "diff",
+        "documentation preview"
+      ],
+      "migrationRequired": false,
+      "certificationImpact": "none unless governance text changes certification policy"
+    },
+    {
+      "id": "change.visual-refinement",
+      "name": "Non-breaking visual refinement",
+      "releaseType": "patch",
+      "requiredReviewers": [
+        "role.design-system-steward",
+        "role.brand-steward"
+      ],
+      "evidence": [
+        "visual comparison",
+        "accessibility unchanged"
+      ],
+      "migrationRequired": false,
+      "certificationImpact": "review affected certified experiences"
+    },
+    {
+      "id": "change.additive",
+      "name": "Additive change",
+      "releaseType": "minor",
+      "requiredReviewers": [
+        "role.design-system-steward",
+        "affected steward"
+      ],
+      "evidence": [
+        "proposal",
+        "tests",
+        "registry entry",
+        "documentation"
+      ],
+      "migrationRequired": false,
+      "certificationImpact": "new target not certified until reviewed"
+    },
+    {
+      "id": "change.behavioral",
+      "name": "Behavioral change",
+      "releaseType": "minor",
+      "requiredReviewers": [
+        "role.component-steward",
+        "role.accessibility-steward"
+      ],
+      "evidence": [
+        "interaction tests",
+        "accessibility evidence",
+        "consumer impact"
+      ],
+      "migrationRequired": "when behavior affects stable consumers",
+      "certificationImpact": "may require renewal for affected experiences"
+    },
+    {
+      "id": "change.semantic",
+      "name": "Semantic change",
+      "releaseType": "minor-or-major",
+      "requiredReviewers": [
+        "role.design-system-owner",
+        "role.architecture-reviewer",
+        "role.brand-steward"
+      ],
+      "evidence": [
+        "Design Decision Record",
+        "alternatives",
+        "semantic impact",
+        "migration plan"
+      ],
+      "migrationRequired": true,
+      "certificationImpact": "requires certification impact review"
+    },
+    {
+      "id": "change.accessibility",
+      "name": "Accessibility change",
+      "releaseType": "patch-or-minor",
+      "requiredReviewers": [
+        "role.accessibility-steward",
+        "affected steward"
+      ],
+      "evidence": [
+        "accessibility tests",
+        "manual review where needed"
+      ],
+      "migrationRequired": "when consumer action required",
+      "certificationImpact": "can suspend affected targets if regression is serious"
+    },
+    {
+      "id": "change.breaking",
+      "name": "Breaking change",
+      "releaseType": "major",
+      "requiredReviewers": [
+        "role.design-system-owner",
+        "role.architecture-reviewer",
+        "role.accessibility-steward"
+      ],
+      "evidence": [
+        "Design Decision Record",
+        "migration guide",
+        "compatibility matrix",
+        "consumer proof"
+      ],
+      "migrationRequired": true,
+      "certificationImpact": "invalidates affected certifications until upgraded"
+    },
+    {
+      "id": "change.emergency",
+      "name": "Emergency correction",
+      "releaseType": "emergency-patch",
+      "requiredReviewers": [
+        "role.design-system-owner",
+        "relevant steward"
+      ],
+      "evidence": [
+        "incident evidence",
+        "risk assessment",
+        "rollback plan"
+      ],
+      "migrationRequired": "as needed",
+      "certificationImpact": "may suspend affected certifications immediately"
+    }
+  ]
+}

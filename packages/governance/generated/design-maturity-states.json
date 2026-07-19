@@ -1,0 +1,82 @@
+{
+  "version": "0.1.0",
+  "maturityStates": [
+    {
+      "id": "maturity.proposed",
+      "consumers": "none",
+      "evidence": [
+        "problem statement"
+      ],
+      "certificationEligible": false,
+      "changeFreedom": "high"
+    },
+    {
+      "id": "maturity.exploratory",
+      "consumers": "sandbox only",
+      "evidence": [
+        "exploration record",
+        "known limitations"
+      ],
+      "certificationEligible": false,
+      "changeFreedom": "high"
+    },
+    {
+      "id": "maturity.experimental",
+      "consumers": "approved experiments",
+      "evidence": [
+        "identified consumer",
+        "draft API or meaning",
+        "baseline tests"
+      ],
+      "certificationEligible": false,
+      "changeFreedom": "medium"
+    },
+    {
+      "id": "maturity.beta",
+      "consumers": "bounded early adopters",
+      "evidence": [
+        "documentation",
+        "tests",
+        "accessibility review started",
+        "owner"
+      ],
+      "certificationEligible": "provisional only",
+      "changeFreedom": "medium"
+    },
+    {
+      "id": "maturity.stable",
+      "consumers": "production and publication",
+      "evidence": [
+        "complete docs",
+        "tests",
+        "accessibility evidence",
+        "consumer proof",
+        "compatibility",
+        "release notes"
+      ],
+      "certificationEligible": true,
+      "changeFreedom": "controlled"
+    },
+    {
+      "id": "maturity.deprecated",
+      "consumers": "existing consumers only",
+      "evidence": [
+        "replacement or rationale",
+        "migration guide",
+        "deprecation window"
+      ],
+      "certificationEligible": "renewal restricted",
+      "changeFreedom": "low"
+    },
+    {
+      "id": "maturity.retired",
+      "consumers": "none",
+      "evidence": [
+        "retirement record",
+        "consumer migration evidence"
+      ],
+      "certificationEligible": false,
+      "changeFreedom": "none"
+    }
+  ]
+}

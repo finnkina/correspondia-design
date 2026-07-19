@@ -1,0 +1,223 @@
+{
+  "version": "0.1.0",
+  "release": "design-governance-v0.1.0",
+  "records": [
+    {
+      "id": "cert.package.foundations.2026-07-19",
+      "targetId": "target.package.foundations",
+      "level": "level.production-certified",
+      "decision": "certified-with-observations",
+      "issued": "2026-07-19",
+      "expires": "version-bound",
+      "reviewer": "role.certification-reviewer",
+      "approver": "role.design-system-owner",
+      "rationale": "Foundation package validates and is consumable; observation: future release should add package provenance metadata.",
+      "limitations": [
+        "provenance signing not yet automated"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "cert.package.components.2026-07-19",
+      "targetId": "target.package.components",
+      "level": "level.conformant",
+      "decision": "certified-with-observations",
+      "issued": "2026-07-19",
+      "expires": "2026-10-31",
+      "reviewer": "role.certification-reviewer",
+      "approver": "role.design-system-owner",
+      "rationale": "Component registry has stable contracts and tests; observation: runtime implementation examples remain staged.",
+      "limitations": [
+        "consumer migration still partial"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "cert.package.visual-assets.2026-07-19",
+      "targetId": "target.package.visual-assets",
+      "level": "level.conformant",
+      "decision": "certified-with-observations",
+      "issued": "2026-07-19",
+      "expires": "2026-10-31",
+      "reviewer": "role.certification-reviewer",
+      "approver": "role.design-system-owner",
+      "rationale": "Visual assets have registry, provenance fields, and SVG safety validation.",
+      "limitations": [
+        "future AI-assisted asset records require stronger evidence"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "cert.package.diagram-registry.2026-07-19",
+      "targetId": "target.package.diagram-registry",
+      "level": "level.production-certified",
+      "decision": "certified",
+      "issued": "2026-07-19",
+      "expires": "version-bound",
+      "reviewer": "role.certification-reviewer",
+      "approver": "role.design-system-owner",
+      "rationale": "Diagram registry validates with deterministic semantic identifiers.",
+      "limitations": [],
+      "exceptions": []
+    },
+    {
+      "id": "cert.package.diagram-runtime.2026-07-19",
+      "targetId": "target.package.diagram-runtime",
+      "level": "level.production-certified",
+      "decision": "certified",
+      "issued": "2026-07-19",
+      "expires": "version-bound",
+      "reviewer": "role.certification-reviewer",
+      "approver": "role.design-system-owner",
+      "rationale": "Runtime, CLI, diagnostics, sidecars, and tests are operational.",
+      "limitations": [],
+      "exceptions": []
+    },
+    {
+      "id": "cert.package.diagram-templates.2026-07-19",
+      "targetId": "target.package.diagram-templates",
+      "level": "level.conformant",
+      "decision": "certified-with-observations",
+      "issued": "2026-07-19",
+      "expires": "2026-10-31",
+      "reviewer": "role.certification-reviewer",
+      "approver": "role.design-system-owner",
+      "rationale": "Template library validates and includes reference diagrams.",
+      "limitations": [
+        "consumer proof will expand during adoption"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "cert.package.formal-artifacts.2026-07-19",
+      "targetId": "target.package.formal-artifacts",
+      "level": "level.conformant",
+      "decision": "certified-with-observations",
+      "issued": "2026-07-19",
+      "expires": "2026-10-31",
+      "reviewer": "role.certification-reviewer",
+      "approver": "role.design-system-owner",
+      "rationale": "Formal-artifact system validates templates, schemas, output profiles, and previews.",
+      "limitations": [
+        "binary PDF/PPT accessibility still requires manual review"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "cert.package.compliance.2026-07-19",
+      "targetId": "target.package.compliance",
+      "level": "level.production-certified",
+      "decision": "certified-with-observations",
+      "issued": "2026-07-19",
+      "expires": "2026-10-31",
+      "reviewer": "role.certification-reviewer",
+      "approver": "role.design-system-owner",
+      "rationale": "Compliance tooling detects operational drift and produces baseline/evidence.",
+      "limitations": [
+        "visual regression is scenario-governed, not screenshot-diff automated for every repo"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "cert.repository.design.2026-07-19",
+      "targetId": "target.repository.design",
+      "level": "level.conformant",
+      "decision": "certified-with-observations",
+      "issued": "2026-07-19",
+      "expires": "2026-10-31",
+      "reviewer": "role.certification-reviewer",
+      "approver": "role.design-system-owner",
+      "rationale": "Design repository validates and owns compliance evidence; observations remain in baseline debt.",
+      "limitations": [
+        "major baseline debt visible in compliance evidence"
+      ],
+      "exceptions": []
+    },
+    {
+      "id": "cert.repository.product.2026-07-19",
+      "targetId": "target.repository.product",
+      "level": "level.provisional",
+      "decision": "provisionally-certified",
+      "issued": "2026-07-19",
+      "expires": "2026-10-31",
+      "reviewer": "role.certification-reviewer",
+      "approver": "role.design-system-owner",
+      "rationale": "Product consumes canonical CSS and compliance workflow, but MVP CSS debt remains.",
+      "limitations": [
+        "legacy CSS exception",
+        "component adoption incomplete"
+      ],
+      "exceptions": [
+        "design.exception.product.legacy-css"
+      ]
+    },
+    {
+      "id": "cert.repository.www.2026-07-19",
+      "targetId": "target.repository.www",
+      "level": "level.provisional",
+      "decision": "provisionally-certified",
+      "issued": "2026-07-19",
+      "expires": "2026-10-31",
+      "reviewer": "role.certification-reviewer",
+      "approver": "role.design-system-owner",
+      "rationale": "Website consumes CSS/Tailwind preset and compliance workflow, but marketing component debt remains.",
+      "limitations": [
+        "marketing component migration incomplete"
+      ],
+      "exceptions": [
+        "design.exception.www.marketing-components"
+      ]
+    },
+    {
+      "id": "cert.repository.docs.2026-07-19",
+      "targetId": "target.repository.docs",
+      "level": "level.foundation-certified",
+      "decision": "certification-deferred",
+      "issued": "2026-07-19",
+      "expires": "2026-10-31",
+      "reviewer": "role.certification-reviewer",
+      "approver": "role.design-system-owner",
+      "rationale": "Repository is placeholder-only and cannot be positively certified as a documentation experience.",
+      "limitations": [
+        "no implemented documentation runtime"
+      ],
+      "exceptions": [
+        "design.exception.docs.placeholder"
+      ]
+    },
+    {
+      "id": "cert.repository.blog.2026-07-19",
+      "targetId": "target.repository.blog",
+      "level": "level.foundation-certified",
+      "decision": "certification-deferred",
+      "issued": "2026-07-19",
+      "expires": "2026-10-31",
+      "reviewer": "role.certification-reviewer",
+      "approver": "role.design-system-owner",
+      "rationale": "Repository is placeholder-only and cannot be positively certified as a blog experience.",
+      "limitations": [
+        "no implemented blog runtime"
+      ],
+      "exceptions": [
+        "design.exception.blog.placeholder"
+      ]
+    },
+    {
+      "id": "cert.repository.canon.2026-07-19",
+      "targetId": "target.repository.canon",
+      "level": "level.conformant",
+      "decision": "certified-with-observations",
+      "issued": "2026-07-19",
+      "expires": "2026-10-31",
+      "reviewer": "role.certification-reviewer",
+      "approver": "role.design-system-owner",
+      "rationale": "Canon governance records and validation are current.",
+      "limitations": [
+        "formal-artifact migration still staged"
+      ],
+      "exceptions": [
+        "design.exception.canon.document-repository"
+      ]
+    }
+  ]
+}

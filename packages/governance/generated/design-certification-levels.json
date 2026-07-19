@@ -1,0 +1,45 @@
+{
+  "version": "0.1.0",
+  "certificationLevels": [
+    {
+      "id": "level.foundation-certified",
+      "name": "Foundation Certified",
+      "meaning": "Required foundations are present and no critical violations exist.",
+      "permitsExceptions": true,
+      "maxExceptionSeverity": "major",
+      "validity": "version or 180 days"
+    },
+    {
+      "id": "level.conformant",
+      "name": "Conformant",
+      "meaning": "Target meets required semantic, design, and accessibility contracts for its profile.",
+      "permitsExceptions": true,
+      "maxExceptionSeverity": "warning",
+      "validity": "version or 180 days"
+    },
+    {
+      "id": "level.production-certified",
+      "name": "Production Certified",
+      "meaning": "Target is suitable for production or public use with complete required evidence.",
+      "permitsExceptions": false,
+      "maxExceptionSeverity": "none",
+      "validity": "version or 90 days"
+    },
+    {
+      "id": "level.publication-certified",
+      "name": "Publication Certified",
+      "meaning": "Artifact meets formal publication design, accessibility, citation, and output requirements.",
+      "permitsExceptions": "minor observations only",
+      "maxExceptionSeverity": "warning",
+      "validity": "immutable output"
+    },
+    {
+      "id": "level.provisional",
+      "name": "Provisionally Certified",
+      "meaning": "Target is usable under documented limitations, remediation, and expiry.",
+      "permitsExceptions": true,
+      "maxExceptionSeverity": "major",
+      "validity": "30 to 90 days"
+    }
+  ]
+}

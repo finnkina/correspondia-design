@@ -5,8 +5,8 @@
   "type": "module",
   "description": "Correspondia Design System foundation implementing Calm Intelligence.",
   "scripts": {
-    "test": "node scripts/validate-design-system.mjs && node scripts/validate-diagram-runtime.mjs && node scripts/validate-diagram-template-library.mjs && node scripts/validate-component-library.mjs && node scripts/validate-visual-assets.mjs && node scripts/validate-formal-artifacts.mjs && node scripts/validate-design-adoption.mjs && node scripts/validate-design-compliance.mjs && node --test tests/*.test.mjs",
-    "validate": "node scripts/validate-design-system.mjs && node scripts/validate-diagram-runtime.mjs && node scripts/validate-diagram-template-library.mjs && node scripts/validate-component-library.mjs && node scripts/validate-visual-assets.mjs && node scripts/validate-formal-artifacts.mjs && node scripts/validate-design-adoption.mjs && node scripts/validate-design-compliance.mjs && node --test tests/*.test.mjs",
+    "test": "node scripts/validate-design-system.mjs && node scripts/validate-diagram-runtime.mjs && node scripts/validate-diagram-template-library.mjs && node scripts/validate-component-library.mjs && node scripts/validate-visual-assets.mjs && node scripts/validate-formal-artifacts.mjs && node scripts/validate-design-adoption.mjs && node scripts/validate-design-compliance.mjs && node scripts/validate-design-governance.mjs && node --test tests/*.test.mjs",
+    "validate": "node scripts/validate-design-system.mjs && node scripts/validate-diagram-runtime.mjs && node scripts/validate-diagram-template-library.mjs && node scripts/validate-component-library.mjs && node scripts/validate-visual-assets.mjs && node scripts/validate-formal-artifacts.mjs && node scripts/validate-design-adoption.mjs && node scripts/validate-design-compliance.mjs && node scripts/validate-design-governance.mjs && node --test tests/*.test.mjs",
     "diagram:generate": "node scripts/validate-diagram-runtime.mjs --write",
     "diagram:validate": "node scripts/validate-diagram-runtime.mjs",
     "template:generate": "node scripts/validate-diagram-template-library.mjs --write",
@@ -21,7 +21,9 @@
     "adoption:validate": "node scripts/validate-design-adoption.mjs",
     "compliance:generate": "node scripts/validate-design-compliance.mjs scan-ecosystem --write",
     "compliance:validate": "node scripts/validate-design-compliance.mjs scan-ecosystem",
-    "compliance:scan": "node scripts/validate-design-compliance.mjs scan-repository"
+    "compliance:scan": "node scripts/validate-design-compliance.mjs scan-repository",
+    "governance:generate": "node scripts/validate-design-governance.mjs --write",
+    "governance:validate": "node scripts/validate-design-governance.mjs"
   },
   "exports": {
     "./tokens": "./packages/tokens/tokens.json",
@@ -39,10 +41,13 @@
     "./formal-artifacts/registry": "./packages/formal-artifacts/generated/formal-artifact-registry.json",
     "./adoption": "./packages/adoption/src/index.js",
     "./compliance": "./packages/compliance/src/index.js",
-    "./compliance/registry": "./packages/compliance/generated/design-compliance-rules.json"
+    "./compliance/registry": "./packages/compliance/generated/design-compliance-rules.json",
+    "./governance": "./packages/governance/src/index.js",
+    "./governance/certification-registry": "./packages/governance/generated/design-certification-registry.json"
   },
   "bin": {
     "correspondia-diagram": "./packages/diagram-semantics-runtime/bin/correspondia-diagram.mjs",
-    "correspondia-design-compliance": "./scripts/validate-design-compliance.mjs"
+    "correspondia-design-compliance": "./scripts/validate-design-compliance.mjs",
+    "correspondia-design-governance": "./scripts/validate-design-governance.mjs"
   }
 }

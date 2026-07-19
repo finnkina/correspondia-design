@@ -10,6 +10,7 @@ on:
       - "packages/formal-artifacts/**"
       - "packages/adoption/**"
       - "packages/compliance/**"
+      - "packages/governance/**"
       - "scripts/validate-diagram-runtime.mjs"
       - "scripts/validate-diagram-template-library.mjs"
       - "scripts/validate-component-library.mjs"
@@ -17,6 +18,7 @@ on:
       - "scripts/validate-formal-artifacts.mjs"
       - "scripts/validate-design-adoption.mjs"
       - "scripts/validate-design-compliance.mjs"
+      - "scripts/validate-design-governance.mjs"
       - "tests/**"
       - "package.json"
   push:
@@ -30,6 +32,7 @@ on:
       - "packages/formal-artifacts/**"
       - "packages/adoption/**"
       - "packages/compliance/**"
+      - "packages/governance/**"
       - "scripts/validate-diagram-runtime.mjs"
       - "scripts/validate-diagram-template-library.mjs"
       - "scripts/validate-component-library.mjs"
@@ -37,6 +40,7 @@ on:
       - "scripts/validate-formal-artifacts.mjs"
       - "scripts/validate-design-adoption.mjs"
       - "scripts/validate-design-compliance.mjs"
+      - "scripts/validate-design-governance.mjs"
       - "tests/**"
       - "package.json"
 

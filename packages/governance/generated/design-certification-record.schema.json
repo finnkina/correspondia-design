@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Correspondia Design Certification Record",
+  "type": "object",
+  "required": [
+    "id",
+    "targetId",
+    "level",
+    "decision",
+    "issued",
+    "expires",
+    "reviewer",
+    "approver",
+    "rationale",
+    "limitations",
+    "exceptions"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^cert\\."
+    },
+    "targetId": {
+      "type": "string",
+      "pattern": "^target\\."
+    },
+    "level": {
+      "type": "string",
+      "pattern": "^level\\."
+    },
+    "decision": {
+      "type": "string"
+    },
+    "issued": {
+      "type": "string"
+    },
+    "expires": {
+      "type": "string"
+    },
+    "reviewer": {
+      "type": "string",
+      "pattern": "^role\\."
+    },
+    "approver": {
+      "type": "string",
+      "pattern": "^role\\."
+    },
+    "rationale": {
+      "type": "string"
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "exceptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

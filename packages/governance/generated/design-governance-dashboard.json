@@ -1,0 +1,288 @@
+{
+  "version": "0.1.0",
+  "certifications": [
+    {
+      "id": "cert.package.foundations.2026-07-19",
+      "target": "DESIGN-0001 foundations",
+      "type": "package",
+      "decision": "certified-with-observations",
+      "level": "Production Certified",
+      "expires": "version-bound",
+      "exceptions": 0
+    },
+    {
+      "id": "cert.package.components.2026-07-19",
+      "target": "DESIGN-0002 component library",
+      "type": "package",
+      "decision": "certified-with-observations",
+      "level": "Conformant",
+      "expires": "2026-10-31",
+      "exceptions": 0
+    },
+    {
+      "id": "cert.package.visual-assets.2026-07-19",
+      "target": "DESIGN-0003 visual assets",
+      "type": "package",
+      "decision": "certified-with-observations",
+      "level": "Conformant",
+      "expires": "2026-10-31",
+      "exceptions": 0
+    },
+    {
+      "id": "cert.package.diagram-registry.2026-07-19",
+      "target": "DESIGN-0004A diagram semantics registry",
+      "type": "package",
+      "decision": "certified",
+      "level": "Production Certified",
+      "expires": "version-bound",
+      "exceptions": 0
+    },
+    {
+      "id": "cert.package.diagram-runtime.2026-07-19",
+      "target": "DESIGN-0004B conformance runtime",
+      "type": "package",
+      "decision": "certified",
+      "level": "Production Certified",
+      "expires": "version-bound",
+      "exceptions": 0
+    },
+    {
+      "id": "cert.package.diagram-templates.2026-07-19",
+      "target": "DESIGN-0004C template library",
+      "type": "package",
+      "decision": "certified-with-observations",
+      "level": "Conformant",
+      "expires": "2026-10-31",
+      "exceptions": 0
+    },
+    {
+      "id": "cert.package.formal-artifacts.2026-07-19",
+      "target": "DESIGN-0005 formal-artifact system",
+      "type": "package",
+      "decision": "certified-with-observations",
+      "level": "Conformant",
+      "expires": "2026-10-31",
+      "exceptions": 0
+    },
+    {
+      "id": "cert.package.compliance.2026-07-19",
+      "target": "DESIGN-0006A compliance tooling",
+      "type": "package",
+      "decision": "certified-with-observations",
+      "level": "Production Certified",
+      "expires": "2026-10-31",
+      "exceptions": 0
+    },
+    {
+      "id": "cert.repository.design.2026-07-19",
+      "target": "Correspondia-design",
+      "type": "repository",
+      "decision": "certified-with-observations",
+      "level": "Conformant",
+      "expires": "2026-10-31",
+      "exceptions": 0
+    },
+    {
+      "id": "cert.repository.product.2026-07-19",
+      "target": "correspondia-product",
+      "type": "repository",
+      "decision": "provisionally-certified",
+      "level": "Provisionally Certified",
+      "expires": "2026-10-31",
+      "exceptions": 1
+    },
+    {
+      "id": "cert.repository.www.2026-07-19",
+      "target": "Correspondia-www",
+      "type": "repository",
+      "decision": "provisionally-certified",
+      "level": "Provisionally Certified",
+      "expires": "2026-10-31",
+      "exceptions": 1
+    },
+    {
+      "id": "cert.repository.docs.2026-07-19",
+      "target": "Correspondia-docs",
+      "type": "repository",
+      "decision": "certification-deferred",
+      "level": "Foundation Certified",
+      "expires": "2026-10-31",
+      "exceptions": 1
+    },
+    {
+      "id": "cert.repository.blog.2026-07-19",
+      "target": "Correspondia-blog",
+      "type": "repository",
+      "decision": "certification-deferred",
+      "level": "Foundation Certified",
+      "expires": "2026-10-31",
+      "exceptions": 1
+    },
+    {
+      "id": "cert.repository.canon.2026-07-19",
+      "target": "correspondia-canon",
+      "type": "repository",
+      "decision": "certified-with-observations",
+      "level": "Conformant",
+      "expires": "2026-10-31",
+      "exceptions": 1
+    }
+  ],
+  "debt": [
+    {
+      "id": "debt.product.css-tokenization",
+      "repository": "correspondia-product",
+      "category": "token, component",
+      "severity": "major",
+      "owner": "Product Design Steward",
+      "rationale": "DESIGN-0006 baseline",
+      "introduced": "2026-07-19",
+      "targetState": "Replace remaining raw colors, shadows, status colors, and form styling in src/app/styles.css with semantic tokens and component primitives.",
+      "remediationIssue": "remediation.product.css-tokenization",
+      "reviewDate": "2026-10-31",
+      "certificationImpact": "prevents production certification where applicable",
+      "status": "open"
+    },
+    {
+      "id": "debt.product.report-templates",
+      "repository": "correspondia-product",
+      "category": "token",
+      "severity": "major",
+      "owner": "Product Report Steward",
+      "rationale": "DESIGN-0006 baseline",
+      "introduced": "2026-07-19",
+      "targetState": "Bind assessment report runtime exports to DESIGN-0005 generated-report manifests and output profiles.",
+      "remediationIssue": "remediation.product.report-templates",
+      "reviewDate": "2026-10-31",
+      "certificationImpact": "prevents production certification where applicable",
+      "status": "open"
+    },
+    {
+      "id": "debt.www.component-consolidation",
+      "repository": "correspondia-www",
+      "category": "token, component",
+      "severity": "major",
+      "owner": "Web Design Steward",
+      "rationale": "DESIGN-0006 baseline",
+      "introduced": "2026-07-19",
+      "targetState": "Replace local marketing cards, buttons, shadows, and article surfaces with canonical component contracts.",
+      "remediationIssue": "remediation.www.component-consolidation",
+      "reviewDate": "2026-10-31",
+      "certificationImpact": "prevents production certification where applicable",
+      "status": "open"
+    },
+    {
+      "id": "debt.www.asset-governance",
+      "repository": "correspondia-www",
+      "category": "token, asset",
+      "severity": "warning",
+      "owner": "Web Design Steward",
+      "rationale": "DESIGN-0006 baseline",
+      "introduced": "2026-07-19",
+      "targetState": "Replace ad hoc visual treatments with DESIGN-0003 visual assets after content-specific visual review.",
+      "remediationIssue": "remediation.www.asset-governance",
+      "reviewDate": "2026-10-31",
+      "certificationImpact": "prevents production certification where applicable",
+      "status": "open"
+    },
+    {
+      "id": "debt.canon.formal-artifact-templates",
+      "repository": "correspondia-canon",
+      "category": "token, formal-artifact",
+      "severity": "warning",
+      "owner": "Canon Publication Steward",
+      "rationale": "DESIGN-0006 baseline",
+      "introduced": "2026-07-19",
+      "targetState": "Apply DESIGN-0005 formal-artifact templates to research papers, architecture documents, and completion reports during migration.",
+      "remediationIssue": "remediation.canon.formal-artifact-templates",
+      "reviewDate": "2026-10-31",
+      "certificationImpact": "prevents production certification where applicable",
+      "status": "open"
+    },
+    {
+      "id": "debt.organization.formal-artifact-use",
+      "repository": "correspondia-organization",
+      "category": "token",
+      "severity": "warning",
+      "owner": "Organization Repository Steward",
+      "rationale": "DESIGN-0006 baseline",
+      "introduced": "2026-07-19",
+      "targetState": "Use DESIGN-0005 templates for future decision records, evidence packages, initialization reports, and governance reviews.",
+      "remediationIssue": "remediation.organization.formal-artifact-use",
+      "reviewDate": "2026-10-31",
+      "certificationImpact": "prevents production certification where applicable",
+      "status": "open"
+    }
+  ],
+  "cadence": [
+    {
+      "id": "cadence.release-review",
+      "owner": "role.design-system-steward",
+      "trigger": "before each release",
+      "inputs": [
+        "change class",
+        "tests",
+        "compatibility",
+        "release notes"
+      ],
+      "outputs": [
+        "release-readiness record"
+      ],
+      "escalation": "Design System Owner for major or breaking changes"
+    },
+    {
+      "id": "cadence.monthly-health-review",
+      "owner": "role.design-system-owner",
+      "trigger": "monthly or after material change",
+      "inputs": [
+        "dashboard",
+        "debt",
+        "exceptions",
+        "CI status"
+      ],
+      "outputs": [
+        "health review note"
+      ],
+      "escalation": "Executive review for critical drift"
+    },
+    {
+      "id": "cadence.quarterly-certification-review",
+      "owner": "role.certification-reviewer",
+      "trigger": "quarterly",
+      "inputs": [
+        "certification registry",
+        "evidence",
+        "expired items"
+      ],
+      "outputs": [
+        "renewal or suspension decisions"
+      ],
+      "escalation": "Design System Owner"
+    },
+    {
+      "id": "cadence.annual-identity-review",
+      "owner": "role.brand-steward",
+      "trigger": "annual",
+      "inputs": [
+        "identity evidence",
+        "cross-channel examples"
+      ],
+      "outputs": [
+        "identity continuity decision"
+      ],
+      "escalation": "Design System Owner"
+    },
+    {
+      "id": "cadence.emergency-review",
+      "owner": "role.design-system-owner",
+      "trigger": "critical accessibility, security, licensing, or semantic issue",
+      "inputs": [
+        "incident evidence"
+      ],
+      "outputs": [
+        "emergency correction or suspension"
+      ],
+      "escalation": "Executive review"
+    }
+  ]
+}

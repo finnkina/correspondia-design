@@ -1,0 +1,89 @@
+{
+  "version": "0.1.0",
+  "debt": [
+    {
+      "id": "debt.product.css-tokenization",
+      "repository": "correspondia-product",
+      "category": "token, component",
+      "severity": "major",
+      "owner": "Product Design Steward",
+      "rationale": "DESIGN-0006 baseline",
+      "introduced": "2026-07-19",
+      "targetState": "Replace remaining raw colors, shadows, status colors, and form styling in src/app/styles.css with semantic tokens and component primitives.",
+      "remediationIssue": "remediation.product.css-tokenization",
+      "reviewDate": "2026-10-31",
+      "certificationImpact": "prevents production certification where applicable",
+      "status": "open"
+    },
+    {
+      "id": "debt.product.report-templates",
+      "repository": "correspondia-product",
+      "category": "token",
+      "severity": "major",
+      "owner": "Product Report Steward",
+      "rationale": "DESIGN-0006 baseline",
+      "introduced": "2026-07-19",
+      "targetState": "Bind assessment report runtime exports to DESIGN-0005 generated-report manifests and output profiles.",
+      "remediationIssue": "remediation.product.report-templates",
+      "reviewDate": "2026-10-31",
+      "certificationImpact": "prevents production certification where applicable",
+      "status": "open"
+    },
+    {
+      "id": "debt.www.component-consolidation",
+      "repository": "correspondia-www",
+      "category": "token, component",
+      "severity": "major",
+      "owner": "Web Design Steward",
+      "rationale": "DESIGN-0006 baseline",
+      "introduced": "2026-07-19",
+      "targetState": "Replace local marketing cards, buttons, shadows, and article surfaces with canonical component contracts.",
+      "remediationIssue": "remediation.www.component-consolidation",
+      "reviewDate": "2026-10-31",
+      "certificationImpact": "prevents production certification where applicable",
+      "status": "open"
+    },
+    {
+      "id": "debt.www.asset-governance",
+      "repository": "correspondia-www",
+      "category": "token, asset",
+      "severity": "warning",
+      "owner": "Web Design Steward",
+      "rationale": "DESIGN-0006 baseline",
+      "introduced": "2026-07-19",
+      "targetState": "Replace ad hoc visual treatments with DESIGN-0003 visual assets after content-specific visual review.",
+      "remediationIssue": "remediation.www.asset-governance",
+      "reviewDate": "2026-10-31",
+      "certificationImpact": "prevents production certification where applicable",
+      "status": "open"
+    },
+    {
+      "id": "debt.canon.formal-artifact-templates",
+      "repository": "correspondia-canon",
+      "category": "token, formal-artifact",
+      "severity": "warning",
+      "owner": "Canon Publication Steward",
+      "rationale": "DESIGN-0006 baseline",
+      "introduced": "2026-07-19",
+      "targetState": "Apply DESIGN-0005 formal-artifact templates to research papers, architecture documents, and completion reports during migration.",
+      "remediationIssue": "remediation.canon.formal-artifact-templates",
+      "reviewDate": "2026-10-31",
+      "certificationImpact": "prevents production certification where applicable",
+      "status": "open"
+    },
+    {
+      "id": "debt.organization.formal-artifact-use",
+      "repository": "correspondia-organization",
+      "category": "token",
+      "severity": "warning",
+      "owner": "Organization Repository Steward",
+      "rationale": "DESIGN-0006 baseline",
+      "introduced": "2026-07-19",
+      "targetState": "Use DESIGN-0005 templates for future decision records, evidence packages, initialization reports, and governance reviews.",
+      "remediationIssue": "remediation.organization.formal-artifact-use",
+      "reviewDate": "2026-10-31",
+      "certificationImpact": "prevents production certification where applicable",
+      "status": "open"
+    }
+  ]
+}

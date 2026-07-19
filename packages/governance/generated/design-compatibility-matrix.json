@@ -1,0 +1,78 @@
+{
+  "version": "0.1.0",
+  "compatibilityMatrix": [
+    {
+      "family": "design foundations",
+      "package": "@correspondia/design-system",
+      "version": "0.1.0",
+      "release": "design-formal-artifacts-v0.1.0",
+      "compatibleWith": [
+        "design-compliance-rules-v0.1.0",
+        "0.1.0"
+      ],
+      "status": "supported"
+    },
+    {
+      "family": "components",
+      "package": "@correspondia/design-system/components",
+      "version": "0.1.0",
+      "release": "component-library-v0.1.0",
+      "compatibleWith": [
+        "tokens 0.1.0"
+      ],
+      "status": "supported"
+    },
+    {
+      "family": "visual assets",
+      "package": "@correspondia/design-system/visual-assets",
+      "version": "0.1.0",
+      "release": "visual-assets-v0.1.0",
+      "compatibleWith": [
+        "tokens 0.1.0",
+        "components 0.1.0"
+      ],
+      "status": "supported"
+    },
+    {
+      "family": "diagram runtime",
+      "package": "@correspondia/design-system/diagram-semantics-runtime",
+      "version": "0.1.0",
+      "release": "diagram-runtime-v0.1.0",
+      "compatibleWith": [
+        "diagram registry 0.1.0"
+      ],
+      "status": "supported"
+    },
+    {
+      "family": "formal artifacts",
+      "package": "@correspondia/design-system/formal-artifacts",
+      "version": "0.1.0",
+      "release": "design-formal-artifacts-v0.1.0",
+      "compatibleWith": [
+        "diagram runtime 0.1.0",
+        "visual assets 0.1.0"
+      ],
+      "status": "supported"
+    },
+    {
+      "family": "compliance",
+      "package": "@correspondia/design-system/compliance",
+      "version": "0.1.0",
+      "release": "design-compliance-v0.1.0",
+      "compatibleWith": [
+        "design-formal-artifacts-v0.1.0"
+      ],
+      "status": "supported"
+    },
+    {
+      "family": "governance",
+      "package": "@correspondia/design-system/governance",
+      "version": "0.1.0",
+      "release": "design-governance-v0.1.0",
+      "compatibleWith": [
+        "design-compliance-v0.1.0"
+      ],
+      "status": "supported"
+    }
+  ]
+}
