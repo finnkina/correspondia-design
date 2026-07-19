@@ -1,0 +1,40 @@
+{
+  "schema": "https://correspondia.design/schemas/design-adoption-manifest.schema.json",
+  "repository": "correspondia-design",
+  "role": "Shared packages",
+  "canonicalDesignPackageVersion": "design-formal-artifacts-v0.1.0",
+  "adoptionDecision": "ADOPTED",
+  "responsibilities": [
+    "owns canonical design-system packages",
+    "owns design validation and release artifacts",
+    "owns adoption dashboard and conformance reporting"
+  ],
+  "adoption": {
+    "tokens": "complete",
+    "typography": "complete",
+    "components": "complete",
+    "icons": "complete",
+    "illustrations": "complete",
+    "diagrams": "complete",
+    "templates": "complete",
+    "accessibility": "complete",
+    "themes": "complete",
+    "ci": "complete"
+  },
+  "maturity": "certification-candidate",
+  "percentComplete": 100,
+  "exceptions": [],
+  "audit": {
+    "rawColorCount": 197,
+    "localFontCount": 85,
+    "cssFiles": 2,
+    "svgFiles": 177,
+    "templateFiles": 140,
+    "diagramFiles": 161
+  },
+  "validation": {
+    "status": "repository-reviewed",
+    "currentInterface": "repository-native",
+    "notes": "This manifest records DESIGN-0006 adoption status and approved exceptions."
+  }
+}

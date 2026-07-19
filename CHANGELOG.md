@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add DESIGN-0006 Cross-Repository Design Adoption.
+- Add active repository inventory, adoption manifests, adoption architecture, matrix, drift standard, consumption standard, migration guide, conformance dashboard, repository reports, consumer verification, runtime consumer package adoption, and design conformance checks.
 - Add DESIGN-0005 Report, Document, and Presentation Design System.
 - Add formal-artifact semantic model, schemas, machine-readable template/page/slide/output registries, renderer contracts, governed report/document/publication/presentation/generated templates, reference artifacts, deterministic previews, validation, migration guidance, governance, and release notes.
 - Add DESIGN-0003 Illustration, Icon, and Canonical Visual Metaphor System.

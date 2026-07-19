@@ -5,8 +5,8 @@
   "type": "module",
   "description": "Correspondia Design System foundation implementing Calm Intelligence.",
   "scripts": {
-    "test": "node scripts/validate-design-system.mjs && node scripts/validate-diagram-runtime.mjs && node scripts/validate-diagram-template-library.mjs && node scripts/validate-component-library.mjs && node scripts/validate-visual-assets.mjs && node scripts/validate-formal-artifacts.mjs && node --test tests/*.test.mjs",
-    "validate": "node scripts/validate-design-system.mjs && node scripts/validate-diagram-runtime.mjs && node scripts/validate-diagram-template-library.mjs && node scripts/validate-component-library.mjs && node scripts/validate-visual-assets.mjs && node scripts/validate-formal-artifacts.mjs && node --test tests/*.test.mjs",
+    "test": "node scripts/validate-design-system.mjs && node scripts/validate-diagram-runtime.mjs && node scripts/validate-diagram-template-library.mjs && node scripts/validate-component-library.mjs && node scripts/validate-visual-assets.mjs && node scripts/validate-formal-artifacts.mjs && node scripts/validate-design-adoption.mjs && node --test tests/*.test.mjs",
+    "validate": "node scripts/validate-design-system.mjs && node scripts/validate-diagram-runtime.mjs && node scripts/validate-diagram-template-library.mjs && node scripts/validate-component-library.mjs && node scripts/validate-visual-assets.mjs && node scripts/validate-formal-artifacts.mjs && node scripts/validate-design-adoption.mjs && node --test tests/*.test.mjs",
     "diagram:generate": "node scripts/validate-diagram-runtime.mjs --write",
     "diagram:validate": "node scripts/validate-diagram-runtime.mjs",
     "template:generate": "node scripts/validate-diagram-template-library.mjs --write",
@@ -16,7 +16,9 @@
     "visual-assets:generate": "node scripts/validate-visual-assets.mjs --write",
     "visual-assets:validate": "node scripts/validate-visual-assets.mjs",
     "formal-artifacts:generate": "node scripts/validate-formal-artifacts.mjs --write",
-    "formal-artifacts:validate": "node scripts/validate-formal-artifacts.mjs"
+    "formal-artifacts:validate": "node scripts/validate-formal-artifacts.mjs",
+    "adoption:generate": "node scripts/validate-design-adoption.mjs --write",
+    "adoption:validate": "node scripts/validate-design-adoption.mjs"
   },
   "exports": {
     "./tokens": "./packages/tokens/tokens.json",
@@ -31,7 +33,8 @@
     "./visual-assets": "./packages/visual-assets/src/index.js",
     "./visual-assets/registry": "./packages/visual-assets/generated/visual-asset-registry.json",
     "./formal-artifacts": "./packages/formal-artifacts/src/index.js",
-    "./formal-artifacts/registry": "./packages/formal-artifacts/generated/formal-artifact-registry.json"
+    "./formal-artifacts/registry": "./packages/formal-artifacts/generated/formal-artifact-registry.json",
+    "./adoption": "./packages/adoption/src/index.js"
   },
   "bin": {
     "correspondia-diagram": "./packages/diagram-semantics-runtime/bin/correspondia-diagram.mjs"
