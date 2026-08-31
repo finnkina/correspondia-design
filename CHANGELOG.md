@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Add DESIGN-0007 Editorial Identity and Design System v2 as a versioned design candidate with Source Serif 4 / Inter typography, warm ivory / charcoal / oxblood semantic tokens, editorial component language, responsive operating loop, publication patterns, accessibility and performance contracts, reusable proof components, and WEB-0011 migration handoff.
+- Preserve the earlier DESIGN-0007 governance and certification package and document the identifier lineage collision.
+
 - Add DESIGN-0007 Design System Governance and Certification.
 - Add governance role registry, decision-rights matrix, change-class registry, proposal templates, Design Decision Record standard, release governance, compatibility matrix, maturity model, certification target model, certification levels, certification criteria, certification evidence standard, certification registry, design debt registry, dashboard, operating cadence, validation, tests, and completion report.
 - Add DESIGN-0006A Design Drift Monitoring and Continuous Compliance.
