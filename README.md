@@ -32,6 +32,7 @@ Correspondia design exists to help organizations understand themselves. The desi
 - [Cross-Repository Adoption](packages/adoption/README.md) - DESIGN-0006 repository audit, adoption matrix, drift standard, migration guide, dashboard, and per-repository conformance reports.
 - [Design Compliance](packages/compliance/README.md) - DESIGN-0006A continuous drift monitoring, rule registry, repository profiles, baseline, exceptions, dashboard, evidence, and CI enforcement contract.
 - [Design Governance](packages/governance/README.md) - DESIGN-0007 governance, release, certification, renewal, decision rights, ownership, maturity, compatibility, and certification registry.
+- [Editorial Identity v2](packages/editorial-identity-v2/README.md) - DESIGN-0007 editorial typography, semantic palette, layout, public component language, publication patterns, operating-loop proof, migration maps, and WEB-0011 handoff. The namespace records and preserves the earlier DESIGN-0007 governance lineage.
 
 ## Exports
 

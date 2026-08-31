@@ -1,0 +1,68 @@
+{
+  "$schema": "https://correspondia.design/schemas/design-tokens.schema.json",
+  "name": "Correspondia Editorial Identity v2",
+  "version": "2.0.0-design-candidate.1",
+  "status": "design-candidate",
+  "source": "DESIGN-0007 Editorial Identity and Design System v2",
+  "lineage": {
+    "predecessor": "@correspondia/design-system 0.1.0",
+    "governanceAuthority": "DESIGN-0007 governance and certification package",
+    "websiteMigration": "WEB-0011"
+  },
+  "color": {
+    "canvas": { "value": "#F4F0E8", "role": "Primary warm editorial canvas." },
+    "surface": { "value": "#FBF8F2", "role": "Quiet bounded content and controls." },
+    "surfaceElevated": { "value": "#FFFFFF", "role": "Overlays and genuinely elevated content." },
+    "surfaceStone": { "value": "#EAE3D9", "role": "Secondary editorial band and metadata field." },
+    "textPrimary": { "value": "#1B1917", "role": "Primary reading and interface text." },
+    "textSecondary": { "value": "#514B45", "role": "Supporting explanation." },
+    "textMuted": { "value": "#706860", "role": "Metadata and tertiary text." },
+    "accentPrimary": { "value": "#7A302A", "role": "Correspondia action and relationship accent." },
+    "accentHover": { "value": "#5E211D", "role": "Active and hover state for accent action." },
+    "accentSubtle": { "value": "#EAD8D2", "role": "Quiet relationship field; not standalone text color." },
+    "borderDefault": { "value": "#CFC6BA", "role": "Thin structural boundary." },
+    "borderStrong": { "value": "#9E9286", "role": "Emphasized structural boundary." },
+    "inverseBackground": { "value": "#211E1B", "role": "Institutional inverse field." },
+    "inverseText": { "value": "#F8F4EC", "role": "Text on inverse field." },
+    "success": { "value": "#346047", "role": "Confirmed state with text or icon." },
+    "warning": { "value": "#8A5B13", "role": "Review-needed state with text or icon." },
+    "error": { "value": "#8C2F2B", "role": "Invalid or blocked state with text or icon." },
+    "information": { "value": "#315A67", "role": "Operational information; not public decoration." },
+    "focus": { "value": "#A84A3F", "role": "Visible focus outline." },
+    "selection": { "value": "#E1C3BC", "role": "Text selection background." },
+    "governance": { "value": "#315A67", "role": "Authority and governed product semantics." },
+    "evidence": { "value": "#6B5A3A", "role": "Source and provenance semantics." },
+    "learning": { "value": "#346047", "role": "Learning and adaptation semantics." }
+  },
+  "typography": {
+    "familyEditorial": { "value": "Source Serif 4, Charter, Georgia, serif" },
+    "familyInterface": { "value": "Inter, Source Sans 3, Aptos, system-ui, sans-serif" },
+    "familyMono": { "value": "IBM Plex Mono, SFMono-Regular, Consolas, monospace" },
+    "heroDisplay": { "family": "editorial", "weight": 520, "size": "clamp(3rem, 6vw, 5.75rem)", "lineHeight": 0.98, "letterSpacing": "0", "measure": "15ch" },
+    "h1": { "family": "editorial", "weight": 520, "size": "clamp(2.75rem, 5vw, 4.5rem)", "lineHeight": 1.02, "letterSpacing": "0", "measure": "18ch" },
+    "h2": { "family": "editorial", "weight": 500, "size": "clamp(2.25rem, 4vw, 3.25rem)", "lineHeight": 1.08, "letterSpacing": "0", "measure": "22ch" },
+    "h3": { "family": "editorial", "weight": 520, "size": "clamp(1.75rem, 3vw, 2.25rem)", "lineHeight": 1.15, "letterSpacing": "0", "measure": "28ch" },
+    "lead": { "family": "editorial", "weight": 400, "size": "clamp(1.35rem, 2vw, 1.625rem)", "lineHeight": 1.48, "letterSpacing": "0", "measure": "44ch" },
+    "body": { "family": "editorial", "weight": 400, "size": "1.0625rem", "mobileSize": "1rem", "lineHeight": 1.72, "letterSpacing": "0", "measure": "68ch" },
+    "interface": { "family": "interface", "weight": 450, "size": "1rem", "lineHeight": 1.6, "letterSpacing": "0" },
+    "metadata": { "family": "interface", "weight": 480, "size": "0.8125rem", "lineHeight": 1.45, "letterSpacing": "0" },
+    "button": { "family": "interface", "weight": 650, "size": "0.9375rem", "lineHeight": 1, "letterSpacing": "0" }
+  },
+  "spacing": {
+    "1": "0.25rem", "2": "0.5rem", "3": "0.75rem", "4": "1rem", "6": "1.5rem", "8": "2rem",
+    "12": "3rem", "16": "4rem", "24": "6rem", "32": "8rem", "40": "10rem"
+  },
+  "layout": {
+    "readingMeasure": "68ch",
+    "readingNarrow": "52ch",
+    "editorialMax": "80rem",
+    "wideMax": "96rem",
+    "gutterCompact": "1rem",
+    "gutterMobile": "1.25rem",
+    "gutterDesktop": "2rem"
+  },
+  "radius": { "none": "0", "sm": "0.25rem", "md": "0.5rem", "pill": "999px" },
+  "border": { "thin": "1px", "strong": "2px", "focus": "3px" },
+  "motion": { "fast": "120ms", "base": "180ms", "ease": "cubic-bezier(0.2, 0, 0, 1)", "reduced": "0ms" },
+  "accessibility": { "touchTargetMinimum": "2.75rem", "controlHeight": "3rem", "normalTextContrast": 4.5, "largeTextContrast": 3 }
+}
